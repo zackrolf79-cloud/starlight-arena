@@ -1,6 +1,6 @@
 /* =====================================================================
    WEEK CONTENT FILE — swap this file each week (see README.md).
-   Week of Nov 16, 2026 · meet theme: Thunder Mesa Invitational (see themes.md).
+   Week of Nov 30, 2026 · meet theme: Frost Harbor Classic (see themes.md).
    Questions are ORIGINAL AI-made practice written about the same concepts
    as the lessons; none are copied from GVA lessons, quizzes, tests, or
    activity sheets. Hints + coach walk-through come before the answer.
@@ -8,125 +8,125 @@
    Optional "wrestle" block overrides belt names, moves and opponents.
    ===================================================================== */
 window.WEEK = {
- "id": "2026-wk-nov16",
- "title": "Thunder Mesa Invitational",
- "subtitle": "Week of Nov 16 · Grade 5",
+ "id": "2026-wk-nov30",
+ "title": "Frost Harbor Classic",
+ "subtitle": "Week of Nov 30 · Grade 5",
  "athleteName": "Aniston",
  "theme": {
   "background": "assets/arena.webp",
   "podium": "assets/podium.webp",
   "gymnast": "assets/gym/starlight-hero.webp",
-  "accent": "#ffe566",
-  "accent2": "#8b6fff",
+  "accent": "#7dffd4",
+  "accent2": "#ff6ea8",
   "gold": "#ffd34d",
   "leotard": [
-   "#5b3dff",
-   "#ffe566",
-   "#8b6fff"
+   "#16486a",
+   "#7dffd4",
+   "#ff6ea8"
   ],
   "hair": "#6b3b1f",
   "skin": "#f3c39b"
  },
  "wrestle": {
-  "show": "Thunder Mesa Throwdown",
+  "show": "Frost Harbor Throwdown",
   "ev": {
    "vault": {
-    "name": "Improper Fraction Rumble Championship",
+    "name": "Fraction Product Rumble Championship",
     "moves": [
      "Benchmark Lock-Up",
-     "Improper Fraction Shoulder Block",
-     "Mixed-to-Improper Crossbody",
-     "Quotient-and-Remainder Suplex Toss",
-     "Common Denominator Dropkick",
-     "Regroup Tuck Flip",
-     "Reasonableness Moonsault",
+     "Whole-Over-One Shoulder Block",
+     "Repeated-Addition Crossbody",
+     "Fraction-Times-Fraction Suplex Toss",
+     "Mixed-to-Improper Dropkick",
+     "Product-Shrink Tuck Flip",
+     "Distributive Moonsault",
      "Top-Rope Cheetah Pounce!"
     ]
    },
    "bars": {
-    "name": "Figurative Slam Championship",
+    "name": "Tense Shift Slam Championship",
     "moves": [
-     "Homonym Lock-Up",
-     "Simile Shoulder Block",
-     "Metaphor Crossbody",
-     "Personification Suplex Toss",
-     "Hyperbole Dropkick",
-     "Idiom Tuck Flip",
-     "Haiku Moonsault",
+     "Tense-Shift Lock-Up",
+     "Perfect-Tense Shoulder Block",
+     "Pronoun-Number Crossbody",
+     "Conjunction Suplex Toss",
+     "Interjection Dropkick",
+     "Figurative Tuck Flip",
+     "Fluency Moonsault",
      "Top-Rope Cheetah Pounce!"
     ]
    },
    "beam": {
-    "name": "Energy Surge Championship",
+    "name": "Force & Motion Championship",
     "moves": [
-     "Work-Ability Lock-Up",
-     "Mechanical Shoulder Block",
-     "Chemical Store Crossbody",
-     "Circuit Path Suplex Toss",
-     "Conductor Dropkick",
-     "Charge-Flow Tuck Flip",
-     "Insulator Moonsault",
+     "Push-Pull Lock-Up",
+     "Gravity Shoulder Block",
+     "Magnet Crossbody",
+     "Friction Suplex Toss",
+     "Fair-Test Dropkick",
+     "Mass-and-Force Tuck Flip",
+     "Air-Resistance Moonsault",
      "Top-Rope Cheetah Pounce!"
     ]
    },
    "floor": {
-    "name": "Liberty Road Championship",
+    "name": "Revolution Road Championship",
     "moves": [
-     "Cotton Gin Lock-Up",
-     "Steel Plow Shoulder Block",
-     "Bifocal Crossbody",
-     "War-Debt Suplex Toss",
-     "Proclamation Dropkick",
-     "Stamp Act Tuck Flip",
-     "Committee Moonsault",
+     "Patriot Lock-Up",
+     "Common-Sense Shoulder Block",
+     "Olive-Branch Crossbody",
+     "Midnight-Ride Suplex Toss",
+     "Lexington Dropkick",
+     "Minuteman Tuck Flip",
+     "Continental Moonsault",
      "Top-Rope Cheetah Pounce!"
     ]
    }
   },
   "opp": {
    "vault": {
-    "name": "The Over-Numerator",
-    "tag": "the Top-Heavy Terror",
-    "color": "#ffe566",
+    "name": "The Product Shrinker",
+    "tag": "the Always-Bigger Brawler",
+    "color": "#7dffd4",
     "taunts": [
-     "My top is BIGGER than my bottom!",
-     "You'll never rename this fraction!",
-     "Estimates? I never check my work!"
+     "Multiply ALWAYS makes a number bigger!",
+     "A fraction times a whole? That's bigger than both!",
+     "Convert mixed numbers? Never!"
     ],
-    "boo": "The Over-Numerator stacks the top too high!"
+    "boo": "The Product Shrinker pretends every product grows!"
    },
    "bars": {
-    "name": "Literal Lex",
-    "tag": "the Figure Freeze",
-    "color": "#8b6fff",
+    "name": "The Tense Twister",
+    "tag": "the Shift Saboteur",
+    "color": "#ff6ea8",
     "taunts": [
-     "A beehive gym? I only see bees!",
-     "No similes in MY ring!",
-     "Waiting a million years? I'll start a timer!"
+     "Yesterday I jump, tomorrow I jumped!",
+     "The team took a bow, so SHE must be proud!",
+     "Perfect tenses? Perfectly confusing!"
     ],
-    "boo": "Literal Lex freezes every figure of speech!"
+    "boo": "The Tense Twister shifts every verb and pronoun!"
    },
    "beam": {
-    "name": "Insulator Ike",
-    "tag": "the Current Blocker",
-    "color": "#5ce1ff",
+    "name": "The Mass Menace",
+    "tag": "the Heavyweight Heeler",
+    "color": "#58b8ff",
     "taunts": [
-     "Rubber grips on EVERY wire!",
-     "No path, no power!",
-     "Conductors? Banned from this ring!"
+     "Heavier always flies FARTHER!",
+     "Friction? I never slow down!",
+     "Same force, same motion — mass doesn't matter!"
     ],
-    "boo": "Insulator Ike blocks the current!"
+    "boo": "The Mass Menace ignores mass and friction!"
    },
    "floor": {
-    "name": "Lord Stamp",
-    "tag": "the Taxing Tyrant",
-    "color": "#ff6b8a",
+    "name": "Lord Loyalist",
+    "tag": "the Crown's Champion",
+    "color": "#c9a0ff",
     "taunts": [
-     "A tax stamp on EVERY move!",
-     "No representation for you!",
-     "Stay east of the ropes — I proclaimed it!"
+     "Stay British — independence is nonsense!",
+     "Common Sense? I have none of it!",
+     "No Continental Army in MY ring!"
     ],
-    "boo": "Lord Stamp taxes the ring without a vote!"
+    "boo": "Lord Loyalist demands the ring stay loyal to the Crown!"
    }
   }
  },
@@ -135,9 +135,9 @@ window.WEEK = {
    "key": "vault",
    "name": "Vault",
    "subject": "Math",
-   "topic": "Estimating, mixed numbers & improper fractions",
+   "topic": "Fraction add/sub review & multiplying fractions and mixed numbers",
    "icon": "assets/vault.webp",
-   "color": "#ffe566",
+   "color": "#7dffd4",
    "skills": [
     "Power Run",
     "Round-off Entry",
@@ -161,36 +161,36 @@ window.WEEK = {
    "notes": [
     {
      "t": "Benchmark estimates",
-     "b": "Before you calculate, round each fraction part to 0, 1/2 or 1. A tiny top (like 1/9) is about 0; a top near half the bottom is about 1/2; a top almost as big as the bottom (like 5/6) is about 1. Then add or subtract the rounded values to check if an exact answer is reasonable."
+     "b": "Before you calculate, round each fraction part to 0, 1/2 or 1. A tiny top (like 1/8) is about 0; a top near half the bottom is about 1/2; a top almost as big as the bottom (like 5/6) is about 1. Then add or subtract the rounded values to check if an exact answer is reasonable."
     },
     {
      "t": "Unlike denominators first",
-     "b": "Rewrite fraction parts as equivalent fractions with a common denominator, often the LCM, before you add or subtract."
+     "b": "To add or subtract fractions or mixed numbers, rewrite the fraction parts as equivalent fractions with a common denominator, often a common multiple of the bottoms, before you combine them. Regroup (borrow or rename a whole) if you need to."
     },
     {
-     "t": "Improper fractions",
-     "b": "An improper fraction has a numerator bigger than its denominator, so its value is greater than 1. Example: 17/5 is improper."
+     "t": "Whole number × fraction",
+     "b": "Multiplication can mean repeated addition: 3 × 1/4 = 1/4 + 1/4 + 1/4 = 3/4. A reliable method: write the whole number over 1, multiply the numerators, multiply the denominators, then write an improper fraction as a mixed number if you need to. Multiplication is commutative, so 4 × 1/2 = 1/2 × 4."
+    },
+    {
+     "t": "Does the product grow or shrink?",
+     "b": "Estimate first. If one factor is greater than 1, the product is larger than the other factor (4 × 1 1/2 = 6). If a factor is less than 1, the product is smaller than the other factor (3 × 3/4 = 2 1/4, which is less than 3). Multiplying by 1, or by a fraction equal to 1 such as 12/12, leaves the other factor the same."
+    },
+    {
+     "t": "Fraction × fraction",
+     "b": "Multiply the numerators, then multiply the denominators. The new denominator is the total number of equal parts; the new numerator is how many of those parts are in the product. Example: 1/2 × 1/4 = 1/8 (half of a fourth). If both fractions are less than 1, the product is less than 1."
     },
     {
      "t": "Mixed → improper",
-     "b": "Multiply the denominator by the whole number, add the numerator, and keep the same denominator. 4 3/8 → (8×4)+3 = 35, so 35/8."
+     "b": "Multiply the denominator by the whole number, add the numerator, and keep the same denominator. 2 1/3 → (3×2)+1 = 7, so 7/3. An improper fraction has a numerator larger than its denominator."
     },
     {
-     "t": "Improper → mixed",
-     "b": "Divide the numerator by the denominator. The quotient is the whole number, the remainder is the new numerator, and the denominator stays the same. 23/5 → 23÷5 = 4 remainder 3 → 4 3/5."
-    },
-    {
-     "t": "A no-regroup path",
-     "b": "One way to add or subtract mixed numbers: common denominator, convert both to improper fractions, add or subtract, then convert the result back to a mixed number."
-    },
-    {
-     "t": "Regroup if you stay mixed",
-     "b": "If you keep mixed numbers, borrow 1 whole when the top fraction is too small to subtract, or rename a fraction of 1 or more as an extra whole when you add."
+     "t": "Multiply mixed numbers",
+     "b": "Convert each mixed number to an improper fraction, multiply numerators, multiply denominators, then convert the product back to a mixed number. You can also use the distributive property, such as 1 1/2 × 3/5 = (1 × 3/5) + (1/2 × 3/5)."
     }
    ],
    "questions": [
     {
-     "q": "Aniston pours 2 1/9 liters of water and 3 5/6 liters of sports drink into a cooler. About how many liters is that?",
+     "q": "Aniston packs 2 1/8 boxes of chalk on Monday and 3 5/6 boxes on Tuesday. About how many boxes is that in all?",
      "choices": [
       "about 4",
       "about 5",
@@ -200,138 +200,138 @@ window.WEEK = {
      "a": 2,
      "hint": "Round each fraction part to the benchmark 0, 1/2 or 1, then add the rounded mixed numbers.",
      "steps": [
-      "2 1/9: 1/9 is a tiny piece, so this is about 2.",
+      "2 1/8: 1/8 is a tiny piece, so this is about 2.",
       "3 5/6: 5/6 is almost a whole, so this is about 4.",
       "2 + 4 = 6.",
-      "Estimate: about 6 liters ✔"
+      "Estimate: about 6 boxes ✔"
      ],
-     "explain": "2 1/9 ≈ 2 and 3 5/6 ≈ 4, so the total is about 6 liters."
+     "explain": "2 1/8 ≈ 2 and 3 5/6 ≈ 4, so the total is about 6 boxes."
     },
     {
-     "q": "Write 4 3/8 as an improper fraction.",
-     "choices": [
-      "7/8",
-      "32/8",
-      "35/8",
-      "43/8"
-     ],
-     "a": 2,
-     "hint": "Multiply the denominator by the whole number, then add the numerator. Keep the same denominator.",
-     "steps": [
-      "Denominator × whole number: 8 × 4 = 32.",
-      "Add the numerator: 32 + 3 = 35.",
-      "Keep the denominator 8.",
-      "4 3/8 = 35/8 ✔"
-     ],
-     "explain": "4 3/8 = (8×4+3)/8 = 35/8."
-    },
-    {
-     "q": "Write 23/5 as a mixed number.",
-     "choices": [
-      "5 3/5",
-      "4 3/5",
-      "3 4/5",
-      "4 5/3"
-     ],
-     "a": 1,
-     "hint": "Divide the top by the bottom. The quotient is the whole; the remainder is the new numerator.",
-     "steps": [
-      "23 ÷ 5 = 4 with a remainder of 3.",
-      "The whole number is 4.",
-      "The remainder 3 stays over the same denominator 5.",
-      "23/5 = 4 3/5 ✔"
-     ],
-     "explain": "23÷5 = 4 remainder 3, so 23/5 = 4 3/5."
-    },
-    {
-     "q": "What is 3 1/4 − 1 1/2?",
-     "choices": [
-      "2 1/4",
-      "1 3/4",
-      "2 3/4",
-      "1 1/4"
-     ],
-     "a": 1,
-     "hint": "Use a common denominator of 4. You will need to regroup, because 1/4 is smaller than 1/2.",
-     "steps": [
-      "1 1/2 = 1 2/4, so the problem is 3 1/4 − 1 2/4.",
-      "1/4 is smaller than 2/4, so borrow 1 whole: 3 1/4 → 2 5/4.",
-      "2 5/4 − 1 2/4 = 1 3/4.",
-      "Check: 1 3/4 + 1 1/2 = 1 3/4 + 1 2/4 = 2 5/4 = 3 1/4 ✔"
-     ],
-     "explain": "After regrouping, 3 1/4 − 1 1/2 = 1 3/4."
-    },
-    {
-     "q": "What is 1 2/3 + 2 1/4?",
-     "choices": [
-      "3 3/7",
-      "3 11/12",
-      "3 1/12",
-      "4 1/12"
-     ],
-     "a": 1,
-     "hint": "Find a common denominator for 3 and 4, rewrite, then add. You can convert to improper fractions first if you like.",
-     "steps": [
-      "LCM of 3 and 4 is 12.",
-      "1 2/3 = 1 8/12 = 20/12. 2 1/4 = 2 3/12 = 27/12.",
-      "20/12 + 27/12 = 47/12.",
-      "47/12 = 3 11/12 ✔"
-     ],
-     "explain": "1 2/3 + 2 1/4 = 20/12 + 27/12 = 47/12 = 3 11/12."
-    },
-    {
-     "q": "Which step correctly changes a mixed number into an improper fraction?",
-     "choices": [
-      "Add the numerator and the denominator, and drop the whole number.",
-      "Multiply the denominator by the whole number, add the numerator, and keep the denominator.",
-      "Multiply the whole number by the numerator only.",
-      "Subtract the denominator from the numerator."
-     ],
-     "a": 1,
-     "hint": "Think about 2 1/3. That is two wholes plus 1/3. How many thirds is that?",
-     "steps": [
-      "Each whole equals the denominator number of pieces: 2 wholes = 6 thirds.",
-      "Then add the extra 1 third: 6 + 1 = 7 thirds.",
-      "The denominator stays 3, so 2 1/3 = 7/3.",
-      "Rule: (denominator × whole) + numerator, same denominator ✔"
-     ],
-     "explain": "Multiply the denominator by the whole number, add the numerator, and keep the denominator."
-    },
-    {
-     "q": "A floor strip is 6 1/2 yards long. The team uses 3 3/5 yards of it. How much is left?",
-     "choices": [
-      "2 1/10 yd",
-      "3 1/10 yd",
-      "2 9/10 yd",
-      "3 9/10 yd"
-     ],
-     "a": 2,
-     "hint": "Subtract the mixed numbers. Use tenths, and regroup if the fraction is too small.",
-     "steps": [
-      "LCM of 2 and 5 is 10.",
-      "6 1/2 = 6 5/10 and 3 3/5 = 3 6/10.",
-      "5/10 is smaller than 6/10, so borrow: 6 5/10 → 5 15/10.",
-      "5 15/10 − 3 6/10 = 2 9/10 yards ✔"
-     ],
-     "explain": "6 1/2 − 3 3/5 = 2 9/10 yards."
-    },
-    {
-     "q": "What is 5 1/6 − 2 2/3?",
+     "q": "What is 4 1/6 − 1 1/3?",
      "choices": [
       "3 1/6",
-      "2 1/2",
-      "3 1/2",
-      "2 5/6"
+      "2 5/6",
+      "3 0/6",
+      "2 1/6"
      ],
      "a": 1,
-     "hint": "Rewrite both fraction parts with denominator 6, then subtract. Regroup if you need to.",
+     "hint": "Use a common denominator of 6. You will need to regroup, because 1/6 is smaller than 1/3.",
      "steps": [
-      "2/3 = 4/6, so the problem is 5 1/6 − 2 4/6.",
-      "1/6 is smaller than 4/6, so borrow 1 whole: 5 1/6 → 4 7/6.",
-      "4 7/6 − 2 4/6 = 2 3/6.",
-      "3/6 simplifies to 1/2, so the answer is 2 1/2 ✔"
+      "1/3 = 2/6, so the problem is 4 1/6 − 1 2/6.",
+      "1/6 is smaller than 2/6, so regroup: 4 1/6 = 3 7/6.",
+      "3 7/6 − 1 2/6 = 2 5/6.",
+      "4 1/6 − 1 1/3 = 2 5/6 ✔"
      ],
-     "explain": "5 1/6 − 2 2/3 = 2 3/6 = 2 1/2."
+     "explain": "With a common denominator of 6, regroup 4 1/6 as 3 7/6, then subtract to get 2 5/6."
+    },
+    {
+     "q": "Which of these is an improper fraction?",
+     "choices": [
+      "3/8",
+      "1 2/5",
+      "9/4",
+      "2/5"
+     ],
+     "a": 2,
+     "hint": "An improper fraction has a numerator larger than its denominator, so its value is greater than 1.",
+     "steps": [
+      "3/8 and 2/5 both have a smaller top than bottom, so they are less than 1.",
+      "1 2/5 is a mixed number — a whole part plus a fraction part.",
+      "In 9/4, the numerator 9 is larger than the denominator 4.",
+      "9/4 is improper ✔"
+     ],
+     "explain": "9/4 is improper because 9 is larger than 4. 1 2/5 is a mixed number, not an improper fraction."
+    },
+    {
+     "q": "What is 3 × 2/5?",
+     "choices": [
+      "6/15",
+      "5/6",
+      "1 1/5",
+      "2/15"
+     ],
+     "a": 2,
+     "hint": "Write the whole number over 1, multiply the numerators, then multiply the denominators. Convert the improper fraction to a mixed number.",
+     "steps": [
+      "Write 3 as 3/1.",
+      "Multiply numerators: 3 × 2 = 6. Multiply denominators: 1 × 5 = 5. That is 6/5.",
+      "6 ÷ 5 = 1 remainder 1, so 6/5 = 1 1/5.",
+      "3 × 2/5 = 1 1/5 ✔"
+     ],
+     "explain": "3/1 × 2/5 = 6/5 = 1 1/5. (You can also think 2/5 + 2/5 + 2/5 = 6/5.)"
+    },
+    {
+     "q": "Aniston plans 5 vaults. She finishes 3/4 of them. Which statement is true about 5 × 3/4?",
+     "choices": [
+      "The product is greater than 5, because multiplication always makes a number bigger.",
+      "The product is less than 5, because 3/4 is less than 1.",
+      "The product equals 5, because multiplying by a fraction never changes a number.",
+      "The product is 0, because a fraction times a whole number is zero."
+     ],
+     "a": 1,
+     "hint": "Compare the fraction factor to 1. If a factor is less than 1, the product is smaller than the other factor.",
+     "steps": [
+      "3/4 is less than 1, so you are taking only part of 5.",
+      "5 × 3/4 = 15/4 = 3 3/4, which is less than 5.",
+      "Multiplication does not always make a number bigger.",
+      "The product is less than 5 because 3/4 is less than 1 ✔"
+     ],
+     "explain": "When one factor is less than 1, the product is smaller than the other factor. 5 × 3/4 = 3 3/4, which is less than 5."
+    },
+    {
+     "q": "A chalk bag is 3/5 full. Aniston uses 1/2 of the chalk that is in it. What fraction of a full bag did she use?",
+     "choices": [
+      "4/7",
+      "3/10",
+      "3/7",
+      "1/10"
+     ],
+     "a": 1,
+     "hint": "She used half of three-fifths of a bag. Multiply the two fractions: numerators together, denominators together.",
+     "steps": [
+      "Write the product 3/5 × 1/2.",
+      "Multiply numerators: 3 × 1 = 3.",
+      "Multiply denominators: 5 × 2 = 10.",
+      "She used 3/10 of a full bag ✔"
+     ],
+     "explain": "3/5 × 1/2 = 3/10 of a full bag."
+    },
+    {
+     "q": "What is 2 1/3 × 1/2?",
+     "choices": [
+      "1 1/6",
+      "2 1/6",
+      "1 1/3",
+      "7/5"
+     ],
+     "a": 0,
+     "hint": "Convert the mixed number to an improper fraction first, then multiply.",
+     "steps": [
+      "2 1/3 = (3×2+1)/3 = 7/3.",
+      "7/3 × 1/2 = 7/6.",
+      "7 ÷ 6 = 1 remainder 1, so 7/6 = 1 1/6.",
+      "2 1/3 × 1/2 = 1 1/6 ✔"
+     ],
+     "explain": "2 1/3 = 7/3, and 7/3 × 1/2 = 7/6 = 1 1/6."
+    },
+    {
+     "q": "What is 1 1/2 × 1 1/3?",
+     "choices": [
+      "2",
+      "1 1/6",
+      "2 1/6",
+      "1 2/5"
+     ],
+     "a": 0,
+     "hint": "Convert both mixed numbers to improper fractions, multiply, then simplify.",
+     "steps": [
+      "1 1/2 = 3/2 and 1 1/3 = 4/3.",
+      "3/2 × 4/3 = 12/6.",
+      "12/6 = 2.",
+      "1 1/2 × 1 1/3 = 2 ✔"
+     ],
+     "explain": "3/2 × 4/3 = 12/6 = 2."
     }
    ]
   },
@@ -339,9 +339,9 @@ window.WEEK = {
    "key": "bars",
    "name": "Uneven Bars",
    "subject": "ELA",
-   "topic": "Figurative language, homonyms & poetry",
+   "topic": "Verb tense, pronoun shifts & literacy skills review",
    "icon": "assets/bars.webp",
-   "color": "#8b6fff",
+   "color": "#ff6ea8",
    "skills": [
     "Glide Kip",
     "Cast to Handstand",
@@ -364,178 +364,178 @@ window.WEEK = {
    ],
    "notes": [
     {
-     "t": "Homonyms",
-     "b": "A homonym is spelled and pronounced the same as another word but means something different, like watch (a timepiece) and watch (to look). Use the sentence and the part of speech to pick the meaning. The prefix homo- means “same,” and the root nym means “name.”"
+     "t": "Keep tense consistent",
+     "b": "A tense shift is an unnecessary change of verb tense in writing, and it confuses the reader. If you start in the present (is juggling / mounts), stay in the present (is watching / waves). If you start in the past (juggled / mounted), stay in the past (watched / waved)."
     },
     {
-     "t": "Literal vs figurative",
-     "b": "Literal language uses a word’s dictionary meaning. Figurative language uses an imaginative comparison or expression, such as calling a busy city a “concrete jungle.”"
+     "t": "Perfect verb tenses",
+     "b": "Perfect tenses use a form of have plus a past participle. Past perfect: I had walked. Present perfect: I have walked. Future perfect: I will have walked. The same pattern works with other verbs, such as play (had played / have played / will have played) and write."
     },
     {
-     "t": "Simile & metaphor",
-     "b": "A simile compares with like or as (“as bright as a spotlight”). A metaphor compares without like or as (“the vault run was a rocket”)."
+     "t": "Pronoun number shift",
+     "b": "A pronoun has to match the number of the word it renames. If the noun is plural (the gymnasts), use a plural pronoun (they), not a singular one (she, he, it). Also use the subject form they, not them, when the pronoun is the subject of the verb."
     },
     {
-     "t": "Other figures",
-     "b": "Personification gives human traits to nonhuman things. Hyperbole exaggerates. An idiom means something beyond its exact words (“the ball is in your court”). Alliteration repeats beginning consonant sounds. Onomatopoeia imitates a sound (“POOF!”). Imagery appeals to the senses."
+     "t": "Conjunctions, prepositions, interjections",
+     "b": "Conjunctions join words or groups of words (and, but, or, so). Prepositions show a relationship, often of place or time (over, on, before, to). Interjections are sudden words that show feeling (Wow, Oh, Hey) and are often set off by a comma or an exclamation point."
     },
     {
-     "t": "Poetry parts",
-     "b": "Poems are built from lines, and a stanza is a group of lines. Some poems rhyme; some do not. A haiku has three lines with 5, then 7, then 5 syllables."
+     "t": "Tense shows time and sequence",
+     "b": "Choose a tense on purpose to show when something happens. Future perfect (will have finished) is useful when one future action will already be complete before another future action begins."
     },
     {
-     "t": "Theme",
-     "b": "A poem’s theme is its bigger message. Use word choice, context, and figurative language as evidence when you name the theme."
+     "t": "Poems and poetic elements",
+     "b": "A poem uses language chosen and arranged for meaning, sound, and rhythm. Poetic elements — verse, rhythm, rhyme, meter, imagery, repetition, and figurative language — help create meaning and theme."
     },
     {
-     "t": "Context & references",
-     "b": "Use context clues, roots and affixes, or a dictionary or glossary when a word could mean more than one thing."
+     "t": "Figurative language & personal narrative",
+     "b": "Figurative language goes beyond the literal meaning of the words (also called literary or non-literal language). A metaphor compares without like or as; a simile compares with like or as. A personal narrative is a true first-person story from the writer’s own experience. When you read aloud, aim for accuracy, a steady rate, and expression."
     }
    ],
    "questions": [
     {
-     "q": "In the sentence “Please watch the floor routine,” what does the homonym watch mean?",
+     "q": "Which sentence keeps the verb tense consistent?",
      "choices": [
-      "a clock worn on a wrist",
-      "look at carefully",
-      "a kind of leap",
-      "a small boat"
-     ],
-     "a": 1,
-     "hint": "A homonym keeps the same spelling and sound but changes meaning. Use the sentence and the part of speech.",
-     "steps": [
-      "Here, watch is a verb — an action Aniston is asked to do.",
-      "A wristwatch is a noun, a timepiece, which does not fit this sentence.",
-      "The action meaning of watch is “look at carefully.”",
-      "Answer: look at carefully ✔"
-     ],
-     "explain": "In this sentence, watch is a verb meaning look at carefully."
-    },
-    {
-     "q": "“The beam was as narrow as a pencil.” What kind of figurative language is this?",
-     "choices": [
-      "metaphor",
-      "simile",
-      "onomatopoeia",
-      "haiku"
-     ],
-     "a": 1,
-     "hint": "Look for the words like or as. Those are the clue for one type of comparison.",
-     "steps": [
-      "The sentence compares the beam to a pencil.",
-      "It uses the word as, so it is a simile.",
-      "A metaphor would compare without like or as.",
-      "Answer: simile ✔"
-     ],
-     "explain": "A comparison that uses like or as is a simile."
-    },
-    {
-     "q": "“The arena lights were diamonds.” This sentence is a…",
-     "choices": [
-      "simile",
-      "metaphor",
-      "idiom",
-      "stanza"
-     ],
-     "a": 1,
-     "hint": "Is the comparison using like or as, or is it saying one thing is another?",
-     "steps": [
-      "Lights are being compared to diamonds.",
-      "There is no like or as, so it is not a simile.",
-      "Saying one thing is another is a metaphor.",
-      "Answer: metaphor ✔"
-     ],
-     "explain": "A metaphor compares unlike things without like or as."
-    },
-    {
-     "q": "“The springboard was shouting for her to go.” Which figurative language is this?",
-     "choices": [
-      "hyperbole",
-      "alliteration",
-      "personification",
-      "homonym"
+      "Aniston mounts the beam and waved to the crowd.",
+      "Aniston mounted the beam and waves to the crowd.",
+      "Aniston mounts the beam and waves to the crowd.",
+      "Aniston is mounting the beam and waved to the crowd."
      ],
      "a": 2,
-     "hint": "Can a springboard really shout? What is being given a human trait?",
+     "hint": "Look at both verbs. They should be in the same time: both present, or both past.",
      "steps": [
-      "A springboard is not a person and cannot actually shout.",
-      "Giving a human action or feeling to a nonhuman thing is personification.",
-      "The board is “shouting,” a human action.",
-      "Answer: personification ✔"
+      "Mounts and waves are both present. That pair stays consistent.",
+      "Mounts and waved mix present and past.",
+      "Mounted and waves mix past and present.",
+      "The consistent sentence is: Aniston mounts the beam and waves to the crowd ✔"
      ],
-     "explain": "Personification gives human traits to a nonhuman thing."
+     "explain": "Keep verbs in the same tense. Mounts and waves are both present."
     },
     {
-     "q": "“I’ve been waiting in the gym for a million years!” This is an example of…",
+     "q": "Which sentence is in the past perfect tense?",
      "choices": [
-      "an idiom that means “your turn”",
-      "hyperbole",
-      "a literal time measurement",
-      "a haiku"
+      "I have stuck the landing.",
+      "I will have stuck the landing.",
+      "I had stuck the landing before the buzzer.",
+      "I am sticking the landing."
+     ],
+     "a": 2,
+     "hint": "Past perfect uses had plus a past participle. Present perfect uses have or has. Future perfect uses will have.",
+     "steps": [
+      "I have stuck uses have, so it is present perfect.",
+      "I will have stuck is future perfect.",
+      "I had stuck uses had plus the past participle stuck, so it is past perfect.",
+      "I had stuck the landing before the buzzer ✔"
+     ],
+     "explain": "Past perfect is had + a past participle: I had stuck. Present perfect is have stuck; future perfect is will have stuck."
+    },
+    {
+     "q": "Which sentence fixes the pronoun number shift in “The gymnasts finished their routine, so she bowed to the judges”?",
+     "choices": [
+      "The gymnasts finished their routine, so she bowed to the judges.",
+      "The gymnasts finished their routine, so they bowed to the judges.",
+      "The gymnasts finished their routine, so it bowed to the judges.",
+      "The gymnasts finished their routine, so them bowed to the judges."
      ],
      "a": 1,
-     "hint": "Could someone really wait that long? What is the author doing to the waiting time?",
+     "hint": "The pronoun has to match the number of the word it renames. Gymnasts is plural.",
      "steps": [
-      "A million years is far longer than any real wait in a gym.",
-      "The author is exaggerating to show that the wait felt huge.",
-      "Exaggeration for effect is hyperbole.",
-      "Answer: hyperbole ✔"
+      "Gymnasts is plural, so the pronoun should be plural too.",
+      "She and it are singular, so they do not match gymnasts.",
+      "Them is plural, but it is not the subject form; the subject should be they.",
+      "They bowed matches the plural noun gymnasts ✔"
      ],
-     "explain": "Hyperbole exaggerates — nobody really waits a million years."
+     "explain": "They matches the plural noun gymnasts and is the correct subject form."
     },
     {
-     "q": "In “The ball is in your court,” the speaker means “it’s your turn to decide.” This kind of expression is…",
+     "q": "In the sentence “Wow, Aniston flipped over the vault and stuck the landing,” what is the word Wow?",
+     "choices": [
+      "a conjunction",
+      "a preposition",
+      "an interjection",
+      "a verb"
+     ],
+     "a": 2,
+     "hint": "Think about the job of the word. Wow shows feeling and is set off by a comma.",
+     "steps": [
+      "And is the conjunction in this sentence — it joins flipped and stuck.",
+      "Over is the preposition — it shows the relationship to the vault.",
+      "Wow is a sudden word that shows feeling, which is an interjection.",
+      "Wow is an interjection ✔"
+     ],
+     "explain": "Wow is an interjection. Over is a preposition, and and is a conjunction."
+    },
+    {
+     "q": "Aniston will already be done stretching by the time warm-ups start. Which tense best shows that a future action will be complete before another future action?",
+     "choices": [
+      "simple present",
+      "present perfect",
+      "future perfect",
+      "past continuous"
+     ],
+     "a": 2,
+     "hint": "Which tense uses will have plus a past participle to show that something will already be finished?",
+     "steps": [
+      "Simple present talks about now or about habits, not a finished future action.",
+      "Present perfect (have finished) connects the past to now, not two future times.",
+      "Future perfect (will have finished) shows that one future action will already be complete before another begins.",
+      "Future perfect ✔"
+     ],
+     "explain": "Future perfect — will have finished — shows that stretching will already be complete before warm-ups start."
+    },
+    {
+     "q": "Which of these is a poetic element that can help create meaning or theme?",
+     "choices": [
+      "a common denominator",
+      "imagery",
+      "a hypothesis",
+      "a Loyalist"
+     ],
+     "a": 1,
+     "hint": "Poetic elements are tools in a poem, such as verse, rhythm, rhyme, meter, imagery, repetition, and figurative language.",
+     "steps": [
+      "A common denominator is a math term, not a poetry term.",
+      "A hypothesis belongs in science, and a Loyalist belongs in history.",
+      "Imagery is language that appeals to the senses and is a poetic element.",
+      "Answer: imagery ✔"
+     ],
+     "explain": "Imagery is a poetic element. Poems also use verse, rhythm, rhyme, meter, repetition, and figurative language."
+    },
+    {
+     "q": "“The arena was a roaring ocean of fans.” What kind of figurative language is this?",
      "choices": [
       "a simile",
-      "an idiom",
-      "a haiku",
-      "literal language"
+      "a metaphor",
+      "a pronoun shift",
+      "a preposition"
      ],
      "a": 1,
-     "hint": "Do the words mean exactly what they say, or something more?",
+     "hint": "Figurative language goes beyond the literal meaning. Look at how the comparison is made. Does it use like or as?",
      "steps": [
-      "There may be no actual ball and no tennis court.",
-      "The meaning is “it’s your turn,” which goes beyond the exact words.",
-      "An idiom’s meaning is not the literal meaning of its words.",
-      "Answer: idiom ✔"
+      "The sentence compares the arena to an ocean.",
+      "It does not use like or as, so it is not a simile.",
+      "A comparison without like or as is a metaphor. The arena is not literally an ocean.",
+      "Answer: a metaphor ✔"
      ],
-     "explain": "An idiom means something beyond its literal words."
+     "explain": "A metaphor compares without like or as. A simile would use like or as."
     },
     {
-     "q": "Which description matches a haiku?",
+     "q": "What is a personal narrative?",
      "choices": [
-      "Two rhyming lines only",
-      "Three lines with 5, then 7, then 5 syllables",
-      "A paragraph of only complete sentences",
-      "Any poem that uses a metaphor"
+      "a made-up myth told only in third person",
+      "a true first-person story from the writer’s own experience",
+      "a set of directions for a science experiment",
+      "a list of matching vocabulary terms"
      ],
      "a": 1,
-     "hint": "A haiku has a very specific line count and syllable pattern.",
+     "hint": "Look at the two important parts of the name: personal and narrative (a story).",
      "steps": [
-      "A haiku has exactly three lines.",
-      "The syllable counts are 5 in line 1, 7 in line 2, and 5 in line 3.",
-      "It does not have to rhyme, and it is not just any metaphor poem.",
-      "Answer: 5-7-5 on three lines ✔"
+      "A personal narrative is a story, not a lab procedure or a vocabulary list.",
+      "It is true, and it is told in first person from the writer’s own experience — not a made-up myth.",
+      "First person means words like I and me.",
+      "A personal narrative is a true first-person story from the writer’s own experience ✔"
      ],
-     "explain": "A haiku has three lines with 5, 7, and 5 syllables."
-    },
-    {
-     "q": "Which sentence uses figurative language?",
-     "choices": [
-      "The gym lights stay on until 8 p.m.",
-      "The chalk is stored on the bottom shelf.",
-      "The gym is a buzzing beehive before the meet.",
-      "Aniston arrived at 3:15."
-     ],
-     "a": 2,
-     "hint": "Literal language states the exact fact. Figurative language paints a picture or makes a comparison.",
-     "steps": [
-      "A, B, and D give exact facts: a time, a place, or a clock time.",
-      "C compares the busy gym to a beehive without like or as.",
-      "That imaginative comparison is figurative (a metaphor).",
-      "Answer: The gym is a buzzing beehive before the meet. ✔"
-     ],
-     "explain": "Calling the gym a buzzing beehive is figurative language; the others are literal facts."
+     "explain": "A personal narrative is a true first-person story from the writer’s own experience."
     }
    ]
   },
@@ -543,9 +543,9 @@ window.WEEK = {
    "key": "beam",
    "name": "Balance Beam",
    "subject": "Science",
-   "topic": "Energy forms, electricity, circuits & conductors",
+   "topic": "Forces, motion, friction & mass",
    "icon": "assets/beam.webp",
-   "color": "#5ce1ff",
+   "color": "#58b8ff",
    "skills": [
     "Relevé Pose",
     "Split Leap",
@@ -568,174 +568,178 @@ window.WEEK = {
    ],
    "notes": [
     {
-     "t": "Energy",
-     "b": "Energy is the ability to do work — the power that causes change or motion. It shows up in many forms, including light, heat, sound, electrical, chemical, and mechanical."
+     "t": "What is a force?",
+     "b": "A force is a push or a pull — an action that changes or maintains motion. Forces can change an object’s speed, direction, or shape. A pull moves an object toward the source of the force; a push moves it away."
     },
     {
-     "t": "Mechanical energy",
-     "b": "Mechanical energy is the energy of motion or position. A vault run, a swinging bar routine, and a rolling ball all involve mechanical energy."
+     "t": "Contact vs. at a distance",
+     "b": "Some forces need touch, such as pushing a wagon or pulling a door. Other forces can act at a distance, without the objects touching: gravity, magnetism, and static electricity. Scientists use empirical observations — testable evidence — to study them."
     },
     {
-     "t": "Chemical & electrical",
-     "b": "A battery stores chemical energy and can change it into electrical energy when a circuit is closed. Electricity is the presence and flow of electric charges. Flowing electricity can make devices work."
+     "t": "Gravity",
+     "b": "Gravity is a pulling force between objects that have mass. Earth pulls objects toward its center. In the late 1600s, Newton described gravity as stronger when objects have more mass and weaker when they are farther apart. The Sun’s pull is stronger than Earth’s because the Sun has much more mass. A roller coaster’s fall toward the ground is everyday evidence of gravity."
     },
     {
-     "t": "Light, heat, sound",
-     "b": "A glowing bulb changes electrical energy mostly into light and heat. A speaker changes electrical energy into sound. These are still forms of energy, just in a different form."
+     "t": "Magnets and charge",
+     "b": "Like magnetic poles push apart; opposite poles pull together. Magnets pull on steel or iron. A charged object can pull an uncharged object; objects with the same kind of charge repel each other."
     },
     {
-     "t": "Circuit recipe",
-     "b": "A circuit is a path for electrical charges. It needs a power source, wires, and a device that uses the current."
+     "t": "Friction and air resistance",
+     "b": "Friction is a force between touching surfaces that slows or stops motion. Rough surfaces usually have more friction than smooth ones. Air resistance is friction that happens in air, such as on a paper airplane. A stronger force causes a greater change in motion."
     },
     {
-     "t": "Conductors",
-     "b": "A conductor lets electricity move through it easily. Iron, steel, copper, and aluminum are conductors. Rubber, wood, glass, and many plastics are poor conductors (insulators)."
+     "t": "Fair tests and design",
+     "b": "In a fair test, change only one variable and keep the others the same. A hypothesis is often written as an if/then idea. Scientists run experiments, often with multiple trials, to answer questions. Engineers solve problems, using prototypes and looking for failure points as part of the design process."
+    },
+    {
+     "t": "Force, mass, and motion",
+     "b": "Mass is the amount of material in an object. How much an object’s motion changes depends on both force and mass: a greater force causes more acceleration, and a greater mass causes less. If you apply the same force, a tennis ball (less mass) moves farther than a bowling ball (more mass). Replicable results — getting a similar outcome when you repeat a test — help verify accuracy. Shape can matter too, such as a ball compared with a box."
     }
    ],
    "questions": [
     {
-     "q": "Energy is best defined as…",
+     "q": "A force is best defined as…",
      "choices": [
-      "anything that takes up space",
-      "the ability to do work — the power that causes change or motion",
-      "only the light from the sun",
-      "a kind of metal"
+      "only a push, never a pull",
+      "a push or a pull that can change or maintain motion",
+      "the same thing as mass",
+      "a measurement that can never change an object’s speed"
      ],
      "a": 1,
-     "hint": "Think about what energy allows objects and people to do.",
+     "hint": "Think about both pushing a vault door and pulling a wagon, and about what those actions can do to motion.",
      "steps": [
-      "Energy is not a metal, and it is more than just sunlight.",
-      "Energy is what lets things move, heat up, light up, or change.",
-      "That idea is often stated as “the ability to do work.”",
-      "Answer: the ability to do work ✔"
+      "A force can be a push or a pull, not just one of those.",
+      "Mass is the amount of material in an object, which is not the same as a force.",
+      "Forces can change speed, direction, or even shape, or they can help keep motion going.",
+      "A force is a push or a pull that can change or maintain motion ✔"
      ],
-     "explain": "Energy is the ability to do work — the power that causes change or motion."
+     "explain": "A force is a push or a pull — an action that can change or maintain motion."
     },
     {
-     "q": "Aniston sprints down the vault runway. Which form of energy is this mostly an example of?",
+     "q": "Which force can act at a distance, without the objects touching?",
      "choices": [
-      "chemical energy stored in a battery",
-      "mechanical energy",
-      "sound energy only",
-      "no energy at all"
+      "friction between shoes and a floor mat",
+      "a person pushing a vault table",
+      "gravity pulling a ball toward Earth",
+      "air resistance on a paper airplane"
      ],
-     "a": 1,
-     "hint": "Which form is the energy of motion?",
+     "a": 2,
+     "hint": "Contact forces need touch. Forces at a distance include gravity, magnetism, and static electricity.",
      "steps": [
-      "A sprint is motion down the runway.",
-      "The energy of motion (and position) is mechanical energy.",
-      "A battery’s stored energy would be chemical, which is not the best match here.",
-      "Answer: mechanical energy ✔"
+      "Friction and air resistance happen between surfaces or between an object and the air, so they are contact-style forces.",
+      "A person pushing a vault table is also a contact force.",
+      "Gravity can pull a ball toward Earth even while the ball is in the air, not touching the ground.",
+      "Gravity can act at a distance ✔"
      ],
-     "explain": "A running vault approach is mechanical energy — the energy of motion."
+     "explain": "Gravity, magnetism, and static electricity can act at a distance. Pushing a door or sliding on a mat needs contact."
     },
     {
-     "q": "A battery in a scoreboard mainly stores which kind of energy?",
+     "q": "According to Newton (late 1600s), gravity is…",
      "choices": [
-      "sound energy",
-      "chemical energy",
-      "light energy only",
-      "wind energy"
-     ],
-     "a": 1,
-     "hint": "What kind of energy is packed into the materials inside a battery before the circuit is on?",
-     "steps": [
-      "The energy is stored in the battery’s chemicals.",
-      "When the circuit closes, that stored energy can become electrical energy.",
-      "So the stored form is chemical energy.",
-      "Answer: chemical energy ✔"
-     ],
-     "explain": "A battery stores chemical energy."
-    },
-    {
-     "q": "When a scoreboard bulb is glowing, electrical energy is changed mostly into…",
-     "choices": [
-      "chemical energy only",
-      "light and heat",
-      "mechanical energy only",
-      "nothing"
-     ],
-     "a": 1,
-     "hint": "What do you see, and what do you feel, when a bulb has been on?",
-     "steps": [
-      "The bulb gives off light, so you can see it glow.",
-      "A lit bulb also gets warm, so some energy is heat.",
-      "Electrical energy becomes light and heat.",
-      "Answer: light and heat ✔"
-     ],
-     "explain": "A glowing bulb changes electrical energy mostly into light and heat."
-    },
-    {
-     "q": "Which set has the three parts a circuit needs?",
-     "choices": [
-      "a magnet, water, and a switch only",
-      "a power source, wires, and a device that uses current",
-      "only a light bulb",
-      "rubber gloves and a wooden stick"
-     ],
-     "a": 1,
-     "hint": "Where does the energy come from, how does it travel, and what uses it?",
-     "steps": [
-      "A power source, such as a battery, supplies the energy.",
-      "Wires make the path for the charges.",
-      "A device, such as a bulb, uses the current.",
-      "Answer: power source, wires, and a device ✔"
-     ],
-     "explain": "A circuit needs a power source, wires, and a device that uses current."
-    },
-    {
-     "q": "Which list is made of electrical conductors?",
-     "choices": [
-      "rubber, wood, glass, and plastic",
-      "iron, steel, copper, and aluminum",
-      "paper, cloth, and chalk only",
-      "air and foam mats"
-     ],
-     "a": 1,
-     "hint": "A conductor lets electric charges move through it easily. Which materials are metals often used as wires or paths?",
-     "steps": [
-      "Iron, steel, copper, and aluminum let electricity move through them easily.",
-      "Rubber, wood, glass, and many plastics are poor conductors (insulators).",
-      "Wires are often made of copper or another metal.",
-      "Answer: iron, steel, copper, and aluminum ✔"
-     ],
-     "explain": "Iron, steel, copper, and aluminum are conductors."
-    },
-    {
-     "q": "Electricity is best described as…",
-     "choices": [
-      "the presence and flow of electric charges",
-      "only the heat from a fireplace",
-      "a kind of sound wave",
-      "a type of plant energy"
+      "stronger when objects have more mass, and weaker when they are farther apart",
+      "stronger when objects are farther apart",
+      "exactly the same for the Sun and a pebble, no matter their mass",
+      "a contact force that works only when two objects touch"
      ],
      "a": 0,
-     "hint": "Think about charges that can sit still or move along a path.",
+     "hint": "Think about mass and distance. Why does the Sun’s pull compare the way it does with Earth’s?",
      "steps": [
-      "Electric charges can be present on an object.",
-      "When those charges flow, they can make a device work.",
-      "That presence and flow is electricity.",
-      "Answer: presence and flow of electric charges ✔"
+      "Gravity is a force at a distance, not a contact-only force.",
+      "It gets weaker, not stronger, as distance increases.",
+      "More mass means a stronger pull, so the Sun’s gravity is stronger than Earth’s.",
+      "Gravity is stronger with more mass and weaker with more distance ✔"
      ],
-     "explain": "Electricity is the presence and flow of electric charges."
+     "explain": "Newton described gravity as stronger when objects have more mass and weaker when they are farther apart."
     },
     {
-     "q": "Which material would be a poor path for electric current?",
+     "q": "Like magnetic poles…",
      "choices": [
-      "a copper wire",
-      "an aluminum post",
-      "a steel bolt",
-      "a rubber grip on a jump rope"
+      "pull together",
+      "push apart",
+      "only work if the magnets are touching",
+      "pull on wood the same way they pull on iron"
      ],
-     "a": 3,
-     "hint": "Which choice is not a metal conductor?",
+     "a": 1,
+     "hint": "Magnets can act at a distance. Think about what happens when two north poles face each other.",
      "steps": [
-      "Copper, aluminum, and steel are conductors.",
-      "Rubber does not let electricity move through it easily.",
-      "So a rubber grip is a poor path for current.",
-      "Answer: a rubber grip ✔"
+      "Opposite poles pull together, but like poles do the opposite.",
+      "Like poles push apart, or repel.",
+      "Magnets can act without touching, and they pull on steel or iron, not in the same way on wood.",
+      "Like magnetic poles push apart ✔"
      ],
-     "explain": "Rubber is a poor conductor, so it is a poor path for electric current."
+     "explain": "Like poles push apart; opposite poles pull together. Magnets pull on steel or iron."
+    },
+    {
+     "q": "Friction is…",
+     "choices": [
+      "a force between touching surfaces that slows or stops motion",
+      "a force that only speeds objects up",
+      "the amount of material in an object",
+      "another word for a hypothesis"
+     ],
+     "a": 0,
+     "hint": "Think about sliding in socks on a smooth floor versus trying to slide on a rough carpet.",
+     "steps": [
+      "The amount of material in an object is mass, not friction.",
+      "A hypothesis is an if/then idea you can test, not a force.",
+      "Friction acts between surfaces that touch and usually slows or stops motion. Rough surfaces typically have more friction than smooth ones.",
+      "Friction is a force between touching surfaces that slows or stops motion ✔"
+     ],
+     "explain": "Friction is a force between touching surfaces that slows or stops motion. Air resistance is friction in air."
+    },
+    {
+     "q": "Aniston tests how far a toy car rolls after a push. In a fair test, she should…",
+     "choices": [
+      "change every variable at once so the test goes faster",
+      "change only one variable and keep the others the same",
+      "skip extra trials, because one try is always enough",
+      "avoid writing a hypothesis"
+     ],
+     "a": 1,
+     "hint": "A fair test is set up so you can tell which change caused the result.",
+     "steps": [
+      "If you change many things at once, you cannot tell which change mattered.",
+      "Scientists often run multiple trials and start with a hypothesis, often in if/then form.",
+      "Change only one variable and keep the rest the same.",
+      "A fair test changes only one variable ✔"
+     ],
+     "explain": "In a fair test, change only one variable and keep the others the same. Multiple trials help you check the result."
+    },
+    {
+     "q": "Scientists mainly ________, and engineers mainly ________.",
+     "choices": [
+      "answer questions; solve problems",
+      "solve problems; answer questions",
+      "invent only and never test ideas",
+      "avoid hypotheses and avoid prototypes"
+     ],
+     "a": 0,
+     "hint": "Both groups investigate, but their main goals are different.",
+     "steps": [
+      "Scientists run investigations to answer questions about how the world works.",
+      "Engineers use design, prototypes, and tests to solve problems.",
+      "Both may use tests, hypotheses, or prototypes — the difference is the main goal.",
+      "Scientists answer questions; engineers solve problems ✔"
+     ],
+     "explain": "Scientists answer questions; engineers solve problems."
+    },
+    {
+     "q": "Aniston rolls a bowling ball and a tennis ball with the same force. What should happen?",
+     "choices": [
+      "The bowling ball travels farther, because greater mass always means more motion.",
+      "The tennis ball has more acceleration and moves farther, because it has less mass.",
+      "Both always travel the exact same distance, because the force is the same.",
+      "Mass has no effect on motion."
+     ],
+     "a": 1,
+     "hint": "Acceleration depends on both force and mass. A greater mass means less acceleration from the same force.",
+     "steps": [
+      "The force is the same, but the masses are not.",
+      "The bowling ball has greater mass, so it accelerates less.",
+      "The tennis ball has less mass, so the same force changes its motion more and it moves farther.",
+      "The tennis ball moves farther ✔"
+     ],
+     "explain": "Greater force means more acceleration; greater mass means less. With the same force, the lighter tennis ball moves farther."
     }
    ]
   },
@@ -743,9 +747,9 @@ window.WEEK = {
    "key": "floor",
    "name": "Floor Exercise",
    "subject": "Social Studies",
-   "topic": "Colonial inventions & events leading to the Revolution",
+   "topic": "Political ideas & the Revolution grows",
    "icon": "assets/floor.webp",
-   "color": "#ff6b8a",
+   "color": "#c9a0ff",
    "skills": [
     "Opening Pose",
     "Round-off",
@@ -768,178 +772,178 @@ window.WEEK = {
    ],
    "notes": [
     {
-     "t": "Technology",
-     "b": "Technology is using scientific knowledge for practical jobs. New tools can raise productivity — how much work gets done in the same time."
+     "t": "Three views of the Revolution",
+     "b": "Before the Revolution, the colonists were British subjects. Patriots wanted independence. Loyalists wanted to stay British. Undecideds were unsure, and they were the largest group. Famous Patriots included Jefferson, Patrick Henry, Washington, Franklin, Thomas Paine, Paul Revere, Salem Poor, Peter Salem, and James Armistead. Loyalists included William Franklin — the son of Patriot Benjamin Franklin — along with people such as Hutchinson. Women such as Mercy Otis Warren, Abigail Adams, and Phillis Wheatley Peters also took part in the debate."
     },
     {
-     "t": "Cotton gin (1793)",
-     "b": "Eli Whitney’s cotton gin used hooks or wires and a rotating brush to pull sticky seeds from short-staple cotton much faster than by hand. Cotton became more profitable, which helped Northern textile mills but also increased the demand for land and for enslaved labor. Enslavement was cruel and wrong."
+     "t": "Propaganda and boycotts",
+     "b": "People used propaganda — posters, speeches, pamphlets, art, and newspapers — to try to persuade others. The Daughters of Liberty were women who boycotted British goods."
     },
     {
-     "t": "Steel plow (1837)",
-     "b": "John Deere’s curved steel plow worked better than wood or iron plows in sticky Midwestern soil. Soil did not cling as much, so farmers could plow more rows more quickly."
+     "t": "Common Sense, 1776",
+     "b": "Thomas Paine’s pamphlet Common Sense, published in 1776, urged the colonies to become independent."
     },
     {
-     "t": "Franklin’s inventions",
-     "b": "The Franklin stove (1742) used less wood and made more heat with less smoke than an open fireplace. Franklin’s bifocals (1784) put distance lenses on top and near-vision lenses on the bottom, so a person did not have to switch glasses."
+     "t": "Rising conflict",
+     "b": "Patrick Henry declared, “Give me liberty or give me death.” In March 1774, the Coercive Acts included a law that closed Boston harbor."
     },
     {
-     "t": "Debt and taxes",
-     "b": "The French and Indian War left Britain in debt. Britain then taxed the colonies to help pay that debt. Colonists protested “taxation without representation” — taxes set in Parliament, where they had no elected voice — and many boycotted British goods."
+     "t": "Riders who spread the warning",
+     "b": "Riders warned that British troops were coming. Paul Revere, a silversmith, is remembered for lantern signals and for taking part in the Boston Tea Party in 1773. William Dawes was a tanner. Samuel Prescott was a doctor. Israel Bissell rode a very long route, and 16-year-old Sybil Ludington warned colonists about a raid on Danbury."
     },
     {
-     "t": "Key laws",
-     "b": "The Proclamation of 1763 tried to stop westward settlement beyond the Appalachians. The Sugar Act (1764) taxed imports such as sugar. The Stamp Act (1765) taxed printed items such as newspapers and legal papers. The Townshend Acts (1767) taxed imports including glass, paint, paper, and tea."
+     "t": "Lexington and Concord",
+     "b": "Fighting at Lexington and Concord in April 1775 began the war. In 1837, Emerson’s poem “Concord Hymn” called it “the shot heard round the world.” People still disagree about who fired first. The war lasted eight years."
     },
     {
-     "t": "Resistance grows",
-     "b": "Committees of Correspondence shared news so colonies could plan together. After the Boston Tea Party, Britain’s Coercive Acts tried to punish Massachusetts, but the pressure helped unite the colonies instead of isolating them."
+     "t": "Congress and the army",
+     "b": "The Second Continental Congress met in May 1775 in Philadelphia. It created the Continental Army and chose George Washington as commander in chief, in part because of his experience in the French and Indian War. The Olive Branch Petition was an attempt to seek peace even as the conflict grew. Militias were citizen soldiers who used their own weapons to defend their communities; minutemen were ready to fight at a minute’s notice. The Sons of Liberty had formed to protest the Stamp Act. British soldiers were often called redcoats."
     }
    ],
    "questions": [
     {
-     "q": "What did Eli Whitney’s cotton gin do?",
+     "q": "Colonists who wanted independence from Britain were called…",
      "choices": [
-      "It planted corn in neat rows.",
-      "It separated sticky seeds from cotton much faster than by hand.",
-      "It printed newspapers.",
-      "It heated a whole house with less wood."
+      "Loyalists",
+      "Patriots",
+      "redcoats",
+      "Undecideds"
      ],
      "a": 1,
-     "hint": "Think about what made cleaning cotton slow before this machine.",
+     "hint": "Match each group to its view: stay British, become independent, or not sure yet.",
      "steps": [
-      "Short-staple cotton had sticky seeds that were hard to pick out by hand.",
-      "The cotton gin used hooks or wires and a brush to pull the seeds out quickly.",
-      "Faster cleaning made cotton much more profitable.",
-      "It also increased the demand for land and for enslaved labor, which was cruel and wrong. Answer: it separated seeds from cotton ✔"
+      "Loyalists wanted to stay British.",
+      "Undecideds were unsure — and they were the largest group.",
+      "Redcoats was a name for British soldiers, not a colonial political group.",
+      "Patriots wanted independence ✔"
      ],
-     "explain": "The cotton gin separated seeds from cotton much faster than by hand."
+     "explain": "Patriots wanted independence. Loyalists wanted to stay British. Undecideds were unsure."
     },
     {
-     "q": "Why was John Deere’s steel plow especially useful in the Midwest?",
+     "q": "According to this week’s lesson, which group of colonists was the largest?",
      "choices": [
-      "It printed legal papers faster.",
-      "Sticky soil did not cling to the steel as much, so farmers could plow more quickly.",
-      "It cleaned cotton seeds.",
-      "It was used only on ships."
+      "Patriots",
+      "Loyalists",
+      "Undecideds",
+      "redcoats"
      ],
-     "a": 1,
-     "hint": "Wood and iron plows had a problem in sticky soil. What did steel change?",
+     "a": 2,
+     "hint": "Many people had not yet chosen a side. Which label did the lesson give that group?",
      "steps": [
-      "Midwestern soil could cling to older wood or iron plows and slow the work.",
-      "The curved steel plow shed that soil more easily.",
-      "Farmers could plow more rows in less time.",
-      "Answer: soil did not cling as much, so plowing was faster ✔"
+      "Patriots and Loyalists both had famous leaders, but neither was described as the largest group.",
+      "Redcoats were British soldiers, not a group of colonists choosing sides.",
+      "Undecideds were colonists who were still unsure, and the lesson says they were the largest group.",
+      "Undecideds were the largest group ✔"
      ],
-     "explain": "Deere’s steel plow shed sticky Midwestern soil, so farming went faster."
+     "explain": "Undecideds — colonists who were still unsure — were the largest group. Before the Revolution, the colonists were British subjects."
     },
     {
-     "q": "What was special about Benjamin Franklin’s bifocal lenses?",
+     "q": "In 1776, Thomas Paine published a pamphlet that urged independence. It was called…",
      "choices": [
-      "They were only for seeing far away.",
-      "Distance lenses were on top and near-vision lenses were on the bottom, so a person did not have to switch glasses.",
-      "They were used to plow fields.",
-      "They heated a room."
-     ],
-     "a": 1,
-     "hint": "Bifocals put two kinds of lenses into one pair of glasses.",
-     "steps": [
-      "The top part was for seeing far away.",
-      "The bottom part was for seeing close up, such as when reading.",
-      "That way a person did not have to keep changing glasses.",
-      "Answer: distance on top, near vision on the bottom ✔"
-     ],
-     "explain": "Bifocals combined distance (top) and near-vision (bottom) lenses in one pair."
-    },
-    {
-     "q": "After the French and Indian War, why did Britain start taxing the colonies more heavily?",
-     "choices": [
-      "The war had left Britain in debt, and leaders wanted the colonies to help pay it.",
-      "Britain had banned all trade forever.",
-      "The colonies had asked for higher taxes.",
-      "France was now ruling the colonies."
+      "Common Sense",
+      "The Olive Branch Petition",
+      "Concord Hymn",
+      "The Stamp Act"
      ],
      "a": 0,
-     "hint": "Wars are expensive. Who was left with a large bill?",
+     "hint": "This was a pamphlet, not a law and not a poem written many years later.",
      "steps": [
-      "Britain and France had fought a costly war in North America.",
-      "Britain won, but it was left with a large debt.",
-      "New colonial taxes were meant to help pay that debt.",
-      "Answer: Britain was in debt ✔"
+      "The Stamp Act was a British tax law from earlier years, not a 1776 pamphlet.",
+      "The Olive Branch Petition was an appeal for peace, not Paine’s call for independence.",
+      "Concord Hymn is a poem Emerson wrote in 1837.",
+      "Paine’s 1776 pamphlet was Common Sense ✔"
      ],
-     "explain": "Britain taxed the colonies more because the war had left it in debt."
+     "explain": "Thomas Paine’s Common Sense (1776) urged the colonies to become independent."
     },
     {
-     "q": "What did the Proclamation of 1763 try to do?",
+     "q": "The Daughters of Liberty were…",
      "choices": [
-      "Give every colonist a seat in Parliament.",
-      "Restrict westward settlement beyond the Appalachian Mountains.",
-      "Repeal all taxes on tea.",
-      "Build textile mills in the South."
+      "a British army unit of redcoats",
+      "women who boycotted British goods",
+      "the writers of Common Sense",
+      "the riders who warned Lexington"
      ],
      "a": 1,
-     "hint": "Think about a line along the Appalachian Mountains and why Britain wanted colonists to stay east of it.",
+     "hint": "Think about how some women supported the Patriot cause without serving in the army.",
      "steps": [
-      "Britain wanted to avoid new conflicts farther west.",
-      "The proclamation told colonists not to settle beyond the Appalachians.",
-      "Many colonists disliked the limit and some ignored it.",
-      "Answer: it restricted westward settlement ✔"
+      "Common Sense was written by Thomas Paine, not by this group.",
+      "The midnight riders were people such as Revere, Dawes, Prescott, and Ludington.",
+      "The Daughters of Liberty were women who refused to buy British goods — a boycott.",
+      "They were women who boycotted British goods ✔"
      ],
-     "explain": "The Proclamation of 1763 restricted settlement west of the Appalachians."
+     "explain": "The Daughters of Liberty were women who boycotted British goods. Propaganda such as posters, speeches, pamphlets, art, and newspapers also tried to persuade people."
     },
     {
-     "q": "The Stamp Act taxed which kind of goods?",
+     "q": "The Coercive Acts of March 1774 included a law that…",
      "choices": [
-      "Only barrels of fish",
-      "Printed items such as newspapers, legal papers, pamphlets, and playing cards",
-      "Only Midwestern steel plows",
-      "Only cotton shipped to mills"
+      "opened Boston harbor to even more trade",
+      "made George Washington king",
+      "ended the war after eight years",
+      "closed Boston harbor"
      ],
-     "a": 1,
-     "hint": "The name is a clue: a stamp was required on certain papers.",
+     "a": 3,
+     "hint": "These British laws were meant to punish Boston after earlier protests. What happened to the port?",
      "steps": [
-      "A tax stamp had to appear on many printed items.",
-      "That list included newspapers, legal papers, pamphlets, almanacs, and cards.",
-      "It was not a tax on plows or fish.",
-      "Answer: printed items ✔"
+      "The acts did not open the harbor or end the war.",
+      "Washington later became commander of the Continental Army, not a king.",
+      "One of the Coercive Acts closed Boston harbor.",
+      "The Coercive Acts closed Boston harbor ✔"
      ],
-     "explain": "The Stamp Act taxed printed items such as newspapers and legal papers."
+     "explain": "In March 1774, the Coercive Acts included a law that closed Boston harbor. Patrick Henry later declared, “Give me liberty or give me death.”"
     },
     {
-     "q": "What did colonists mean by “taxation without representation”?",
+     "q": "Which midnight rider was 16 years old and warned colonists about a raid on Danbury?",
      "choices": [
-      "They enjoyed paying any tax Parliament chose.",
-      "They were being taxed by Britain but had no elected voice in Parliament.",
-      "They had more votes than the King.",
-      "All taxes had already been repealed."
+      "Sybil Ludington",
+      "Paul Revere",
+      "George Washington",
+      "Thomas Paine"
      ],
-     "a": 1,
-     "hint": "Representation means having someone who speaks and votes for you in the lawmaking body.",
+     "a": 0,
+     "hint": "Several riders spread warnings. This one was a teenage girl, and the town in the warning was Danbury.",
      "steps": [
-      "Parliament in Britain passed the new tax laws.",
-      "The colonies did not elect members of that Parliament.",
-      "Colonists argued it was unfair to be taxed with no voice there.",
-      "Answer: taxed with no elected voice in Parliament ✔"
+      "Paul Revere, a silversmith, is remembered for lantern signals and for the Boston Tea Party in 1773.",
+      "Washington became commander in chief later, and Paine wrote Common Sense.",
+      "Sybil Ludington was 16 and warned colonists about a raid on Danbury.",
+      "Sybil Ludington ✔"
      ],
-     "explain": "“Taxation without representation” meant taxes set in Parliament, where colonists had no elected voice."
+     "explain": "Sybil Ludington, age 16, warned colonists about a raid on Danbury. Other riders included Paul Revere, William Dawes, Samuel Prescott, and Israel Bissell."
     },
     {
-     "q": "How did the Committees of Correspondence help the colonies?",
+     "q": "The fighting at Lexington and Concord in April 1775…",
      "choices": [
-      "They collected the Stamp Act tax for Britain.",
-      "They exchanged information so colonies could coordinate resistance.",
-      "They built Franklin stoves.",
-      "They enforced the Proclamation line."
+      "ended the war",
+      "began the war",
+      "was the meeting of the Second Continental Congress",
+      "was the year Common Sense was published"
      ],
      "a": 1,
-     "hint": "A committee that corresponds is one that writes and shares news.",
+     "hint": "Place this event on the timeline: 1774 Coercive Acts, April 1775 fighting, May 1775 Congress, 1776 Common Sense.",
      "steps": [
-      "The committees sent letters and news from colony to colony.",
-      "Sharing information helped them plan boycotts and other resistance together.",
-      "They were not a tax office and they did not build stoves.",
-      "Answer: they exchanged information to coordinate resistance ✔"
+      "Common Sense was published in 1776, after this fighting.",
+      "The Second Continental Congress met in May 1775 in Philadelphia, after the April battles.",
+      "The war lasted eight years, so April 1775 was the beginning, not the end.",
+      "Lexington and Concord began the war ✔"
      ],
-     "explain": "Committees of Correspondence shared news so the colonies could plan resistance together."
+     "explain": "Lexington and Concord in April 1775 began the war. Emerson’s 1837 “Concord Hymn” later called it “the shot heard round the world.” People disagree about who fired first."
+    },
+    {
+     "q": "In May 1775, the Second Continental Congress met in Philadelphia and…",
+     "choices": [
+      "elected Thomas Paine as king",
+      "closed Boston harbor",
+      "created the Continental Army and chose George Washington as commander in chief",
+      "wrote “Concord Hymn”"
+     ],
+     "a": 2,
+     "hint": "This meeting had to organize a real army after the fighting had already begun.",
+     "steps": [
+      "Paine was a writer, not a king, and Emerson wrote “Concord Hymn” in 1837.",
+      "Closing Boston harbor was part of the Coercive Acts in 1774.",
+      "The Congress created the Continental Army and chose Washington, who had French and Indian War experience, as commander in chief.",
+      "It created the Continental Army and chose Washington ✔"
+     ],
+     "explain": "The Second Continental Congress (May 1775, Philadelphia) created the Continental Army and chose George Washington as commander in chief. The Olive Branch Petition was an attempt to seek peace. The war lasted eight years."
     }
    ]
   }
