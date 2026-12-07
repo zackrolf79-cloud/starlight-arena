@@ -1,6 +1,6 @@
 /* =====================================================================
    WEEK CONTENT FILE — swap this file each week (see README.md).
-   Week of Nov 30, 2026 · meet theme: Frost Harbor Classic (see themes.md).
+   Week of Dec 7, 2026 · meet theme: Beacon Ridge Classic (see themes.md).
    Questions are ORIGINAL AI-made practice written about the same concepts
    as the lessons; none are copied from GVA lessons, quizzes, tests, or
    activity sheets. Hints + coach walk-through come before the answer.
@@ -8,125 +8,125 @@
    Optional "wrestle" block overrides belt names, moves and opponents.
    ===================================================================== */
 window.WEEK = {
- "id": "2026-wk-nov30",
- "title": "Frost Harbor Classic",
- "subtitle": "Week of Nov 30 · Grade 5",
+ "id": "2026-wk-dec07",
+ "title": "Beacon Ridge Classic",
+ "subtitle": "Week of Dec 7 · Grade 5",
  "athleteName": "Aniston",
  "theme": {
   "background": "assets/arena.webp",
   "podium": "assets/podium.webp",
   "gymnast": "assets/gym/starlight-hero.webp",
-  "accent": "#7dffd4",
-  "accent2": "#ff6ea8",
+  "accent": "#ffc14d",
+  "accent2": "#7a8cff",
   "gold": "#ffd34d",
   "leotard": [
-   "#16486a",
-   "#7dffd4",
-   "#ff6ea8"
+   "#1a2458",
+   "#ffc14d",
+   "#7a8cff"
   ],
   "hair": "#6b3b1f",
   "skin": "#f3c39b"
  },
  "wrestle": {
-  "show": "Frost Harbor Throwdown",
+  "show": "Beacon Ridge Throwdown",
   "ev": {
    "vault": {
-    "name": "Fraction Product Rumble Championship",
+    "name": "Estimate & Divide Rumble Championship",
     "moves": [
-     "Benchmark Lock-Up",
-     "Whole-Over-One Shoulder Block",
-     "Repeated-Addition Crossbody",
-     "Fraction-Times-Fraction Suplex Toss",
-     "Mixed-to-Improper Dropkick",
-     "Product-Shrink Tuck Flip",
-     "Distributive Moonsault",
+     "Estimate Lock-Up",
+     "Less-Than-One Shoulder Block",
+     "Greater-Than-One Crossbody",
+     "Fraction-as-Division Suplex Toss",
+     "Mixed-Quotient Dropkick",
+     "Whole-by-Unit Tuck Flip",
+     "Unit-by-Whole Moonsault",
      "Top-Rope Cheetah Pounce!"
     ]
    },
    "bars": {
-    "name": "Tense Shift Slam Championship",
+    "name": "Word-Study Slam Championship",
     "moves": [
-     "Tense-Shift Lock-Up",
-     "Perfect-Tense Shoulder Block",
-     "Pronoun-Number Crossbody",
-     "Conjunction Suplex Toss",
-     "Interjection Dropkick",
-     "Figurative Tuck Flip",
-     "Fluency Moonsault",
+     "Root Lock-Up",
+     "Prefix Shoulder Block",
+     "Suffix Crossbody",
+     "Decoding Suplex Toss",
+     "Fluency Dropkick",
+     "Interjection Tuck Flip",
+     "Perfect-Tense Moonsault",
      "Top-Rope Cheetah Pounce!"
     ]
    },
    "beam": {
-    "name": "Force & Motion Championship",
+    "name": "Balanced Force Championship",
     "moves": [
-     "Push-Pull Lock-Up",
-     "Gravity Shoulder Block",
-     "Magnet Crossbody",
-     "Friction Suplex Toss",
-     "Fair-Test Dropkick",
-     "Mass-and-Force Tuck Flip",
-     "Air-Resistance Moonsault",
+     "Balanced-Force Lock-Up",
+     "Unbalanced Shoulder Block",
+     "Gravity Crossbody",
+     "Newton-Arrow Suplex Toss",
+     "Force-Pair Dropkick",
+     "Fair-Test Tuck Flip",
+     "Mass-and-Friction Moonsault",
      "Top-Rope Cheetah Pounce!"
     ]
    },
    "floor": {
-    "name": "Revolution Road Championship",
+    "name": "Independence Road Championship",
     "moves": [
-     "Patriot Lock-Up",
-     "Common-Sense Shoulder Block",
-     "Olive-Branch Crossbody",
-     "Midnight-Ride Suplex Toss",
-     "Lexington Dropkick",
-     "Minuteman Tuck Flip",
-     "Continental Moonsault",
+     "Declaration Lock-Up",
+     "Unalienable Shoulder Block",
+     "Grievance Crossbody",
+     "Trenton Suplex Toss",
+     "Saratoga Dropkick",
+     "Valley-Forge Tuck Flip",
+     "Yorktown Moonsault",
      "Top-Rope Cheetah Pounce!"
     ]
    }
   },
   "opp": {
    "vault": {
-    "name": "The Product Shrinker",
-    "tag": "the Always-Bigger Brawler",
-    "color": "#7dffd4",
+    "name": "The Quotient Quibbler",
+    "tag": "the Fair-Share Fake",
+    "color": "#ffc14d",
     "taunts": [
-     "Multiply ALWAYS makes a number bigger!",
-     "A fraction times a whole? That's bigger than both!",
-     "Convert mixed numbers? Never!"
+     "Multiplying by a fraction ALWAYS makes a number bigger!",
+     "A fraction is not a division problem!",
+     "How many fifths in 4? That's smaller, obviously!"
     ],
-    "boo": "The Product Shrinker pretends every product grows!"
+    "boo": "The Quotient Quibbler pretends every product grows and every quotient shrinks!"
    },
    "bars": {
-    "name": "The Tense Twister",
-    "tag": "the Shift Saboteur",
-    "color": "#ff6ea8",
+    "name": "The Root Wrecker",
+    "tag": "the Affix Annihilator",
+    "color": "#7a8cff",
     "taunts": [
-     "Yesterday I jump, tomorrow I jumped!",
-     "The team took a bow, so SHE must be proud!",
-     "Perfect tenses? Perfectly confusing!"
+     "struct means to smash, of course!",
+     "Fluency is just reading as FAST as you can!",
+     "Prefixes? I just guess and hope!"
     ],
-    "boo": "The Tense Twister shifts every verb and pronoun!"
+    "boo": "The Root Wrecker smashes every root and guesses every prefix!"
    },
    "beam": {
-    "name": "The Mass Menace",
-    "tag": "the Heavyweight Heeler",
-    "color": "#58b8ff",
+    "name": "The Balance Breaker",
+    "tag": "the Equal-Force Fakir",
+    "color": "#5ee0c0",
     "taunts": [
-     "Heavier always flies FARTHER!",
-     "Friction? I never slow down!",
+     "Equal forces still send you flying!",
+     "Gravity is a magnet stuck to the floor!",
      "Same force, same motion — mass doesn't matter!"
     ],
-    "boo": "The Mass Menace ignores mass and friction!"
+    "boo": "The Balance Breaker pretends equal forces still change your motion!"
    },
    "floor": {
-    "name": "Lord Loyalist",
-    "tag": "the Crown's Champion",
-    "color": "#c9a0ff",
+    "name": "Lord Grievance",
+    "tag": "the Declaration Denier",
+    "color": "#ff7a9c",
     "taunts": [
-     "Stay British — independence is nonsense!",
-     "Common Sense? I have none of it!",
-     "No Continental Army in MY ring!"
+     "Unalienable rights? I'll take them whenever I like!",
+     "Saratoga changed nothing!",
+     "The Declaration is just a friendly letter!"
     ],
-    "boo": "Lord Loyalist demands the ring stay loyal to the Crown!"
+    "boo": "Lord Grievance tries to snatch rights the Declaration says are unalienable!"
    }
   }
  },
@@ -135,9 +135,9 @@ window.WEEK = {
    "key": "vault",
    "name": "Vault",
    "subject": "Math",
-   "topic": "Fraction add/sub review & multiplying fractions and mixed numbers",
+   "topic": "Estimating fraction products, fractions as division & dividing unit fractions",
    "icon": "assets/vault.webp",
-   "color": "#7dffd4",
+   "color": "#ffc14d",
    "skills": [
     "Power Run",
     "Round-off Entry",
@@ -160,178 +160,170 @@ window.WEEK = {
    ],
    "notes": [
     {
-     "t": "Benchmark estimates",
-     "b": "Before you calculate, round each fraction part to 0, 1/2 or 1. A tiny top (like 1/8) is about 0; a top near half the bottom is about 1/2; a top almost as big as the bottom (like 5/6) is about 1. Then add or subtract the rounded values to check if an exact answer is reasonable."
+     "t": "Does the product grow, shrink, or stay?",
+     "b": "Estimate before you multiply. Multiplying by 1 leaves a number the same. Multiplying by a number greater than 1, including mixed numbers and improper fractions, makes the product larger than the other factor. Multiplying by a number less than 1, such as a proper fraction, makes the product smaller than the other factor."
     },
     {
-     "t": "Unlike denominators first",
-     "b": "To add or subtract fractions or mixed numbers, rewrite the fraction parts as equivalent fractions with a common denominator, often a common multiple of the bottoms, before you combine them. Regroup (borrow or rename a whole) if you need to."
+     "t": "A fraction is a division",
+     "b": "A fraction a/b means a ÷ b: the numerator is the dividend (how many parts you have) and the denominator is the divisor (how many equal parts the whole is split into). You can also write a division as a fraction: 11 ÷ 4 = 11/4, then convert to a mixed number if you need to, 2 3/4."
     },
     {
-     "t": "Whole number × fraction",
-     "b": "Multiplication can mean repeated addition: 3 × 1/4 = 1/4 + 1/4 + 1/4 = 3/4. A reliable method: write the whole number over 1, multiply the numerators, multiply the denominators, then write an improper fraction as a mixed number if you need to. Multiplication is commutative, so 4 × 1/2 = 1/2 × 4."
+     "t": "Check with the inverse",
+     "b": "Multiplication undoes division. If 3/5 = 3 ÷ 5, then 3/5 × 5 should equal 3. This is a quick way to check that a fraction and a division equation match."
     },
     {
-     "t": "Does the product grow or shrink?",
-     "b": "Estimate first. If one factor is greater than 1, the product is larger than the other factor (4 × 1 1/2 = 6). If a factor is less than 1, the product is smaller than the other factor (3 × 3/4 = 2 1/4, which is less than 3). Multiplying by 1, or by a fraction equal to 1 such as 12/12, leaves the other factor the same."
+     "t": "Whole number ÷ unit fraction",
+     "b": "A unit fraction has 1 in the numerator, like 1/4. Dividing a whole by a unit fraction asks how many of those fractional parts fit in the whole. 3 ÷ 1/4 asks, 'How many fourths are in 3?' You can think of 3 ones, each split into 4 fourths, so 12 fourths. Without a model: write the whole number as a fraction over 1, then divide numerators and denominators, or think 'how many unit pieces fit.'"
     },
     {
-     "t": "Fraction × fraction",
-     "b": "Multiply the numerators, then multiply the denominators. The new denominator is the total number of equal parts; the new numerator is how many of those parts are in the product. Example: 1/2 × 1/4 = 1/8 (half of a fourth). If both fractions are less than 1, the product is less than 1."
-    },
-    {
-     "t": "Mixed → improper",
-     "b": "Multiply the denominator by the whole number, add the numerator, and keep the same denominator. 2 1/3 → (3×2)+1 = 7, so 7/3. An improper fraction has a numerator larger than its denominator."
-    },
-    {
-     "t": "Multiply mixed numbers",
-     "b": "Convert each mixed number to an improper fraction, multiply numerators, multiply denominators, then convert the product back to a mixed number. You can also use the distributive property, such as 1 1/2 × 3/5 = (1 × 3/5) + (1/2 × 3/5)."
+     "t": "Unit fraction ÷ whole number",
+     "b": "Dividing a unit fraction by a whole number partitions that already-small piece into still smaller equal parts. 1/4 ÷ 5 means each of 5 equal shares of one-fourth, which is 1/20. A number line or area model can show the smaller pieces."
     }
    ],
    "questions": [
     {
-     "q": "Aniston packs 2 1/8 boxes of chalk on Monday and 3 5/6 boxes on Tuesday. About how many boxes is that in all?",
+     "q": "Aniston's vault run is 16 meters long. A drill run is 5/8 as long as that. Compare 16 × 5/8 with 16.",
      "choices": [
-      "about 4",
-      "about 5",
-      "about 6",
-      "about 8"
-     ],
-     "a": 2,
-     "hint": "Round each fraction part to the benchmark 0, 1/2 or 1, then add the rounded mixed numbers.",
-     "steps": [
-      "2 1/8: 1/8 is a tiny piece, so this is about 2.",
-      "3 5/6: 5/6 is almost a whole, so this is about 4.",
-      "2 + 4 = 6.",
-      "Estimate: about 6 boxes ✔"
-     ],
-     "explain": "2 1/8 ≈ 2 and 3 5/6 ≈ 4, so the total is about 6 boxes."
-    },
-    {
-     "q": "What is 4 1/6 − 1 1/3?",
-     "choices": [
-      "3 1/6",
-      "2 5/6",
-      "3 0/6",
-      "2 1/6"
-     ],
-     "a": 1,
-     "hint": "Use a common denominator of 6. You will need to regroup, because 1/6 is smaller than 1/3.",
-     "steps": [
-      "1/3 = 2/6, so the problem is 4 1/6 − 1 2/6.",
-      "1/6 is smaller than 2/6, so regroup: 4 1/6 = 3 7/6.",
-      "3 7/6 − 1 2/6 = 2 5/6.",
-      "4 1/6 − 1 1/3 = 2 5/6 ✔"
-     ],
-     "explain": "With a common denominator of 6, regroup 4 1/6 as 3 7/6, then subtract to get 2 5/6."
-    },
-    {
-     "q": "Which of these is an improper fraction?",
-     "choices": [
-      "3/8",
-      "1 2/5",
-      "9/4",
-      "2/5"
-     ],
-     "a": 2,
-     "hint": "An improper fraction has a numerator larger than its denominator, so its value is greater than 1.",
-     "steps": [
-      "3/8 and 2/5 both have a smaller top than bottom, so they are less than 1.",
-      "1 2/5 is a mixed number — a whole part plus a fraction part.",
-      "In 9/4, the numerator 9 is larger than the denominator 4.",
-      "9/4 is improper ✔"
-     ],
-     "explain": "9/4 is improper because 9 is larger than 4. 1 2/5 is a mixed number, not an improper fraction."
-    },
-    {
-     "q": "What is 3 × 2/5?",
-     "choices": [
-      "6/15",
-      "5/6",
-      "1 1/5",
-      "2/15"
-     ],
-     "a": 2,
-     "hint": "Write the whole number over 1, multiply the numerators, then multiply the denominators. Convert the improper fraction to a mixed number.",
-     "steps": [
-      "Write 3 as 3/1.",
-      "Multiply numerators: 3 × 2 = 6. Multiply denominators: 1 × 5 = 5. That is 6/5.",
-      "6 ÷ 5 = 1 remainder 1, so 6/5 = 1 1/5.",
-      "3 × 2/5 = 1 1/5 ✔"
-     ],
-     "explain": "3/1 × 2/5 = 6/5 = 1 1/5. (You can also think 2/5 + 2/5 + 2/5 = 6/5.)"
-    },
-    {
-     "q": "Aniston plans 5 vaults. She finishes 3/4 of them. Which statement is true about 5 × 3/4?",
-     "choices": [
-      "The product is greater than 5, because multiplication always makes a number bigger.",
-      "The product is less than 5, because 3/4 is less than 1.",
-      "The product equals 5, because multiplying by a fraction never changes a number.",
-      "The product is 0, because a fraction times a whole number is zero."
-     ],
-     "a": 1,
-     "hint": "Compare the fraction factor to 1. If a factor is less than 1, the product is smaller than the other factor.",
-     "steps": [
-      "3/4 is less than 1, so you are taking only part of 5.",
-      "5 × 3/4 = 15/4 = 3 3/4, which is less than 5.",
-      "Multiplication does not always make a number bigger.",
-      "The product is less than 5 because 3/4 is less than 1 ✔"
-     ],
-     "explain": "When one factor is less than 1, the product is smaller than the other factor. 5 × 3/4 = 3 3/4, which is less than 5."
-    },
-    {
-     "q": "A chalk bag is 3/5 full. Aniston uses 1/2 of the chalk that is in it. What fraction of a full bag did she use?",
-     "choices": [
-      "4/7",
-      "3/10",
-      "3/7",
-      "1/10"
-     ],
-     "a": 1,
-     "hint": "She used half of three-fifths of a bag. Multiply the two fractions: numerators together, denominators together.",
-     "steps": [
-      "Write the product 3/5 × 1/2.",
-      "Multiply numerators: 3 × 1 = 3.",
-      "Multiply denominators: 5 × 2 = 10.",
-      "She used 3/10 of a full bag ✔"
-     ],
-     "explain": "3/5 × 1/2 = 3/10 of a full bag."
-    },
-    {
-     "q": "What is 2 1/3 × 1/2?",
-     "choices": [
-      "1 1/6",
-      "2 1/6",
-      "1 1/3",
-      "7/5"
+      "The product is less than 16.",
+      "The product is greater than 16.",
+      "The product is equal to 16.",
+      "You cannot tell without finding the exact product."
      ],
      "a": 0,
-     "hint": "Convert the mixed number to an improper fraction first, then multiply.",
+     "hint": "Look at the size of 5/8 compared with 1, not at the size of 16.",
      "steps": [
-      "2 1/3 = (3×2+1)/3 = 7/3.",
-      "7/3 × 1/2 = 7/6.",
-      "7 ÷ 6 = 1 remainder 1, so 7/6 = 1 1/6.",
-      "2 1/3 × 1/2 = 1 1/6 ✔"
+      "5/8 is a proper fraction, so 5/8 is less than 1.",
+      "Multiplying a number by an amount less than 1 makes the product smaller than that number.",
+      "So 16 × 5/8 is less than 16.",
+      "The product is less than 16 ✔"
      ],
-     "explain": "2 1/3 = 7/3, and 7/3 × 1/2 = 7/6 = 1 1/6."
+     "explain": "Because 5/8 < 1, the product 16 × 5/8 is smaller than 16. (The exact product is 10, which checks the estimate.)"
     },
     {
-     "q": "What is 1 1/2 × 1 1/3?",
+     "q": "A replay of Aniston's floor routine has 1,250 views. A second clip is watched 2 1/4 times as often. Compare the second clip's views with 1,250.",
      "choices": [
-      "2",
-      "1 1/6",
-      "2 1/6",
-      "1 2/5"
+      "Fewer than 1,250 views",
+      "Exactly 1,250 views",
+      "More than 1,250 views",
+      "You cannot tell from the mixed number."
+     ],
+     "a": 2,
+     "hint": "Ask whether 2 1/4 is less than, equal to, or greater than 1.",
+     "steps": [
+      "2 1/4 is a mixed number greater than 1.",
+      "Multiplying by a number greater than 1 makes the product larger than the other factor.",
+      "So 1,250 × 2 1/4 is greater than 1,250.",
+      "The second clip has more than 1,250 views ✔"
+     ],
+     "explain": "2 1/4 > 1, so the second clip is viewed more often than 1,250 times."
+    },
+    {
+     "q": "Which product is greater than 36?",
+     "choices": [
+      "36 × 4/5",
+      "36 × 7/8",
+      "36 × 1",
+      "36 × 1 1/6"
+     ],
+     "a": 3,
+     "hint": "A product is greater than 36 only when the other factor is greater than 1.",
+     "steps": [
+      "4/5 and 7/8 are both less than 1, so those products are less than 36.",
+      "1 is equal to 1, so 36 × 1 equals 36.",
+      "1 1/6 is a mixed number greater than 1.",
+      "So 36 × 1 1/6 is greater than 36 ✔"
+     ],
+     "explain": "Only 1 1/6 is greater than 1, so only 36 × 1 1/6 is greater than 36."
+    },
+    {
+     "q": "Which equation matches the fraction 7/10?",
+     "choices": [
+      "7 ÷ 10",
+      "10 ÷ 7",
+      "7 × 10",
+      "10 − 7"
      ],
      "a": 0,
-     "hint": "Convert both mixed numbers to improper fractions, multiply, then simplify.",
+     "hint": "A fraction is the numerator divided by the denominator.",
      "steps": [
-      "1 1/2 = 3/2 and 1 1/3 = 4/3.",
-      "3/2 × 4/3 = 12/6.",
-      "12/6 = 2.",
-      "1 1/2 × 1 1/3 = 2 ✔"
+      "In 7/10, 7 is the numerator and 10 is the denominator.",
+      "The numerator is the dividend, and the denominator is the divisor.",
+      "So 7/10 means 7 ÷ 10.",
+      "7/10 = 7 ÷ 10 ✔"
      ],
-     "explain": "3/2 × 4/3 = 12/6 = 2."
+     "explain": "Write a fraction as division by putting the top number first: 7/10 = 7 ÷ 10."
+    },
+    {
+     "q": "Nine teammates share 23 practice ribbons equally. How many ribbons does each teammate get?",
+     "choices": [
+      "9/23",
+      "2 4/9",
+      "2 5/9",
+      "3 2/9"
+     ],
+     "a": 2,
+     "hint": "Write the division as a fraction, then convert the improper fraction to a mixed number.",
+     "steps": [
+      "Each share is 23 ÷ 9, which is the fraction 23/9.",
+      "9 goes into 23 two times, because 9 × 2 = 18.",
+      "The remainder is 23 − 18 = 5, so the leftover part is 5/9.",
+      "Each teammate gets 2 5/9 ribbons ✔"
+     ],
+     "explain": "23 ÷ 9 = 23/9 = 2 5/9 ribbons each."
+    },
+    {
+     "q": "How many 1/5-hour stretching blocks fit into 4 hours of practice?",
+     "choices": [
+      "4/5",
+      "5",
+      "16",
+      "20"
+     ],
+     "a": 3,
+     "hint": "This is a whole number divided by a unit fraction: how many fifths are in 4?",
+     "steps": [
+      "The question is 4 ÷ 1/5, or 'How many one-fifths fit in 4 wholes?'",
+      "Each whole hour has 5 fifths, and there are 4 hours.",
+      "4 × 5 = 20 fifths.",
+      "4 ÷ 1/5 = 20 ✔"
+     ],
+     "explain": "Four wholes contain 20 fifths, so 4 ÷ 1/5 = 20 stretching blocks."
+    },
+    {
+     "q": "Aniston has 1/2 of a bottle of chalk left and splits it equally among 5 events. How much of the bottle does each event get?",
+     "choices": [
+      "1/10",
+      "1/7",
+      "2/5",
+      "5/2"
+     ],
+     "a": 0,
+     "hint": "You are dividing a unit-style fraction by a whole number, which makes a smaller equal share.",
+     "steps": [
+      "The equation is 1/2 ÷ 5.",
+      "Dividing 1/2 into 5 equal parts gives a denominator of 2 × 5 = 10.",
+      "The numerator stays 1, so each share is 1/10.",
+      "1/2 ÷ 5 = 1/10 ✔"
+     ],
+     "explain": "Splitting one-half into 5 equal shares makes 1/10 of the bottle for each event."
+    },
+    {
+     "q": "Aniston multiplies her 20 practice vaults by 8/8. Compared with 20, what is true of the product?",
+     "choices": [
+      "The product is less than 20.",
+      "The product is equal to 20.",
+      "The product is greater than 20.",
+      "The product must be 0."
+     ],
+     "a": 1,
+     "hint": "Ask whether 8/8 is less than, equal to, or greater than 1.",
+     "steps": [
+      "8/8 means 8 equal parts out of 8, which is exactly 1.",
+      "Multiplying a number by 1 leaves that number the same.",
+      "So 20 × 8/8 = 20.",
+      "The product is equal to 20 ✔"
+     ],
+     "explain": "8/8 = 1, and multiplying by 1 does not change 20."
     }
    ]
   },
@@ -339,9 +331,9 @@ window.WEEK = {
    "key": "bars",
    "name": "Uneven Bars",
    "subject": "ELA",
-   "topic": "Verb tense, pronoun shifts & literacy skills review",
+   "topic": "Word study: roots, affixes, fluency & grammar",
    "icon": "assets/bars.webp",
-   "color": "#ff6ea8",
+   "color": "#7a8cff",
    "skills": [
     "Glide Kip",
     "Cast to Handstand",
@@ -364,178 +356,178 @@ window.WEEK = {
    ],
    "notes": [
     {
-     "t": "Keep tense consistent",
-     "b": "A tense shift is an unnecessary change of verb tense in writing, and it confuses the reader. If you start in the present (is juggling / mounts), stay in the present (is watching / waves). If you start in the past (juggled / mounted), stay in the past (watched / waved)."
+     "t": "Roots and affixes",
+     "b": "Many words are built from a root (or base) with prefixes in front and suffixes at the end, the way branches attach to a tree. A useful decoding plan is: look at the word and connect letters to sounds, break it into syllables, look at the root and affixes, then reread it carefully."
     },
     {
-     "t": "Perfect verb tenses",
-     "b": "Perfect tenses use a form of have plus a past participle. Past perfect: I had walked. Present perfect: I have walked. Future perfect: I will have walked. The same pattern works with other verbs, such as play (had played / have played / will have played) and write."
+     "t": "struct means build",
+     "b": "The root struct means build. You can hear it in words such as structure, construct, reconstruct, and instruct. If you know the root, you can often figure out a longer word."
     },
     {
-     "t": "Pronoun number shift",
-     "b": "A pronoun has to match the number of the word it renames. If the noun is plural (the gymnasts), use a plural pronoun (they), not a singular one (she, he, it). Also use the subject form they, not them, when the pronoun is the subject of the verb."
+     "t": "Prefixes that flip or twist meaning",
+     "b": "The prefixes il-, im-, and in- often mean not, as in incomplete or impossible. The prefix mis- means wrongly, as in mislabel or miscount. Reading the prefix first can unlock the whole word."
     },
     {
-     "t": "Conjunctions, prepositions, interjections",
-     "b": "Conjunctions join words or groups of words (and, but, or, so). Prepositions show a relationship, often of place or time (over, on, before, to). Interjections are sudden words that show feeling (Wow, Oh, Hey) and are often set off by a comma or an exclamation point."
+     "t": "Suffixes -ment and -tion",
+     "b": "The suffix -ment can mean a state of being or the act of doing something, as in amazement or government. The suffix -tion often turns a verb into a noun, as in constitution or declaration. Underline the suffix when you spell these words so you can see the base plus the ending."
     },
     {
-     "t": "Tense shows time and sequence",
-     "b": "Choose a tense on purpose to show when something happens. Future perfect (will have finished) is useful when one future action will already be complete before another future action begins."
+     "t": "Fluency is more than speed",
+     "b": "A fluency goal in this lesson is about 160 to 183 words correct per minute, but fluent reading also means accuracy, expression, and understanding. Racing without understanding is not fluency."
     },
     {
-     "t": "Poems and poetic elements",
-     "b": "A poem uses language chosen and arranged for meaning, sound, and rhythm. Poetic elements — verse, rhythm, rhyme, meter, imagery, repetition, and figurative language — help create meaning and theme."
+     "t": "Grammar to watch",
+     "b": "This week's standards also include explaining conjunctions, prepositions, and interjections, and using perfect verb tenses (had walked, have walked, will have walked) to show time and sequence."
     },
     {
-     "t": "Figurative language & personal narrative",
-     "b": "Figurative language goes beyond the literal meaning of the words (also called literary or non-literal language). A metaphor compares without like or as; a simile compares with like or as. A personal narrative is a true first-person story from the writer’s own experience. When you read aloud, aim for accuracy, a steady rate, and expression."
+     "t": "Votes for Women passage",
+     "b": "A fluency passage in the lesson tells how the Seneca Falls Convention in July 1848, led by Lucretia Mott and Elizabeth Cady Stanton, produced the Declaration of Sentiments, and how years of work led to the 19th Amendment in 1920, which gave women the right to vote."
     }
    ],
    "questions": [
     {
-     "q": "Which sentence keeps the verb tense consistent?",
+     "q": "In the words construction, reconstruct, and structure, the root struct means —",
      "choices": [
-      "Aniston mounts the beam and waved to the crowd.",
-      "Aniston mounted the beam and waves to the crowd.",
-      "Aniston mounts the beam and waves to the crowd.",
-      "Aniston is mounting the beam and waved to the crowd."
-     ],
-     "a": 2,
-     "hint": "Look at both verbs. They should be in the same time: both present, or both past.",
-     "steps": [
-      "Mounts and waves are both present. That pair stays consistent.",
-      "Mounts and waved mix present and past.",
-      "Mounted and waves mix past and present.",
-      "The consistent sentence is: Aniston mounts the beam and waves to the crowd ✔"
-     ],
-     "explain": "Keep verbs in the same tense. Mounts and waves are both present."
-    },
-    {
-     "q": "Which sentence is in the past perfect tense?",
-     "choices": [
-      "I have stuck the landing.",
-      "I will have stuck the landing.",
-      "I had stuck the landing before the buzzer.",
-      "I am sticking the landing."
-     ],
-     "a": 2,
-     "hint": "Past perfect uses had plus a past participle. Present perfect uses have or has. Future perfect uses will have.",
-     "steps": [
-      "I have stuck uses have, so it is present perfect.",
-      "I will have stuck is future perfect.",
-      "I had stuck uses had plus the past participle stuck, so it is past perfect.",
-      "I had stuck the landing before the buzzer ✔"
-     ],
-     "explain": "Past perfect is had + a past participle: I had stuck. Present perfect is have stuck; future perfect is will have stuck."
-    },
-    {
-     "q": "Which sentence fixes the pronoun number shift in “The gymnasts finished their routine, so she bowed to the judges”?",
-     "choices": [
-      "The gymnasts finished their routine, so she bowed to the judges.",
-      "The gymnasts finished their routine, so they bowed to the judges.",
-      "The gymnasts finished their routine, so it bowed to the judges.",
-      "The gymnasts finished their routine, so them bowed to the judges."
+      "to break",
+      "to build",
+      "to measure",
+      "to hide"
      ],
      "a": 1,
-     "hint": "The pronoun has to match the number of the word it renames. Gymnasts is plural.",
+     "hint": "Think about what you do when you construct a building or a structure.",
      "steps": [
-      "Gymnasts is plural, so the pronoun should be plural too.",
-      "She and it are singular, so they do not match gymnasts.",
-      "Them is plural, but it is not the subject form; the subject should be they.",
-      "They bowed matches the plural noun gymnasts ✔"
+      "Each of these words shares the same root, struct.",
+      "A structure is something that has been built, and to construct is to build.",
+      "So the root struct means to build.",
+      "struct = build ✔"
      ],
-     "explain": "They matches the plural noun gymnasts and is the correct subject form."
+     "explain": "The root struct means build, which is why construct and structure are about making or putting something together."
     },
     {
-     "q": "In the sentence “Wow, Aniston flipped over the vault and stuck the landing,” what is the word Wow?",
+     "q": "In the word incomplete, the prefix in- most nearly means —",
+     "choices": [
+      "again",
+      "wrongly",
+      "not",
+      "before"
+     ],
+     "a": 2,
+     "hint": "Cover the prefix and read the base word, then decide how the prefix changes it.",
+     "steps": [
+      "The base word complete means finished or whole.",
+      "The prefixes in-, im-, and il- often mean not.",
+      "So incomplete means not complete.",
+      "in- = not ✔"
+     ],
+     "explain": "In incomplete, the prefix in- means not: the thing is not complete."
+    },
+    {
+     "q": "In the word mislabel, the prefix mis- most nearly means —",
+     "choices": [
+      "not",
+      "wrongly",
+      "after",
+      "full of"
+     ],
+     "a": 1,
+     "hint": "Try the meaning in a sentence: if you mislabel a box, what happened?",
+     "steps": [
+      "The base word label means to put a name or tag on something.",
+      "The prefix mis- means wrongly.",
+      "So to mislabel is to label something wrongly.",
+      "mis- = wrongly ✔"
+     ],
+     "explain": "The prefix mis- means wrongly, so mislabel means to label something the wrong way."
+    },
+    {
+     "q": "The suffix -ment in a word such as amazement most nearly means —",
+     "choices": [
+      "a person who does something",
+      "smaller than",
+      "a state of being or the act of",
+      "the opposite of"
+     ],
+     "a": 2,
+     "hint": "Think of what amazement names: the feeling or state of being amazed.",
+     "steps": [
+      "Amazement is not a person and it is not the opposite of amaze.",
+      "The suffix -ment can mean a state of being or the act of doing something.",
+      "Amazement is the state of being amazed.",
+      "-ment = a state of being or the act of ✔"
+     ],
+     "explain": "The suffix -ment means a state of being or the act of, so amazement is the state of being amazed."
+    },
+    {
+     "q": "Which word is built with the suffix -tion?",
+     "choices": [
+      "government",
+      "mistreatment",
+      "constitution",
+      "inequality"
+     ],
+     "a": 2,
+     "hint": "Look at the ending of each word and find the one that ends in -tion, not -ment or -ity.",
+     "steps": [
+      "Government and mistreatment both end with the suffix -ment.",
+      "Inequality ends with -ity.",
+      "Constitution ends with -tion.",
+      "constitution uses -tion ✔"
+     ],
+     "explain": "Constitution is built with the suffix -tion. The other choices use different endings."
+    },
+    {
+     "q": "Which sentence best describes fluent reading?",
+     "choices": [
+      "Reading as fast as possible, even if words are skipped",
+      "Reading with accuracy, expression, and understanding",
+      "Reading only in a whisper so no one hears mistakes",
+      "Memorizing every suffix before you start a passage"
+     ],
+     "a": 1,
+     "hint": "Fluency is more than speed. Think about what helps a listener understand the passage.",
+     "steps": [
+      "Speed alone is not enough, especially if words are skipped.",
+      "Fluent reading means the words are accurate, the voice has expression, and the reader understands the meaning.",
+      "A useful goal in this lesson is about 160 to 183 words correct per minute, along with those habits.",
+      "Fluency = accuracy, expression, and understanding ✔"
+     ],
+     "explain": "Fluent readers read accurately, with expression, and with understanding, not just quickly."
+    },
+    {
+     "q": "In the sentence \"Wow, Aniston stuck the landing!\", the word Wow is —",
      "choices": [
       "a conjunction",
       "a preposition",
       "an interjection",
-      "a verb"
+      "a helping verb"
      ],
      "a": 2,
-     "hint": "Think about the job of the word. Wow shows feeling and is set off by a comma.",
+     "hint": "Look at what Wow is doing. It is a burst of feeling, not a joining word or a location word.",
      "steps": [
-      "And is the conjunction in this sentence — it joins flipped and stuck.",
-      "Over is the preposition — it shows the relationship to the vault.",
-      "Wow is a sudden word that shows feeling, which is an interjection.",
+      "A conjunction joins words or groups of words, like and or but.",
+      "A preposition shows a relationship, often of place or time, like on or after.",
+      "An interjection is a word that shows strong feeling, such as Wow or Oh.",
       "Wow is an interjection ✔"
      ],
-     "explain": "Wow is an interjection. Over is a preposition, and and is a conjunction."
+     "explain": "Wow shows excitement, so it is an interjection."
     },
     {
-     "q": "Aniston will already be done stretching by the time warm-ups start. Which tense best shows that a future action will be complete before another future action?",
+     "q": "The Seneca Falls Convention, where organizers wrote the Declaration of Sentiments, took place in —",
      "choices": [
-      "simple present",
-      "present perfect",
-      "future perfect",
-      "past continuous"
+      "July 1848",
+      "1878",
+      "1920",
+      "1776"
      ],
-     "a": 2,
-     "hint": "Which tense uses will have plus a past participle to show that something will already be finished?",
+     "a": 0,
+     "hint": "This is from the 'Votes for Women' fluency passage. Separate the convention from the later amendment.",
      "steps": [
-      "Simple present talks about now or about habits, not a finished future action.",
-      "Present perfect (have finished) connects the past to now, not two future times.",
-      "Future perfect (will have finished) shows that one future action will already be complete before another begins.",
-      "Future perfect ✔"
+      "Lucretia Mott and Elizabeth Cady Stanton helped lead a meeting at Seneca Falls.",
+      "That convention was in July 1848 and produced the Declaration of Sentiments.",
+      "The 19th Amendment, which gave women the right to vote, came much later, in 1920.",
+      "Seneca Falls was in July 1848 ✔"
      ],
-     "explain": "Future perfect — will have finished — shows that stretching will already be complete before warm-ups start."
-    },
-    {
-     "q": "Which of these is a poetic element that can help create meaning or theme?",
-     "choices": [
-      "a common denominator",
-      "imagery",
-      "a hypothesis",
-      "a Loyalist"
-     ],
-     "a": 1,
-     "hint": "Poetic elements are tools in a poem, such as verse, rhythm, rhyme, meter, imagery, repetition, and figurative language.",
-     "steps": [
-      "A common denominator is a math term, not a poetry term.",
-      "A hypothesis belongs in science, and a Loyalist belongs in history.",
-      "Imagery is language that appeals to the senses and is a poetic element.",
-      "Answer: imagery ✔"
-     ],
-     "explain": "Imagery is a poetic element. Poems also use verse, rhythm, rhyme, meter, repetition, and figurative language."
-    },
-    {
-     "q": "“The arena was a roaring ocean of fans.” What kind of figurative language is this?",
-     "choices": [
-      "a simile",
-      "a metaphor",
-      "a pronoun shift",
-      "a preposition"
-     ],
-     "a": 1,
-     "hint": "Figurative language goes beyond the literal meaning. Look at how the comparison is made. Does it use like or as?",
-     "steps": [
-      "The sentence compares the arena to an ocean.",
-      "It does not use like or as, so it is not a simile.",
-      "A comparison without like or as is a metaphor. The arena is not literally an ocean.",
-      "Answer: a metaphor ✔"
-     ],
-     "explain": "A metaphor compares without like or as. A simile would use like or as."
-    },
-    {
-     "q": "What is a personal narrative?",
-     "choices": [
-      "a made-up myth told only in third person",
-      "a true first-person story from the writer’s own experience",
-      "a set of directions for a science experiment",
-      "a list of matching vocabulary terms"
-     ],
-     "a": 1,
-     "hint": "Look at the two important parts of the name: personal and narrative (a story).",
-     "steps": [
-      "A personal narrative is a story, not a lab procedure or a vocabulary list.",
-      "It is true, and it is told in first person from the writer’s own experience — not a made-up myth.",
-      "First person means words like I and me.",
-      "A personal narrative is a true first-person story from the writer’s own experience ✔"
-     ],
-     "explain": "A personal narrative is a true first-person story from the writer’s own experience."
+     "explain": "The Seneca Falls Convention was in July 1848. The 19th Amendment followed in 1920."
     }
    ]
   },
@@ -543,9 +535,9 @@ window.WEEK = {
    "key": "beam",
    "name": "Balance Beam",
    "subject": "Science",
-   "topic": "Forces, motion, friction & mass",
+   "topic": "Balanced and unbalanced forces & forces-and-motion review",
    "icon": "assets/beam.webp",
-   "color": "#58b8ff",
+   "color": "#5ee0c0",
    "skills": [
     "Relevé Pose",
     "Split Leap",
@@ -568,178 +560,170 @@ window.WEEK = {
    ],
    "notes": [
     {
-     "t": "What is a force?",
-     "b": "A force is a push or a pull — an action that changes or maintains motion. Forces can change an object’s speed, direction, or shape. A pull moves an object toward the source of the force; a push moves it away."
+     "t": "Balanced vs unbalanced",
+     "b": "Balanced forces are equal in size and opposite in direction, so they do not change an object's motion. Unbalanced forces are not equal, and they cause a change in motion, such as starting, stopping, speeding up, slowing down, or turning."
     },
     {
-     "t": "Contact vs. at a distance",
-     "b": "Some forces need touch, such as pushing a wagon or pulling a door. Other forces can act at a distance, without the objects touching: gravity, magnetism, and static electricity. Scientists use empirical observations — testable evidence — to study them."
+     "t": "Gravity and lifting",
+     "b": "Gravity pulls objects that have mass toward each other, and near Earth that pull is toward Earth's center. To lift an object, you need an upward force greater than the downward pull of gravity on that object."
     },
     {
-     "t": "Gravity",
-     "b": "Gravity is a pulling force between objects that have mass. Earth pulls objects toward its center. In the late 1600s, Newton described gravity as stronger when objects have more mass and weaker when they are farther apart. The Sun’s pull is stronger than Earth’s because the Sun has much more mass. A roller coaster’s fall toward the ground is everyday evidence of gravity."
+     "t": "Force diagrams and Newtons",
+     "b": "In a force diagram, arrows show the direction of each force and their size: a longer arrow stands for a greater force. Forces are measured in Newtons (N). All forces act in pairs that are equal and opposite, such as when you lean on a wall and the wall pushes back."
     },
     {
-     "t": "Magnets and charge",
-     "b": "Like magnetic poles push apart; opposite poles pull together. Magnets pull on steel or iron. A charged object can pull an uncharged object; objects with the same kind of charge repel each other."
+     "t": "Investigations, experiments, evidence",
+     "b": "An investigation gathers observations and explores questions. An experiment goes further by using control groups and variables. Statements supported by evidence are more trustworthy than guesses."
     },
     {
-     "t": "Friction and air resistance",
-     "b": "Friction is a force between touching surfaces that slows or stops motion. Rough surfaces usually have more friction than smooth ones. Air resistance is friction that happens in air, such as on a paper airplane. A stronger force causes a greater change in motion."
-    },
-    {
-     "t": "Fair tests and design",
-     "b": "In a fair test, change only one variable and keep the others the same. A hypothesis is often written as an if/then idea. Scientists run experiments, often with multiple trials, to answer questions. Engineers solve problems, using prototypes and looking for failure points as part of the design process."
-    },
-    {
-     "t": "Force, mass, and motion",
-     "b": "Mass is the amount of material in an object. How much an object’s motion changes depends on both force and mass: a greater force causes more acceleration, and a greater mass causes less. If you apply the same force, a tennis ball (less mass) moves farther than a bowling ball (more mass). Replicable results — getting a similar outcome when you repeat a test — help verify accuracy. Shape can matter too, such as a ball compared with a box."
+     "t": "Mass, force, and friction",
+     "b": "A force is a push or pull that can change or maintain motion, including speed, direction, or shape. Mass is the amount of material in an object; a more massive object needs more force to speed up or slow down, so the same force changes a less massive object's motion more. Friction is a force against motion between touching surfaces, and it can slow or stop movement. Gravity can act without touching."
     }
    ],
    "questions": [
     {
-     "q": "A force is best defined as…",
+     "q": "Two gymnasts pull a tug-of-war rope with equal force in opposite directions, and the flag in the middle does not move. The forces are —",
      "choices": [
-      "only a push, never a pull",
-      "a push or a pull that can change or maintain motion",
-      "the same thing as mass",
-      "a measurement that can never change an object’s speed"
+      "balanced, because they are equal and opposite and do not change the motion",
+      "unbalanced, because any pull always changes motion",
+      "balanced, but only if the rope is moving quickly",
+      "unbalanced, because forces can never be equal"
      ],
-     "a": 1,
-     "hint": "Think about both pushing a vault door and pulling a wagon, and about what those actions can do to motion.",
+     "a": 0,
+     "hint": "Compare the size and direction of the two pulls, then look at whether the motion changed.",
      "steps": [
-      "A force can be a push or a pull, not just one of those.",
-      "Mass is the amount of material in an object, which is not the same as a force.",
-      "Forces can change speed, direction, or even shape, or they can help keep motion going.",
-      "A force is a push or a pull that can change or maintain motion ✔"
+      "The two pulls are in opposite directions.",
+      "The pulls are equal in size, and the flag's motion does not change.",
+      "Equal, opposite forces that do not change motion are balanced forces.",
+      "The forces are balanced ✔"
      ],
-     "explain": "A force is a push or a pull — an action that can change or maintain motion."
+     "explain": "Equal forces in opposite directions with no change in motion are balanced forces."
     },
     {
-     "q": "Which force can act at a distance, without the objects touching?",
+     "q": "Aniston is standing still on the beam. A coach gives a gentle sideways nudge, and she starts to lean. The forces on Aniston have become —",
      "choices": [
-      "friction between shoes and a floor mat",
-      "a person pushing a vault table",
-      "gravity pulling a ball toward Earth",
-      "air resistance on a paper airplane"
+      "balanced, because she was standing still at first",
+      "unbalanced, because unequal forces caused a change in motion",
+      "gone, because gravity switches off during a nudge",
+      "balanced, because all pushes cancel automatically"
+     ],
+     "a": 1,
+     "hint": "A change in motion is the clue that the forces are no longer equal.",
+     "steps": [
+      "At first she was still, which can happen when forces are balanced.",
+      "The nudge added a force that was not matched on the other side.",
+      "Unequal forces cause a change in motion, so the forces are now unbalanced.",
+      "The forces became unbalanced ✔"
+     ],
+     "explain": "Unbalanced forces are unequal and cause a change in motion, such as starting to lean."
+    },
+    {
+     "q": "To lift a 40-newton bag of chalk straight up, Aniston's upward force must be —",
+     "choices": [
+      "exactly 0 N, because gravity will lift it",
+      "less than 40 N",
+      "equal to 20 N, half of gravity",
+      "greater than 40 N"
+     ],
+     "a": 3,
+     "hint": "Gravity pulls the bag downward with 40 N. Lifting means changing its motion upward.",
+     "steps": [
+      "Gravity pulls objects with mass toward Earth's center.",
+      "The bag is pulled downward with 40 N.",
+      "To lift it, the upward force must be greater than that downward pull.",
+      "The upward force must be greater than 40 N ✔"
+     ],
+     "explain": "Lifting requires a force greater than gravity's downward pull, so more than 40 N is needed."
+    },
+    {
+     "q": "On a force diagram, what does a longer arrow show, and in what unit is force measured?",
+     "choices": [
+      "A longer arrow means a greater force; force is measured in Newtons (N).",
+      "A longer arrow means a weaker force; force is measured in hours.",
+      "A longer arrow only shows color; force has no unit.",
+      "A longer arrow means more mass; force is measured in grams."
+     ],
+     "a": 0,
+     "hint": "Arrows in a force diagram have two jobs: direction and size.",
+     "steps": [
+      "The direction of the arrow shows which way the force pushes or pulls.",
+      "A larger, longer arrow stands for a greater force.",
+      "Forces are measured in Newtons, abbreviated N.",
+      "Longer arrow = greater force, measured in Newtons ✔"
+     ],
+     "explain": "Force-diagram arrows show direction and size, and force is measured in Newtons (N)."
+    },
+    {
+     "q": "When Aniston leans on a wall, the wall pushes back on her. This is the best example of which idea?",
+     "choices": [
+      "Forces act only in one direction",
+      "All forces act in pairs that are equal and opposite",
+      "Friction disappears if you lean hard enough",
+      "Gravity pulls the wall sideways"
+     ],
+     "a": 1,
+     "hint": "Think about the pair of pushes: Aniston on the wall, and the wall on Aniston.",
+     "steps": [
+      "Aniston pushes on the wall, and the wall pushes back on her.",
+      "Those two forces are a pair, equal in size and opposite in direction.",
+      "This matches the idea that all forces act in pairs.",
+      "Forces act in equal and opposite pairs ✔"
+     ],
+     "explain": "Forces act in pairs. Leaning on a wall is a pair of equal, opposite pushes."
+    },
+    {
+     "q": "Which of these is an experiment rather than only an investigation?",
+     "choices": [
+      "Watching several gymnasts and writing down what you notice",
+      "Asking a question about beam slips and listing ideas",
+      "Changing only the type of floor mat, keeping everything else the same, and using a comparison group to test grip",
+      "Reading a poster about friction"
      ],
      "a": 2,
-     "hint": "Contact forces need touch. Forces at a distance include gravity, magnetism, and static electricity.",
+     "hint": "An investigation gathers observations. An experiment uses variables and a control or comparison group.",
      "steps": [
-      "Friction and air resistance happen between surfaces or between an object and the air, so they are contact-style forces.",
-      "A person pushing a vault table is also a contact force.",
-      "Gravity can pull a ball toward Earth even while the ball is in the air, not touching the ground.",
-      "Gravity can act at a distance ✔"
+      "Watching, asking, and reading can all be part of an investigation.",
+      "An experiment tests a question by changing a variable and using a control or comparison group.",
+      "The mat test changes only one thing and compares groups, so it is an experiment.",
+      "The mat test is an experiment ✔"
      ],
-     "explain": "Gravity, magnetism, and static electricity can act at a distance. Pushing a door or sliding on a mat needs contact."
+     "explain": "Experiments use variables and control or comparison groups. The mat test is an experiment; the others are investigations or background reading."
     },
     {
-     "q": "According to Newton (late 1600s), gravity is…",
+     "q": "The same sideways force is applied to a light foam cube and a heavy medicine ball. Which has the greater change in motion, and why?",
      "choices": [
-      "stronger when objects have more mass, and weaker when they are farther apart",
-      "stronger when objects are farther apart",
-      "exactly the same for the Sun and a pebble, no matter their mass",
-      "a contact force that works only when two objects touch"
-     ],
-     "a": 0,
-     "hint": "Think about mass and distance. Why does the Sun’s pull compare the way it does with Earth’s?",
-     "steps": [
-      "Gravity is a force at a distance, not a contact-only force.",
-      "It gets weaker, not stronger, as distance increases.",
-      "More mass means a stronger pull, so the Sun’s gravity is stronger than Earth’s.",
-      "Gravity is stronger with more mass and weaker with more distance ✔"
-     ],
-     "explain": "Newton described gravity as stronger when objects have more mass and weaker when they are farther apart."
-    },
-    {
-     "q": "Like magnetic poles…",
-     "choices": [
-      "pull together",
-      "push apart",
-      "only work if the magnets are touching",
-      "pull on wood the same way they pull on iron"
+      "The medicine ball, because heavier objects always move farther",
+      "The foam cube, because less mass means the same force changes its motion more",
+      "They change the same amount, because the force is the same",
+      "Neither changes, because force cannot move an object"
      ],
      "a": 1,
-     "hint": "Magnets can act at a distance. Think about what happens when two north poles face each other.",
+     "hint": "More mass requires more force to change motion. Here the force is the same, but the masses are different.",
      "steps": [
-      "Opposite poles pull together, but like poles do the opposite.",
-      "Like poles push apart, or repel.",
-      "Magnets can act without touching, and they pull on steel or iron, not in the same way on wood.",
-      "Like magnetic poles push apart ✔"
+      "Mass is the amount of material in an object.",
+      "A more massive object needs more force to speed up or slow down.",
+      "With the same force, the less massive foam cube has the greater change in motion.",
+      "The foam cube changes more ✔"
      ],
-     "explain": "Like poles push apart; opposite poles pull together. Magnets pull on steel or iron."
+     "explain": "The same force changes a less massive object's motion more, so the foam cube is affected more than the medicine ball."
     },
     {
-     "q": "Friction is…",
+     "q": "Friction is best described as —",
      "choices": [
-      "a force between touching surfaces that slows or stops motion",
-      "a force that only speeds objects up",
+      "a force that pulls objects toward Earth's center without touching them",
       "the amount of material in an object",
-      "another word for a hypothesis"
+      "a force against motion between touching surfaces that can slow or stop movement",
+      "a push that can travel only through empty space"
      ],
-     "a": 0,
-     "hint": "Think about sliding in socks on a smooth floor versus trying to slide on a rough carpet.",
+     "a": 2,
+     "hint": "Friction needs surfaces that touch. Separate it from gravity and from mass.",
      "steps": [
-      "The amount of material in an object is mass, not friction.",
-      "A hypothesis is an if/then idea you can test, not a force.",
-      "Friction acts between surfaces that touch and usually slows or stops motion. Rough surfaces typically have more friction than smooth ones.",
-      "Friction is a force between touching surfaces that slows or stops motion ✔"
+      "Gravity is the force that pulls objects toward Earth's center and can act without touching.",
+      "Mass is the amount of material in an object, not a force.",
+      "Friction acts between touching surfaces and works against motion, slowing or stopping it.",
+      "Friction is a force against motion between touching surfaces ✔"
      ],
-     "explain": "Friction is a force between touching surfaces that slows or stops motion. Air resistance is friction in air."
-    },
-    {
-     "q": "Aniston tests how far a toy car rolls after a push. In a fair test, she should…",
-     "choices": [
-      "change every variable at once so the test goes faster",
-      "change only one variable and keep the others the same",
-      "skip extra trials, because one try is always enough",
-      "avoid writing a hypothesis"
-     ],
-     "a": 1,
-     "hint": "A fair test is set up so you can tell which change caused the result.",
-     "steps": [
-      "If you change many things at once, you cannot tell which change mattered.",
-      "Scientists often run multiple trials and start with a hypothesis, often in if/then form.",
-      "Change only one variable and keep the rest the same.",
-      "A fair test changes only one variable ✔"
-     ],
-     "explain": "In a fair test, change only one variable and keep the others the same. Multiple trials help you check the result."
-    },
-    {
-     "q": "Scientists mainly ________, and engineers mainly ________.",
-     "choices": [
-      "answer questions; solve problems",
-      "solve problems; answer questions",
-      "invent only and never test ideas",
-      "avoid hypotheses and avoid prototypes"
-     ],
-     "a": 0,
-     "hint": "Both groups investigate, but their main goals are different.",
-     "steps": [
-      "Scientists run investigations to answer questions about how the world works.",
-      "Engineers use design, prototypes, and tests to solve problems.",
-      "Both may use tests, hypotheses, or prototypes — the difference is the main goal.",
-      "Scientists answer questions; engineers solve problems ✔"
-     ],
-     "explain": "Scientists answer questions; engineers solve problems."
-    },
-    {
-     "q": "Aniston rolls a bowling ball and a tennis ball with the same force. What should happen?",
-     "choices": [
-      "The bowling ball travels farther, because greater mass always means more motion.",
-      "The tennis ball has more acceleration and moves farther, because it has less mass.",
-      "Both always travel the exact same distance, because the force is the same.",
-      "Mass has no effect on motion."
-     ],
-     "a": 1,
-     "hint": "Acceleration depends on both force and mass. A greater mass means less acceleration from the same force.",
-     "steps": [
-      "The force is the same, but the masses are not.",
-      "The bowling ball has greater mass, so it accelerates less.",
-      "The tennis ball has less mass, so the same force changes its motion more and it moves farther.",
-      "The tennis ball moves farther ✔"
-     ],
-     "explain": "Greater force means more acceleration; greater mass means less. With the same force, the lighter tennis ball moves farther."
+     "explain": "Friction is a force against motion between surfaces that touch, and it can slow or stop movement."
     }
    ]
   },
@@ -747,9 +731,9 @@ window.WEEK = {
    "key": "floor",
    "name": "Floor Exercise",
    "subject": "Social Studies",
-   "topic": "Political ideas & the Revolution grows",
+   "topic": "The Declaration of Independence & major Revolutionary War battles",
    "icon": "assets/floor.webp",
-   "color": "#c9a0ff",
+   "color": "#ff7a9c",
    "skills": [
     "Opening Pose",
     "Round-off",
@@ -772,178 +756,180 @@ window.WEEK = {
    ],
    "notes": [
     {
-     "t": "Three views of the Revolution",
-     "b": "Before the Revolution, the colonists were British subjects. Patriots wanted independence. Loyalists wanted to stay British. Undecideds were unsure, and they were the largest group. Famous Patriots included Jefferson, Patrick Henry, Washington, Franklin, Thomas Paine, Paul Revere, Salem Poor, Peter Salem, and James Armistead. Loyalists included William Franklin — the son of Patriot Benjamin Franklin — along with people such as Hutchinson. Women such as Mercy Otis Warren, Abigail Adams, and Phillis Wheatley Peters also took part in the debate."
+     "t": "The Declaration",
+     "b": "The Declaration of Independence was adopted on July 4, 1776. Thomas Jefferson was the main author on a five-person committee, and 56 signers represented the 13 colonies. Signing was dangerous: the signers risked being charged with treason."
     },
     {
-     "t": "Propaganda and boycotts",
-     "b": "People used propaganda — posters, speeches, pamphlets, art, and newspapers — to try to persuade others. The Daughters of Liberty were women who boycotted British goods."
+     "t": "Unalienable rights and three ideas",
+     "b": "Unalienable means a right cannot be taken away, denied, or transferred. The Declaration says all are created equal and have unalienable rights to life, liberty, and the pursuit of happiness. Its three basic ideas are: people are equal and have those rights; government's job is to protect the rights; and if a government withholds them, the people may revolt and form a new one. The document also lists 27 grievances, or objections, against the king."
     },
     {
-     "t": "Common Sense, 1776",
-     "b": "Thomas Paine’s pamphlet Common Sense, published in 1776, urged the colonies to become independent."
+     "t": "Ideas with a history",
+     "b": "Earlier documents helped shape these ideas, including the Magna Carta of 1215, in which King John agreed to a charter of rights that limited the monarchy, along with the Mayflower Compact, the ideas of John Locke, and the English Bill of Rights."
     },
     {
-     "t": "Rising conflict",
-     "b": "Patrick Henry declared, “Give me liberty or give me death.” In March 1774, the Coercive Acts included a law that closed Boston harbor."
+     "t": "Washington and the news",
+     "b": "On July 4, 1776, George Washington was in New York City. He received a copy of the Declaration on July 9 and had it read to his troops. The war did not end that day; the Continental Army was still smaller and less well equipped than the British."
     },
     {
-     "t": "Riders who spread the warning",
-     "b": "Riders warned that British troops were coming. Paul Revere, a silversmith, is remembered for lantern signals and for taking part in the Boston Tea Party in 1773. William Dawes was a tanner. Samuel Prescott was a doctor. Israel Bissell rode a very long route, and 16-year-old Sybil Ludington warned colonists about a raid on Danbury."
+     "t": "Trenton and Princeton",
+     "b": "After setbacks in New Jersey, Washington and about 2,400 troops recrossed the Delaware River on December 25 and captured more than 900 enemy soldiers at Trenton. In early January he slipped toward Princeton and forced three British regiments to retreat. These wins boosted the Patriot cause."
     },
     {
-     "t": "Lexington and Concord",
-     "b": "Fighting at Lexington and Concord in April 1775 began the war. In 1837, Emerson’s poem “Concord Hymn” called it “the shot heard round the world.” People still disagree about who fired first. The war lasted eight years."
+     "t": "Saratoga and Valley Forge",
+     "b": "Saratoga, in New York in the fall of 1777, was a turning point. Britain lost a large share of its troops in North America, and France recognized U.S. independence and became an ally with troops, supplies, and a navy. That winter at Valley Forge, Pennsylvania, about 11,000 troops arrived in December 1777 and stayed until June 1778. The winter brought cold and disease, but von Steuben's training and allied supplies helped produce a well-organized army."
     },
     {
-     "t": "Congress and the army",
-     "b": "The Second Continental Congress met in May 1775 in Philadelphia. It created the Continental Army and chose George Washington as commander in chief, in part because of his experience in the French and Indian War. The Olive Branch Petition was an attempt to seek peace even as the conflict grew. Militias were citizen soldiers who used their own weapons to defend their communities; minutemen were ready to fight at a minute’s notice. The Sons of Liberty had formed to protest the Stamp Act. British soldiers were often called redcoats."
+     "t": "Charleston and Yorktown",
+     "b": "When the British turned south, the Siege of Charleston, South Carolina, was the worst American loss of the war, though militias kept fighting. In 1781 Cornwallis moved troops to Yorktown, Virginia. Washington saw the mistake; the huge British loss there led to peace discussions."
     }
    ],
    "questions": [
     {
-     "q": "Colonists who wanted independence from Britain were called…",
+     "q": "Who was the main author of the Declaration of Independence, and when was it adopted?",
      "choices": [
-      "Loyalists",
-      "Patriots",
-      "redcoats",
-      "Undecideds"
+      "George Washington, on July 9, 1776",
+      "Thomas Jefferson, on July 4, 1776",
+      "King John, in 1215",
+      "John Locke, in 1775"
      ],
      "a": 1,
-     "hint": "Match each group to its view: stay British, become independent, or not sure yet.",
+     "hint": "Separate the main writer from the commander, and remember the famous adoption date.",
      "steps": [
-      "Loyalists wanted to stay British.",
-      "Undecideds were unsure — and they were the largest group.",
-      "Redcoats was a name for British soldiers, not a colonial political group.",
-      "Patriots wanted independence ✔"
+      "A five-person committee worked on the Declaration, and Thomas Jefferson was the main author.",
+      "Fifty-six signers represented the 13 colonies.",
+      "The Declaration was adopted on July 4, 1776.",
+      "Jefferson was the main author, and it was adopted July 4, 1776 ✔"
      ],
-     "explain": "Patriots wanted independence. Loyalists wanted to stay British. Undecideds were unsure."
+     "explain": "Thomas Jefferson was the main author, and the Declaration was adopted on July 4, 1776."
     },
     {
-     "q": "According to this week’s lesson, which group of colonists was the largest?",
+     "q": "In the Declaration, unalienable rights include life, liberty, and the pursuit of happiness. Unalienable means those rights —",
      "choices": [
-      "Patriots",
-      "Loyalists",
-      "Undecideds",
-      "redcoats"
+      "can be sold to another country",
+      "belong only to kings",
+      "cannot be taken away, denied, or transferred",
+      "last only during wartime"
      ],
      "a": 2,
-     "hint": "Many people had not yet chosen a side. Which label did the lesson give that group?",
+     "hint": "Break the word into a meaning: unalienable rights stay with the person.",
      "steps": [
-      "Patriots and Loyalists both had famous leaders, but neither was described as the largest group.",
-      "Redcoats were British soldiers, not a group of colonists choosing sides.",
-      "Undecideds were colonists who were still unsure, and the lesson says they were the largest group.",
-      "Undecideds were the largest group ✔"
+      "The Declaration says people have unalienable rights.",
+      "Unalienable means a right cannot be taken away, denied, or transferred.",
+      "Life, liberty, and the pursuit of happiness are the rights named in the famous line.",
+      "Unalienable = cannot be taken away, denied, or transferred ✔"
      ],
-     "explain": "Undecideds — colonists who were still unsure — were the largest group. Before the Revolution, the colonists were British subjects."
+     "explain": "Unalienable rights cannot be taken away, denied, or transferred. The Declaration names life, liberty, and the pursuit of happiness."
     },
     {
-     "q": "In 1776, Thomas Paine published a pamphlet that urged independence. It was called…",
+     "q": "Which statement is one of the Declaration's three basic ideas?",
      "choices": [
-      "Common Sense",
-      "The Olive Branch Petition",
-      "Concord Hymn",
-      "The Stamp Act"
-     ],
-     "a": 0,
-     "hint": "This was a pamphlet, not a law and not a poem written many years later.",
-     "steps": [
-      "The Stamp Act was a British tax law from earlier years, not a 1776 pamphlet.",
-      "The Olive Branch Petition was an appeal for peace, not Paine’s call for independence.",
-      "Concord Hymn is a poem Emerson wrote in 1837.",
-      "Paine’s 1776 pamphlet was Common Sense ✔"
-     ],
-     "explain": "Thomas Paine’s Common Sense (1776) urged the colonies to become independent."
-    },
-    {
-     "q": "The Daughters of Liberty were…",
-     "choices": [
-      "a British army unit of redcoats",
-      "women who boycotted British goods",
-      "the writers of Common Sense",
-      "the riders who warned Lexington"
+      "The king's army may quarter troops whenever it wishes.",
+      "Government's job is to protect people's rights, and if it withholds them the people may revolt and form a new government.",
+      "Only people who own land have rights.",
+      "Colonies must never change a government, even if it is unfair."
      ],
      "a": 1,
-     "hint": "Think about how some women supported the Patriot cause without serving in the army.",
+     "hint": "The three basic ideas are about equality and rights, the purpose of government, and what people may do if those rights are withheld.",
      "steps": [
-      "Common Sense was written by Thomas Paine, not by this group.",
-      "The midnight riders were people such as Revere, Dawes, Prescott, and Ludington.",
-      "The Daughters of Liberty were women who refused to buy British goods — a boycott.",
-      "They were women who boycotted British goods ✔"
+      "One idea is that people are equal and have rights to life, liberty, and happiness.",
+      "A second idea is that government's job is to protect those rights.",
+      "A third idea is that if government withholds the rights, the people may revolt and form a new one.",
+      "Government must protect rights, or the people may form a new government ✔"
      ],
-     "explain": "The Daughters of Liberty were women who boycotted British goods. Propaganda such as posters, speeches, pamphlets, art, and newspapers also tried to persuade people."
+     "explain": "The Declaration teaches that government exists to protect rights, and that people may revolt and form a new government if those rights are withheld."
     },
     {
-     "q": "The Coercive Acts of March 1774 included a law that…",
+     "q": "The Magna Carta of 1215 is important to this lesson because it —",
      "choices": [
-      "opened Boston harbor to even more trade",
-      "made George Washington king",
-      "ended the war after eight years",
-      "closed Boston harbor"
-     ],
-     "a": 3,
-     "hint": "These British laws were meant to punish Boston after earlier protests. What happened to the port?",
-     "steps": [
-      "The acts did not open the harbor or end the war.",
-      "Washington later became commander of the Continental Army, not a king.",
-      "One of the Coercive Acts closed Boston harbor.",
-      "The Coercive Acts closed Boston harbor ✔"
-     ],
-     "explain": "In March 1774, the Coercive Acts included a law that closed Boston harbor. Patrick Henry later declared, “Give me liberty or give me death.”"
-    },
-    {
-     "q": "Which midnight rider was 16 years old and warned colonists about a raid on Danbury?",
-     "choices": [
-      "Sybil Ludington",
-      "Paul Revere",
-      "George Washington",
-      "Thomas Paine"
-     ],
-     "a": 0,
-     "hint": "Several riders spread warnings. This one was a teenage girl, and the town in the warning was Danbury.",
-     "steps": [
-      "Paul Revere, a silversmith, is remembered for lantern signals and for the Boston Tea Party in 1773.",
-      "Washington became commander in chief later, and Paine wrote Common Sense.",
-      "Sybil Ludington was 16 and warned colonists about a raid on Danbury.",
-      "Sybil Ludington ✔"
-     ],
-     "explain": "Sybil Ludington, age 16, warned colonists about a raid on Danbury. Other riders included Paul Revere, William Dawes, Samuel Prescott, and Israel Bissell."
-    },
-    {
-     "q": "The fighting at Lexington and Concord in April 1775…",
-     "choices": [
-      "ended the war",
-      "began the war",
-      "was the meeting of the Second Continental Congress",
-      "was the year Common Sense was published"
+      "ended the Revolutionary War at Yorktown",
+      "was a charter of rights, agreed to by King John, that limited the monarchy",
+      "named Thomas Jefferson as president",
+      "created the Continental Army in New York City"
      ],
      "a": 1,
-     "hint": "Place this event on the timeline: 1774 Coercive Acts, April 1775 fighting, May 1775 Congress, 1776 Common Sense.",
+     "hint": "The Magna Carta is an earlier document, centuries before 1776, that limited a king's power.",
      "steps": [
-      "Common Sense was published in 1776, after this fighting.",
-      "The Second Continental Congress met in May 1775 in Philadelphia, after the April battles.",
-      "The war lasted eight years, so April 1775 was the beginning, not the end.",
-      "Lexington and Concord began the war ✔"
+      "In 1215, King John agreed to the Magna Carta.",
+      "It was a charter of rights.",
+      "It limited the monarchy, an idea later writers and the Declaration built on.",
+      "The Magna Carta limited the monarchy ✔"
      ],
-     "explain": "Lexington and Concord in April 1775 began the war. Emerson’s 1837 “Concord Hymn” later called it “the shot heard round the world.” People disagree about who fired first."
+     "explain": "The Magna Carta (1215) was a charter of rights that limited the monarchy."
     },
     {
-     "q": "In May 1775, the Second Continental Congress met in Philadelphia and…",
+     "q": "On December 25, Washington and about 2,400 troops recrossed the Delaware River and won at Trenton. Why did this matter?",
      "choices": [
-      "elected Thomas Paine as king",
-      "closed Boston harbor",
-      "created the Continental Army and chose George Washington as commander in chief",
-      "wrote “Concord Hymn”"
+      "It immediately ended the war and brought peace talks that week.",
+      "France joined the war that same night.",
+      "They captured more than 900 enemy soldiers, and the win boosted the Patriot cause.",
+      "It was the worst American loss of the war."
      ],
      "a": 2,
-     "hint": "This meeting had to organize a real army after the fighting had already begun.",
+     "hint": "Think about what the surprise crossing achieved and how people felt afterward, not about later battles.",
      "steps": [
-      "Paine was a writer, not a king, and Emerson wrote “Concord Hymn” in 1837.",
-      "Closing Boston harbor was part of the Coercive Acts in 1774.",
-      "The Congress created the Continental Army and chose Washington, who had French and Indian War experience, as commander in chief.",
-      "It created the Continental Army and chose Washington ✔"
+      "Washington recrossed the Delaware on December 25 with about 2,400 troops.",
+      "The Americans captured more than 900 enemy soldiers at Trenton, in New Jersey.",
+      "Soon after, Washington also forced a retreat at Princeton.",
+      "These wins boosted the Patriot cause; they did not end the war yet.",
+      "Trenton boosted the Patriot cause ✔"
      ],
-     "explain": "The Second Continental Congress (May 1775, Philadelphia) created the Continental Army and chose George Washington as commander in chief. The Olive Branch Petition was an attempt to seek peace. The war lasted eight years."
+     "explain": "The crossing at Trenton captured more than 900 enemy soldiers and boosted the Patriot cause."
+    },
+    {
+     "q": "Why is the Battle of Saratoga, fought in New York in the fall of 1777, called a turning point?",
+     "choices": [
+      "The British captured Washington and ended the rebellion.",
+      "It was the first time the Delaware River froze solid.",
+      "Britain lost a large share of its troops in North America, and France recognized U.S. independence and became an ally.",
+      "It was only a training camp, not a battle."
+     ],
+     "a": 2,
+     "hint": "A turning point changes the direction of a war. Look at what other country decided to do after Saratoga.",
+     "steps": [
+      "Saratoga was a major American victory in the fall of 1777.",
+      "Britain lost a large share of its troops in North America.",
+      "Afterward, France recognized U.S. independence and became an ally, sending troops, supplies, and a navy.",
+      "That new alliance is why Saratoga is called a turning point ✔"
+     ],
+     "explain": "Saratoga was a turning point because Britain was weakened and France became an American ally."
+    },
+    {
+     "q": "What happened at Valley Forge, Pennsylvania, in the winter of 1777–78?",
+     "choices": [
+      "The army had an easy winter and did no training.",
+      "About 11,000 troops faced cold and disease, but von Steuben's training and allied supplies helped produce a well-organized army.",
+      "Cornwallis surrendered and the war ended there.",
+      "The Siege of Charleston was fought inside the camp."
+     ],
+     "a": 1,
+     "hint": "Valley Forge was a winter camp, not the final battle. Look for hardship plus what improved.",
+     "steps": [
+      "About 11,000 troops arrived in December 1777 and stayed until June 1778.",
+      "They faced serious hardship, including cold and disease.",
+      "Von Steuben trained the soldiers, and allied supplies arrived.",
+      "The result was a more well-organized army.",
+      "Hardship plus training built a stronger army ✔"
+     ],
+     "explain": "Valley Forge was a hard winter, but training and allied supplies helped turn the Continental Army into a more organized force."
+    },
+    {
+     "q": "In 1781, Cornwallis moved British troops to Yorktown, Virginia. The huge British loss there —",
+     "choices": [
+      "had no effect on the war",
+      "led to peace discussions",
+      "gave Britain control of every southern port",
+      "forced Washington to resign"
+     ],
+     "a": 1,
+     "hint": "Yorktown comes late in the war. Think about what a huge British loss would push both sides to do next.",
+     "steps": [
+      "Cornwallis moved troops to Yorktown, and Washington saw the mistake.",
+      "The Americans and their allies won a huge victory there in 1781.",
+      "That loss pushed the sides toward peace discussions.",
+      "The huge British loss led to peace discussions ✔"
+     ],
+     "explain": "The British loss at Yorktown in 1781 led to peace discussions."
     }
    ]
   }
