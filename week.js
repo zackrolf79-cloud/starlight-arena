@@ -1,132 +1,133 @@
 /* =====================================================================
    WEEK CONTENT FILE — swap this file each week (see README.md).
-   Week of Dec 7, 2026 · meet theme: Beacon Ridge Classic (see themes.md).
+   Week of Dec 14, 2026 · meet theme: Nebula Spiral Classic (see themes.md).
    Questions are ORIGINAL AI-made practice written about the same concepts
    as the lessons; none are copied from GVA lessons, quizzes, tests, or
    activity sheets. Hints + coach walk-through come before the answer.
+   ELA and Social Studies are REVIEW events this week (no new lessons).
    athleteName is FIRST NAME ONLY (privacy).
    Optional "wrestle" block overrides belt names, moves and opponents.
    ===================================================================== */
 window.WEEK = {
- "id": "2026-wk-dec07",
- "title": "Beacon Ridge Classic",
- "subtitle": "Week of Dec 7 · Grade 5",
+ "id": "2026-wk-dec14",
+ "title": "Nebula Spiral Classic",
+ "subtitle": "Week of Dec 14 · Grade 5",
  "athleteName": "Aniston",
  "theme": {
   "background": "assets/arena.webp",
   "podium": "assets/podium.webp",
   "gymnast": "assets/gym/starlight-hero.webp",
-  "accent": "#ffc14d",
-  "accent2": "#7a8cff",
+  "accent": "#b57bff",
+  "accent2": "#4fd8ff",
   "gold": "#ffd34d",
   "leotard": [
-   "#1a2458",
-   "#ffc14d",
-   "#7a8cff"
+   "#1b1240",
+   "#b57bff",
+   "#4fd8ff"
   ],
   "hair": "#6b3b1f",
   "skin": "#f3c39b"
  },
  "wrestle": {
-  "show": "Beacon Ridge Throwdown",
+  "show": "Nebula Spiral Throwdown",
   "ev": {
    "vault": {
-    "name": "Estimate & Divide Rumble Championship",
+    "name": "Fair-Share Rumble Championship",
     "moves": [
-     "Estimate Lock-Up",
-     "Less-Than-One Shoulder Block",
-     "Greater-Than-One Crossbody",
-     "Fraction-as-Division Suplex Toss",
-     "Mixed-Quotient Dropkick",
-     "Whole-by-Unit Tuck Flip",
-     "Unit-by-Whole Moonsault",
+     "Share-Equally Lock-Up",
+     "Remainder Shoulder Block",
+     "One-More-Van Crossbody",
+     "Unit-Fraction Suplex Toss",
+     "Common-Denominator Dropkick",
+     "Fraction-Times-Fraction Tuck Flip",
+     "Mixed-Number Moonsault",
      "Top-Rope Cheetah Pounce!"
     ]
    },
    "bars": {
-    "name": "Word-Study Slam Championship",
+    "name": "Word-Study Review Slam Championship",
     "moves": [
-     "Root Lock-Up",
-     "Prefix Shoulder Block",
-     "Suffix Crossbody",
-     "Decoding Suplex Toss",
-     "Fluency Dropkick",
-     "Interjection Tuck Flip",
-     "Perfect-Tense Moonsault",
+     "Syllable Lock-Up",
+     "Root Shoulder Block",
+     "Prefix Crossbody",
+     "Perfect-Tense Suplex Toss",
+     "Tense-Shift Dropkick",
+     "Conjunction Tuck Flip",
+     "Suffix-Spelling Moonsault",
      "Top-Rope Cheetah Pounce!"
     ]
    },
    "beam": {
-    "name": "Balanced Force Championship",
+    "name": "Galaxy Orbit Championship",
     "moves": [
-     "Balanced-Force Lock-Up",
-     "Unbalanced Shoulder Block",
-     "Gravity Crossbody",
-     "Newton-Arrow Suplex Toss",
-     "Force-Pair Dropkick",
-     "Fair-Test Tuck Flip",
-     "Mass-and-Friction Moonsault",
+     "Galaxy Lock-Up",
+     "Spiral-Arm Shoulder Block",
+     "Nested-Space Crossbody",
+     "Nebula Suplex Toss",
+     "Sun-Center Dropkick",
+     "Planet-Order Tuck Flip",
+     "Moon-Orbit Moonsault",
      "Top-Rope Cheetah Pounce!"
     ]
    },
    "floor": {
-    "name": "Independence Road Championship",
+    "name": "Revolution Review Championship",
     "moves": [
-     "Declaration Lock-Up",
-     "Unalienable Shoulder Block",
-     "Grievance Crossbody",
-     "Trenton Suplex Toss",
-     "Saratoga Dropkick",
-     "Valley-Forge Tuck Flip",
-     "Yorktown Moonsault",
+     "Timeline Lock-Up",
+     "Townshend Shoulder Block",
+     "Loyalist Crossbody",
+     "Militia Suplex Toss",
+     "Commander Dropkick",
+     "Grievance Tuck Flip",
+     "Charleston Moonsault",
      "Top-Rope Cheetah Pounce!"
     ]
    }
   },
   "opp": {
    "vault": {
-    "name": "The Quotient Quibbler",
-    "tag": "the Fair-Share Fake",
-    "color": "#ffc14d",
+    "name": "The Remainder Rogue",
+    "tag": "the Leftover Looter",
+    "color": "#b57bff",
     "taunts": [
-     "Multiplying by a fraction ALWAYS makes a number bigger!",
-     "A fraction is not a division problem!",
-     "How many fifths in 4? That's smaller, obviously!"
+     "Leftovers? Just throw them away every time!",
+     "Sharing 3 bars with 5 friends? Everyone gets 5/3!",
+     "Mixed numbers? I multiply the whole numbers and forget the rest!"
     ],
-    "boo": "The Quotient Quibbler pretends every product grows and every quotient shrinks!"
+    "boo": "The Remainder Rogue loots every leftover and never checks the story!"
    },
    "bars": {
-    "name": "The Root Wrecker",
-    "tag": "the Affix Annihilator",
-    "color": "#7a8cff",
+    "name": "The Syllable Scrambler",
+    "tag": "the Tense Tangler",
+    "color": "#4fd8ff",
     "taunts": [
-     "struct means to smash, of course!",
-     "Fluency is just reading as FAST as you can!",
-     "Prefixes? I just guess and hope!"
+     "Con-st-ruct-ion? Chop words wherever you like!",
+     "I chalked my hands and grab the bar. Sounds fine to me!",
+     "Departmint is spelled perfectly!"
     ],
-    "boo": "The Root Wrecker smashes every root and guesses every prefix!"
+    "boo": "The Syllable Scrambler chops words into pieces and tangles every tense!"
    },
    "beam": {
-    "name": "The Balance Breaker",
-    "tag": "the Equal-Force Fakir",
-    "color": "#5ee0c0",
+    "name": "The Orbit Outlaw",
+    "tag": "the Planet-Order Pirate",
+    "color": "#7ee8ff",
     "taunts": [
-     "Equal forces still send you flying!",
-     "Gravity is a magnet stuck to the floor!",
-     "Same force, same motion — mass doesn't matter!"
+     "The Sun orbits the Moon, obviously!",
+     "Galaxies are just one planet and its moons!",
+     "Comet tails point right at the Sun!"
     ],
-    "boo": "The Balance Breaker pretends equal forces still change your motion!"
+    "boo": "The Orbit Outlaw scrambles the planets and steals the Sun from the center!"
    },
    "floor": {
-    "name": "Lord Grievance",
-    "tag": "the Declaration Denier",
-    "color": "#ff7a9c",
+    "name": "Lord Turncoat",
+    "tag": "the Timeline Twister",
+    "color": "#ff7ad9",
     "taunts": [
-     "Unalienable rights? I'll take them whenever I like!",
-     "Saratoga changed nothing!",
-     "The Declaration is just a friendly letter!"
+     "Yorktown came first, then the Stamp Act!",
+     "Grievances? Those were thank-you notes!",
+     "Militias were the king's own army!"
     ],
-    "boo": "Lord Grievance tries to snatch rights the Declaration says are unalienable!"
+    "boo": "Lord Turncoat twists the Revolution's timeline every chance he gets!"
    }
   }
  },
@@ -135,9 +136,9 @@ window.WEEK = {
    "key": "vault",
    "name": "Vault",
    "subject": "Math",
-   "topic": "Estimating fraction products, fractions as division & dividing unit fractions",
+   "topic": "Solving division word problems (remainders, fraction answers) & multiplying and dividing fractions review",
    "icon": "assets/vault.webp",
-   "color": "#ffc14d",
+   "color": "#b57bff",
    "skills": [
     "Power Run",
     "Round-off Entry",
@@ -160,170 +161,170 @@ window.WEEK = {
    ],
    "notes": [
     {
-     "t": "Does the product grow, shrink, or stay?",
-     "b": "Estimate before you multiply. Multiplying by 1 leaves a number the same. Multiplying by a number greater than 1, including mixed numbers and improper fractions, makes the product larger than the other factor. Multiplying by a number less than 1, such as a proper fraction, makes the product smaller than the other factor."
+     "t": "Signal words mean divide",
+     "b": "Words such as share, shared equally, or split into equal groups tell you to divide. A fraction is a division: a/b = a ÷ b. So when 3 things are shared by 4 people, each gets 3 ÷ 4 = 3/4."
     },
     {
-     "t": "A fraction is a division",
-     "b": "A fraction a/b means a ÷ b: the numerator is the dividend (how many parts you have) and the denominator is the divisor (how many equal parts the whole is split into). You can also write a division as a fraction: 11 ÷ 4 = 11/4, then convert to a mixed number if you need to, 2 3/4."
+     "t": "What do I do with the remainder?",
+     "b": "A remainder is what is left over after dividing. The story decides what to do with it. Sometimes you ignore it (you can't split a ball), sometimes you add one more group (everyone needs a seat), sometimes you use the remainder itself as the answer, and sometimes you share it as a fraction (a mixed number)."
     },
     {
-     "t": "Check with the inverse",
-     "b": "Multiplication undoes division. If 3/5 = 3 ÷ 5, then 3/5 × 5 should equal 3. This is a quick way to check that a fraction and a division equation match."
+     "t": "Dividing with unit fractions",
+     "b": "A unit fraction has a numerator of 1. One method: write the whole number as a fraction, make equivalent fractions with a common denominator, then divide the numerators and the denominators. Example idea: 2 ÷ 1/5 = 10/5 ÷ 1/5 = 10. Check with the inverse operation: 10 × 1/5 = 2."
     },
     {
-     "t": "Whole number ÷ unit fraction",
-     "b": "A unit fraction has 1 in the numerator, like 1/4. Dividing a whole by a unit fraction asks how many of those fractional parts fit in the whole. 3 ÷ 1/4 asks, 'How many fourths are in 3?' You can think of 3 ones, each split into 4 fourths, so 12 fourths. Without a model: write the whole number as a fraction over 1, then divide numerators and denominators, or think 'how many unit pieces fit.'"
+     "t": "Multiplying fractions review",
+     "b": "Whole number × fraction: write the whole number over 1, then multiply numerators and denominators. Fraction × fraction: multiply the numerators, then the denominators. Mixed numbers: change them to improper fractions first, then multiply, and rename the answer as a mixed number if you like."
     },
     {
-     "t": "Unit fraction ÷ whole number",
-     "b": "Dividing a unit fraction by a whole number partitions that already-small piece into still smaller equal parts. 1/4 ÷ 5 means each of 5 equal shares of one-fourth, which is 1/20. A number line or area model can show the smaller pieces."
+     "t": "Estimate first",
+     "b": "Multiplying by a number equal to 1 keeps the value the same, by a number greater than 1 makes it bigger, and by a number less than 1 makes it smaller. Estimating first helps you catch a wrong answer."
     }
    ],
    "questions": [
     {
-     "q": "Aniston's vault run is 16 meters long. A drill run is 5/8 as long as that. Compare 16 × 5/8 with 16.",
+     "q": "Five teammates share 3 granola bars equally. How much granola bar does each teammate get?",
      "choices": [
-      "The product is less than 16.",
-      "The product is greater than 16.",
-      "The product is equal to 16.",
-      "You cannot tell without finding the exact product."
-     ],
-     "a": 0,
-     "hint": "Look at the size of 5/8 compared with 1, not at the size of 16.",
-     "steps": [
-      "5/8 is a proper fraction, so 5/8 is less than 1.",
-      "Multiplying a number by an amount less than 1 makes the product smaller than that number.",
-      "So 16 × 5/8 is less than 16.",
-      "The product is less than 16 ✔"
-     ],
-     "explain": "Because 5/8 < 1, the product 16 × 5/8 is smaller than 16. (The exact product is 10, which checks the estimate.)"
-    },
-    {
-     "q": "A replay of Aniston's floor routine has 1,250 views. A second clip is watched 2 1/4 times as often. Compare the second clip's views with 1,250.",
-     "choices": [
-      "Fewer than 1,250 views",
-      "Exactly 1,250 views",
-      "More than 1,250 views",
-      "You cannot tell from the mixed number."
-     ],
-     "a": 2,
-     "hint": "Ask whether 2 1/4 is less than, equal to, or greater than 1.",
-     "steps": [
-      "2 1/4 is a mixed number greater than 1.",
-      "Multiplying by a number greater than 1 makes the product larger than the other factor.",
-      "So 1,250 × 2 1/4 is greater than 1,250.",
-      "The second clip has more than 1,250 views ✔"
-     ],
-     "explain": "2 1/4 > 1, so the second clip is viewed more often than 1,250 times."
-    },
-    {
-     "q": "Which product is greater than 36?",
-     "choices": [
-      "36 × 4/5",
-      "36 × 7/8",
-      "36 × 1",
-      "36 × 1 1/6"
-     ],
-     "a": 3,
-     "hint": "A product is greater than 36 only when the other factor is greater than 1.",
-     "steps": [
-      "4/5 and 7/8 are both less than 1, so those products are less than 36.",
-      "1 is equal to 1, so 36 × 1 equals 36.",
-      "1 1/6 is a mixed number greater than 1.",
-      "So 36 × 1 1/6 is greater than 36 ✔"
-     ],
-     "explain": "Only 1 1/6 is greater than 1, so only 36 × 1 1/6 is greater than 36."
-    },
-    {
-     "q": "Which equation matches the fraction 7/10?",
-     "choices": [
-      "7 ÷ 10",
-      "10 ÷ 7",
-      "7 × 10",
-      "10 − 7"
-     ],
-     "a": 0,
-     "hint": "A fraction is the numerator divided by the denominator.",
-     "steps": [
-      "In 7/10, 7 is the numerator and 10 is the denominator.",
-      "The numerator is the dividend, and the denominator is the divisor.",
-      "So 7/10 means 7 ÷ 10.",
-      "7/10 = 7 ÷ 10 ✔"
-     ],
-     "explain": "Write a fraction as division by putting the top number first: 7/10 = 7 ÷ 10."
-    },
-    {
-     "q": "Nine teammates share 23 practice ribbons equally. How many ribbons does each teammate get?",
-     "choices": [
-      "9/23",
-      "2 4/9",
-      "2 5/9",
-      "3 2/9"
-     ],
-     "a": 2,
-     "hint": "Write the division as a fraction, then convert the improper fraction to a mixed number.",
-     "steps": [
-      "Each share is 23 ÷ 9, which is the fraction 23/9.",
-      "9 goes into 23 two times, because 9 × 2 = 18.",
-      "The remainder is 23 − 18 = 5, so the leftover part is 5/9.",
-      "Each teammate gets 2 5/9 ribbons ✔"
-     ],
-     "explain": "23 ÷ 9 = 23/9 = 2 5/9 ribbons each."
-    },
-    {
-     "q": "How many 1/5-hour stretching blocks fit into 4 hours of practice?",
-     "choices": [
-      "4/5",
-      "5",
-      "16",
-      "20"
-     ],
-     "a": 3,
-     "hint": "This is a whole number divided by a unit fraction: how many fifths are in 4?",
-     "steps": [
-      "The question is 4 ÷ 1/5, or 'How many one-fifths fit in 4 wholes?'",
-      "Each whole hour has 5 fifths, and there are 4 hours.",
-      "4 × 5 = 20 fifths.",
-      "4 ÷ 1/5 = 20 ✔"
-     ],
-     "explain": "Four wholes contain 20 fifths, so 4 ÷ 1/5 = 20 stretching blocks."
-    },
-    {
-     "q": "Aniston has 1/2 of a bottle of chalk left and splits it equally among 5 events. How much of the bottle does each event get?",
-     "choices": [
-      "1/10",
-      "1/7",
-      "2/5",
-      "5/2"
-     ],
-     "a": 0,
-     "hint": "You are dividing a unit-style fraction by a whole number, which makes a smaller equal share.",
-     "steps": [
-      "The equation is 1/2 ÷ 5.",
-      "Dividing 1/2 into 5 equal parts gives a denominator of 2 × 5 = 10.",
-      "The numerator stays 1, so each share is 1/10.",
-      "1/2 ÷ 5 = 1/10 ✔"
-     ],
-     "explain": "Splitting one-half into 5 equal shares makes 1/10 of the bottle for each event."
-    },
-    {
-     "q": "Aniston multiplies her 20 practice vaults by 8/8. Compared with 20, what is true of the product?",
-     "choices": [
-      "The product is less than 20.",
-      "The product is equal to 20.",
-      "The product is greater than 20.",
-      "The product must be 0."
+      "5/3 of a bar",
+      "3/5 of a bar",
+      "1 2/3 bars",
+      "2/5 of a bar"
      ],
      "a": 1,
-     "hint": "Ask whether 8/8 is less than, equal to, or greater than 1.",
+     "hint": "'Share equally' means divide. Which number is being shared, and how many people share it?",
      "steps": [
-      "8/8 means 8 equal parts out of 8, which is exactly 1.",
-      "Multiplying a number by 1 leaves that number the same.",
-      "So 20 × 8/8 = 20.",
-      "The product is equal to 20 ✔"
+      "The 3 bars are being shared, so 3 is the dividend.",
+      "There are 5 teammates, so 5 is the divisor: 3 ÷ 5.",
+      "A division can be written as a fraction: 3 ÷ 5 = 3/5.",
+      "Each teammate gets 3/5 of a bar ✔"
      ],
-     "explain": "8/8 = 1, and multiplying by 1 does not change 20."
+     "explain": "3 ÷ 5 = 3/5. Check: 5 × 3/5 = 15/5 = 3 bars, which matches."
+    },
+    {
+     "q": "Thirty-eight gymnasts are riding to a meet. Each van holds 6 gymnasts. How many vans are needed so everyone gets a seat?",
+     "choices": [
+      "6 vans",
+      "6 2/6 vans",
+      "7 vans",
+      "8 vans"
+     ],
+     "a": 2,
+     "hint": "Divide, then think about the gymnasts who are left over. Can they stay home?",
+     "steps": [
+      "38 ÷ 6: 6 × 6 = 36, so the quotient is 6 with a remainder of 2.",
+      "Six vans carry 36 gymnasts, but 2 gymnasts still need a seat.",
+      "You can't use part of a van, so add one more van for the remainder.",
+      "6 + 1 = 7 vans ✔"
+     ],
+     "explain": "38 ÷ 6 = 6 R2. The 2 extra gymnasts need a seat, so the team needs 7 vans."
+    },
+    {
+     "q": "Aniston has 29 star stickers and puts exactly 4 on each medal card. How many medal cards can she fully decorate?",
+     "choices": [
+      "6 cards",
+      "7 1/4 cards",
+      "8 cards",
+      "7 cards"
+     ],
+     "a": 3,
+     "hint": "Divide, then decide whether the leftover stickers make a full card.",
+     "steps": [
+      "29 ÷ 4: 4 × 7 = 28, so the quotient is 7 with a remainder of 1.",
+      "One leftover sticker is not enough for a full card of 4.",
+      "Here the remainder is ignored.",
+      "She can fully decorate 7 cards ✔"
+     ],
+     "explain": "29 ÷ 4 = 7 R1. A card needs 4 stickers, so the 1 leftover sticker doesn't make another full card: 7 cards. Check: 4 × 7 + 1 = 29."
+    },
+    {
+     "q": "Coach has 6 liters of sports drink and pours it into 1/3-liter cups. Twenty gymnasts each need one cup. Is there enough?",
+     "choices": [
+      "Yes, 6 liters makes 24 cups.",
+      "No, 6 liters makes 18 cups, so 2 gymnasts are left without one.",
+      "Yes, 6 liters makes exactly 20 cups.",
+      "No, 6 liters makes only 2 cups."
+     ],
+     "a": 1,
+     "hint": "Find how many one-thirds are in 6. Then compare that number with 20.",
+     "steps": [
+      "The division is 6 ÷ 1/3.",
+      "Write 6 as thirds: 6 = 18/3.",
+      "18/3 ÷ 1/3 = 18 ÷ 1 = 18 cups. Check: 18 × 1/3 = 6.",
+      "18 is less than 20, so 2 gymnasts are short ✔"
+     ],
+     "explain": "6 ÷ 1/3 = 18 cups, which is 2 fewer than the 20 needed."
+    },
+    {
+     "q": "One-third of a roll of athletic tape is split equally among 4 events. What fraction of the whole roll does each event get?",
+     "choices": [
+      "1/12",
+      "4/3",
+      "1/7",
+      "3/4"
+     ],
+     "a": 0,
+     "hint": "Dividing a unit fraction by a whole number makes a smaller piece.",
+     "steps": [
+      "The division is 1/3 ÷ 4.",
+      "Write 4 as thirds: 4 = 12/3, so 1/3 ÷ 12/3.",
+      "Divide the numerators and denominators: 1 ÷ 12 = 1/12, and 3 ÷ 3 = 1, so the answer is 1/12.",
+      "Each event gets 1/12 of the roll ✔"
+     ],
+     "explain": "1/3 ÷ 4 = 1/12. Check with the inverse: 4 × 1/12 = 4/12 = 1/3."
+    },
+    {
+     "q": "Three-fifths of the floor mat is blue. Aniston chalks a starting mark on 2/3 of the blue part. What fraction of the whole mat gets the mark?",
+     "choices": [
+      "2/5",
+      "5/8",
+      "5/15",
+      "9/10"
+     ],
+     "a": 0,
+     "hint": "'2/3 of 3/5' means multiply: 2/3 × 3/5.",
+     "steps": [
+      "Multiply the numerators: 2 × 3 = 6.",
+      "Multiply the denominators: 3 × 5 = 15.",
+      "2/3 × 3/5 = 6/15, and 6/15 simplifies to 2/5 (divide top and bottom by 3).",
+      "2/5 of the mat ✔"
+     ],
+     "explain": "2/3 × 3/5 = 6/15 = 2/5. Estimate: the answer should be less than 3/5, and 2/5 is."
+    },
+    {
+     "q": "A practice lap is 1 2/3 miles. Aniston's cool-down is 2 1/4 times that long. How long is the cool-down?",
+     "choices": [
+      "2 2/12 miles",
+      "3 3/4 miles",
+      "2 1/2 miles",
+      "4 1/3 miles"
+     ],
+     "a": 1,
+     "hint": "Change both mixed numbers to improper fractions before you multiply.",
+     "steps": [
+      "1 2/3 = 5/3, and 2 1/4 = 9/4.",
+      "5/3 × 9/4 = 45/12.",
+      "45 ÷ 12 = 3 with 9 left, so 45/12 = 3 9/12, which simplifies to 3 3/4.",
+      "The cool-down is 3 3/4 miles ✔"
+     ],
+     "explain": "1 2/3 × 2 1/4 = 5/3 × 9/4 = 45/12 = 3 3/4 miles. Estimate: about 2 × 2 = 4, so 3 3/4 makes sense."
+    },
+    {
+     "q": "Aniston practices handstands for 5/6 of an hour on each of 4 days. How many hours is that in all?",
+     "choices": [
+      "20/24 hour",
+      "4 5/6 hours",
+      "9/6 hours",
+      "3 1/3 hours"
+     ],
+     "a": 3,
+     "hint": "Write 4 as 4/1, then multiply numerators and denominators.",
+     "steps": [
+      "4 × 5/6 = 4/1 × 5/6.",
+      "Numerators: 4 × 5 = 20. Denominators: 1 × 6 = 6. So 20/6.",
+      "20/6 = 3 2/6, which simplifies to 3 1/3.",
+      "3 1/3 hours ✔"
+     ],
+     "explain": "4 × 5/6 = 20/6 = 3 1/3 hours. Because 5/6 is less than 1, the answer should be less than 4, and it is."
     }
    ]
   },
@@ -331,9 +332,9 @@ window.WEEK = {
    "key": "bars",
    "name": "Uneven Bars",
    "subject": "ELA",
-   "topic": "Word study: roots, affixes, fluency & grammar",
+   "topic": "Review: word study (roots, affixes, syllables, suffix spelling), verb tenses & parts of speech, poetry",
    "icon": "assets/bars.webp",
-   "color": "#7a8cff",
+   "color": "#4fd8ff",
    "skills": [
     "Glide Kip",
     "Cast to Handstand",
@@ -356,178 +357,174 @@ window.WEEK = {
    ],
    "notes": [
     {
-     "t": "Roots and affixes",
-     "b": "Many words are built from a root (or base) with prefixes in front and suffixes at the end, the way branches attach to a tree. A useful decoding plan is: look at the word and connect letters to sounds, break it into syllables, look at the root and affixes, then reread it carefully."
+     "t": "Review week",
+     "b": "There is no new ELA lesson this week, so this event is a spiral review of 06.01 Word Study, 05.04 Grammar, and 05.06 Literacy Skills Review. All questions are new practice."
     },
     {
-     "t": "struct means build",
-     "b": "The root struct means build. You can hear it in words such as structure, construct, reconstruct, and instruct. If you know the root, you can often figure out a longer word."
+     "t": "Decoding long words",
+     "b": "Look at the word and connect letters to sounds, break it into syllables, find the root and any affixes, then reread it. The root struct means build. The prefixes il-, im-, and in- often mean not, and mis- means wrongly."
     },
     {
-     "t": "Prefixes that flip or twist meaning",
-     "b": "The prefixes il-, im-, and in- often mean not, as in incomplete or impossible. The prefix mis- means wrongly, as in mislabel or miscount. Reading the prefix first can unlock the whole word."
+     "t": "Spelling with -ment and -tion",
+     "b": "Many nouns end in -ment (state of being or the act of) or -tion. Spell the base word, then add the ending, and underline the suffix to check it."
     },
     {
-     "t": "Suffixes -ment and -tion",
-     "b": "The suffix -ment can mean a state of being or the act of doing something, as in amazement or government. The suffix -tion often turns a verb into a noun, as in constitution or declaration. Underline the suffix when you spell these words so you can see the base plus the ending."
+     "t": "Verb tenses and shifts",
+     "b": "Each tense (past, present, future) has simple, continuous, and perfect forms: played / was playing / had played; play / am playing / have played; will play / will be playing / will have played. Don't switch tenses for no reason in one sentence, and make pronouns match the number of the word they rename."
     },
     {
-     "t": "Fluency is more than speed",
-     "b": "A fluency goal in this lesson is about 160 to 183 words correct per minute, but fluent reading also means accuracy, expression, and understanding. Racing without understanding is not fluency."
+     "t": "Joining words and feeling words",
+     "b": "A conjunction joins words or ideas (and, but, or, so). A preposition shows a relationship, often place or time (before, on, under). An interjection shows strong feeling (Wow!)."
     },
     {
-     "t": "Grammar to watch",
-     "b": "This week's standards also include explaining conjunctions, prepositions, and interjections, and using perfect verb tenses (had walked, have walked, will have walked) to show time and sequence."
-    },
-    {
-     "t": "Votes for Women passage",
-     "b": "A fluency passage in the lesson tells how the Seneca Falls Convention in July 1848, led by Lucretia Mott and Elizabeth Cady Stanton, produced the Declaration of Sentiments, and how years of work led to the 19th Amendment in 1920, which gave women the right to vote."
+     "t": "Poetic elements",
+     "b": "Poets choose and arrange words for meaning, sound, and rhythm, using elements such as verse, rhythm, rhyme, meter, imagery, repetition, and figurative language to build meaning or theme."
     }
    ],
    "questions": [
     {
-     "q": "In the words construction, reconstruct, and structure, the root struct means —",
+     "q": "Which choice breaks the word construction into syllables correctly?",
      "choices": [
-      "to break",
-      "to build",
-      "to measure",
-      "to hide"
+      "co-nstru-ction",
+      "con-struc-tion",
+      "cons-tr-uction",
+      "constr-uct-ion"
      ],
      "a": 1,
-     "hint": "Think about what you do when you construct a building or a structure.",
+     "hint": "Clap the word slowly. Each syllable has one vowel sound.",
      "steps": [
-      "Each of these words shares the same root, struct.",
-      "A structure is something that has been built, and to construct is to build.",
-      "So the root struct means to build.",
-      "struct = build ✔"
+      "Say it slowly: con ... struc ... tion.",
+      "That is three beats, so three syllables.",
+      "The middle syllable holds the root struct, and the last syllable is the suffix -tion.",
+      "con-struc-tion ✔"
      ],
-     "explain": "The root struct means build, which is why construct and structure are about making or putting something together."
+     "explain": "construction = con-struc-tion: the prefix con-, the root struct (build), and the suffix -tion."
     },
     {
-     "q": "In the word incomplete, the prefix in- most nearly means —",
+     "q": "Which word does NOT contain the root struct, meaning build?",
      "choices": [
-      "again",
-      "wrongly",
-      "not",
-      "before"
+      "obstruct",
+      "structure",
+      "instructor",
+      "stretcher"
+     ],
+     "a": 3,
+     "hint": "Look for the exact letters s-t-r-u-c-t inside each word.",
+     "steps": [
+      "obstruct has struct at the end.",
+      "structure starts with struct.",
+      "instructor has struct in the middle.",
+      "stretcher has s-t-r-e-t-c-h, not struct ✔"
+     ],
+     "explain": "stretcher looks a little like struct, but it does not contain the root struct."
+    },
+    {
+     "q": "The prefix il- often means not. What does illegal mean?",
+     "choices": [
+      "very legal",
+      "legal again",
+      "not legal",
+      "legal before"
      ],
      "a": 2,
-     "hint": "Cover the prefix and read the base word, then decide how the prefix changes it.",
+     "hint": "Cover il- and read the base word, then add the meaning of the prefix.",
      "steps": [
-      "The base word complete means finished or whole.",
-      "The prefixes in-, im-, and il- often mean not.",
-      "So incomplete means not complete.",
-      "in- = not ✔"
+      "The base word is legal, which means allowed by law.",
+      "The prefix il- means not.",
+      "Put them together: not + legal.",
+      "illegal means not legal ✔"
      ],
-     "explain": "In incomplete, the prefix in- means not: the thing is not complete."
+     "explain": "With the prefix il- meaning not, illegal means not allowed by law."
     },
     {
-     "q": "In the word mislabel, the prefix mis- most nearly means —",
+     "q": "Which sentence uses the future perfect tense?",
      "choices": [
-      "not",
-      "wrongly",
-      "after",
-      "full of"
-     ],
-     "a": 1,
-     "hint": "Try the meaning in a sentence: if you mislabel a box, what happened?",
-     "steps": [
-      "The base word label means to put a name or tag on something.",
-      "The prefix mis- means wrongly.",
-      "So to mislabel is to label something wrongly.",
-      "mis- = wrongly ✔"
-     ],
-     "explain": "The prefix mis- means wrongly, so mislabel means to label something the wrong way."
-    },
-    {
-     "q": "The suffix -ment in a word such as amazement most nearly means —",
-     "choices": [
-      "a person who does something",
-      "smaller than",
-      "a state of being or the act of",
-      "the opposite of"
+      "Aniston learned her new beam routine.",
+      "Aniston is learning her new beam routine.",
+      "By Friday, Aniston will have learned her new beam routine.",
+      "Aniston had learned her new beam routine."
      ],
      "a": 2,
-     "hint": "Think of what amazement names: the feeling or state of being amazed.",
+     "hint": "Future perfect uses will have plus a past participle, for an action that will be finished by a certain time.",
      "steps": [
-      "Amazement is not a person and it is not the opposite of amaze.",
-      "The suffix -ment can mean a state of being or the act of doing something.",
-      "Amazement is the state of being amazed.",
-      "-ment = a state of being or the act of ✔"
+      "learned is simple past.",
+      "is learning is present continuous.",
+      "had learned is past perfect.",
+      "will have learned is future perfect ✔"
      ],
-     "explain": "The suffix -ment means a state of being or the act of, so amazement is the state of being amazed."
+     "explain": "will have learned shows an action that will be finished by a future time (by Friday)."
     },
     {
-     "q": "Which word is built with the suffix -tion?",
+     "q": "Which sentence has an unnecessary verb tense shift?",
      "choices": [
-      "government",
-      "mistreatment",
-      "constitution",
-      "inequality"
-     ],
-     "a": 2,
-     "hint": "Look at the ending of each word and find the one that ends in -tion, not -ment or -ity.",
-     "steps": [
-      "Government and mistreatment both end with the suffix -ment.",
-      "Inequality ends with -ity.",
-      "Constitution ends with -tion.",
-      "constitution uses -tion ✔"
-     ],
-     "explain": "Constitution is built with the suffix -tion. The other choices use different endings."
-    },
-    {
-     "q": "Which sentence best describes fluent reading?",
-     "choices": [
-      "Reading as fast as possible, even if words are skipped",
-      "Reading with accuracy, expression, and understanding",
-      "Reading only in a whisper so no one hears mistakes",
-      "Memorizing every suffix before you start a passage"
-     ],
-     "a": 1,
-     "hint": "Fluency is more than speed. Think about what helps a listener understand the passage.",
-     "steps": [
-      "Speed alone is not enough, especially if words are skipped.",
-      "Fluent reading means the words are accurate, the voice has expression, and the reader understands the meaning.",
-      "A useful goal in this lesson is about 160 to 183 words correct per minute, along with those habits.",
-      "Fluency = accuracy, expression, and understanding ✔"
-     ],
-     "explain": "Fluent readers read accurately, with expression, and with understanding, not just quickly."
-    },
-    {
-     "q": "In the sentence \"Wow, Aniston stuck the landing!\", the word Wow is —",
-     "choices": [
-      "a conjunction",
-      "a preposition",
-      "an interjection",
-      "a helping verb"
-     ],
-     "a": 2,
-     "hint": "Look at what Wow is doing. It is a burst of feeling, not a joining word or a location word.",
-     "steps": [
-      "A conjunction joins words or groups of words, like and or but.",
-      "A preposition shows a relationship, often of place or time, like on or after.",
-      "An interjection is a word that shows strong feeling, such as Wow or Oh.",
-      "Wow is an interjection ✔"
-     ],
-     "explain": "Wow shows excitement, so it is an interjection."
-    },
-    {
-     "q": "The Seneca Falls Convention, where organizers wrote the Declaration of Sentiments, took place in —",
-     "choices": [
-      "July 1848",
-      "1878",
-      "1920",
-      "1776"
+      "Aniston chalks her hands and grabbed the bar.",
+      "Aniston chalked her hands and grabbed the bar.",
+      "Aniston chalks her hands and grabs the bar.",
+      "Aniston will chalk her hands and grab the bar."
      ],
      "a": 0,
-     "hint": "This is from the 'Votes for Women' fluency passage. Separate the convention from the later amendment.",
+     "hint": "Check whether both verbs in the sentence happen in the same time frame.",
      "steps": [
-      "Lucretia Mott and Elizabeth Cady Stanton helped lead a meeting at Seneca Falls.",
-      "That convention was in July 1848 and produced the Declaration of Sentiments.",
-      "The 19th Amendment, which gave women the right to vote, came much later, in 1920.",
-      "Seneca Falls was in July 1848 ✔"
+      "In the first sentence, chalks is present but grabbed is past.",
+      "The actions happen together, so the switch confuses the reader.",
+      "The other three sentences keep both verbs in the same tense.",
+      "The first sentence has a tense shift ✔"
      ],
-     "explain": "The Seneca Falls Convention was in July 1848. The 19th Amendment followed in 1920."
+     "explain": "chalks (present) and grabbed (past) don't match. Fix it with chalks ... grabs or chalked ... grabbed."
+    },
+    {
+     "q": "In the sentence \"Aniston stretched before practice, but her coach was late,\" which word is a conjunction?",
+     "choices": [
+      "before",
+      "but",
+      "her",
+      "late"
+     ],
+     "a": 1,
+     "hint": "A conjunction joins two ideas. Find the word that links the two halves of the sentence.",
+     "steps": [
+      "before shows time here (before practice), so it is a preposition.",
+      "her is a pronoun, and late describes the coach.",
+      "but joins two complete ideas: Aniston stretched, and the coach was late.",
+      "but is the conjunction ✔"
+     ],
+     "explain": "but is a conjunction joining two ideas. before is a preposition showing time."
+    },
+    {
+     "q": "Which word is spelled correctly with its suffix?",
+     "choices": [
+      "departmint",
+      "revolushun",
+      "department",
+      "governmant"
+     ],
+     "a": 2,
+     "hint": "The suffixes in this lesson are spelled -ment and -tion. Underline the ending of each choice.",
+     "steps": [
+      "departmint should end in -ment, not -mint.",
+      "revolushun should end in -tion: revolution.",
+      "governmant should end in -ment: government.",
+      "department ends correctly in -ment ✔"
+     ],
+     "explain": "department is the only choice with the suffix spelled correctly (-ment)."
+    },
+    {
+     "q": "A poet starts every stanza with the line \"Listen, listen to the city!\" Which poetic element is the poet using most?",
+     "choices": [
+      "repetition",
+      "meter only",
+      "personal narrative",
+      "a pronoun shift"
+     ],
+     "a": 0,
+     "hint": "The same words come back again and again. What is that element called?",
+     "steps": [
+      "A personal narrative is a true first-person story, not a poetic element.",
+      "A pronoun shift is a grammar mistake, not a poetic element.",
+      "Saying the same line in every stanza is repeating it.",
+      "This is repetition ✔"
+     ],
+     "explain": "Using the same line again and again is repetition, a poetic element that adds rhythm and stresses an idea."
     }
    ]
   },
@@ -535,9 +532,9 @@ window.WEEK = {
    "key": "beam",
    "name": "Balance Beam",
    "subject": "Science",
-   "topic": "Balanced and unbalanced forces & forces-and-motion review",
+   "topic": "Galaxies, the Milky Way & the objects in our solar system",
    "icon": "assets/beam.webp",
-   "color": "#5ee0c0",
+   "color": "#7ee8ff",
    "skills": [
     "Relevé Pose",
     "Split Leap",
@@ -560,170 +557,174 @@ window.WEEK = {
    ],
    "notes": [
     {
-     "t": "Balanced vs unbalanced",
-     "b": "Balanced forces are equal in size and opposite in direction, so they do not change an object's motion. Unbalanced forces are not equal, and they cause a change in motion, such as starting, stopping, speeding up, slowing down, or turning."
+     "t": "What is a galaxy?",
+     "b": "A galaxy is a huge group of stars, gas clouds, and dust that travel together through the universe, along with objects orbiting those stars, such as planets. The universe is all matter, energy, and space, including every galaxy and the space between them. There are billions of galaxies."
     },
     {
-     "t": "Gravity and lifting",
-     "b": "Gravity pulls objects that have mass toward each other, and near Earth that pull is toward Earth's center. To lift an object, you need an upward force greater than the downward pull of gravity on that object."
+     "t": "Our home: the Milky Way",
+     "b": "Earth is in the Milky Way galaxy. The name comes from the Romans' via lactea, or milky road, because the galaxy looks like a milky band across the night sky. The Milky Way is a spiral galaxy, shaped like a pinwheel, with 200 to 400 billion stars. Earth is on an outer arm, and the Sun takes about 250 million years to travel around the galaxy once. Galaxies can also be elliptical or irregular."
     },
     {
-     "t": "Force diagrams and Newtons",
-     "b": "In a force diagram, arrows show the direction of each force and their size: a longer arrow stands for a greater force. Forces are measured in Newtons (N). All forces act in pairs that are equal and opposite, such as when you lean on a wall and the wall pushes back."
+     "t": "Nested in space",
+     "b": "Our solar system is inside the Milky Way galaxy, and the galaxy is inside the universe: solar system, then galaxy, then universe, from smallest to largest. A nebula is a cloud of gas and dust where stars form."
     },
     {
-     "t": "Investigations, experiments, evidence",
-     "b": "An investigation gathers observations and explores questions. An experiment goes further by using control groups and variables. Statements supported by evidence are more trustworthy than guesses."
+     "t": "The solar system",
+     "b": "The Sun is a star at the center, the largest object, making its own light and heat. Eight planets orbit the Sun and spin on an axis. Moons orbit planets. Asteroids are rocky or metal objects orbiting the Sun, mostly in belts. Comets are ice, gas, rock, and dust, and a comet's tail always points away from the Sun. A meteor is a bit of rock that burns up in Earth's atmosphere. Most of the solar system is empty space."
     },
     {
-     "t": "Mass, force, and friction",
-     "b": "A force is a push or pull that can change or maintain motion, including speed, direction, or shape. Mass is the amount of material in an object; a more massive object needs more force to speed up or slow down, so the same force changes a less massive object's motion more. Friction is a force against motion between touching surfaces, and it can slow or stop movement. Gravity can act without touching."
+     "t": "Planet order",
+     "b": "From nearest to farthest from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. A mnemonic helps: My Very Energetic Mother Just Served Us Nachos. Earth is 3rd."
+    },
+    {
+     "t": "Space scientists",
+     "b": "Copernicus showed that Earth orbits the Sun, Galileo showed the Milky Way is made of countless stars, Herschel tried to map the galaxy and discovered Uranus, and Hubble showed there are many galaxies. Astronomers study space."
     }
    ],
    "questions": [
     {
-     "q": "Two gymnasts pull a tug-of-war rope with equal force in opposite directions, and the flag in the middle does not move. The forces are —",
+     "q": "Which description best matches a galaxy?",
      "choices": [
-      "balanced, because they are equal and opposite and do not change the motion",
-      "unbalanced, because any pull always changes motion",
-      "balanced, but only if the rope is moving quickly",
-      "unbalanced, because forces can never be equal"
-     ],
-     "a": 0,
-     "hint": "Compare the size and direction of the two pulls, then look at whether the motion changed.",
-     "steps": [
-      "The two pulls are in opposite directions.",
-      "The pulls are equal in size, and the flag's motion does not change.",
-      "Equal, opposite forces that do not change motion are balanced forces.",
-      "The forces are balanced ✔"
-     ],
-     "explain": "Equal forces in opposite directions with no change in motion are balanced forces."
-    },
-    {
-     "q": "Aniston is standing still on the beam. A coach gives a gentle sideways nudge, and she starts to lean. The forces on Aniston have become —",
-     "choices": [
-      "balanced, because she was standing still at first",
-      "unbalanced, because unequal forces caused a change in motion",
-      "gone, because gravity switches off during a nudge",
-      "balanced, because all pushes cancel automatically"
+      "One planet and the moons that orbit it",
+      "A huge group of stars, gas clouds, and dust that travel together through the universe",
+      "A cloud of gas and dust that only makes comets",
+      "All matter, energy, and space that exists"
      ],
      "a": 1,
-     "hint": "A change in motion is the clue that the forces are no longer equal.",
+     "hint": "A galaxy is much bigger than a planet system, but it is not everything that exists.",
      "steps": [
-      "At first she was still, which can happen when forces are balanced.",
-      "The nudge added a force that was not matched on the other side.",
-      "Unequal forces cause a change in motion, so the forces are now unbalanced.",
-      "The forces became unbalanced ✔"
+      "One planet and its moons is far too small to be a galaxy.",
+      "All matter, energy, and space is the definition of the universe.",
+      "A galaxy is a giant group of stars, gas, and dust traveling together.",
+      "Stars, gas clouds, and dust traveling together ✔"
      ],
-     "explain": "Unbalanced forces are unequal and cause a change in motion, such as starting to lean."
+     "explain": "A galaxy is made of stars, gas clouds, dust, and objects orbiting the stars, traveling together through the universe."
     },
     {
-     "q": "To lift a 40-newton bag of chalk straight up, Aniston's upward force must be —",
+     "q": "Earth's home galaxy, the Milky Way, has which shape?",
      "choices": [
-      "exactly 0 N, because gravity will lift it",
-      "less than 40 N",
-      "equal to 20 N, half of gravity",
-      "greater than 40 N"
-     ],
-     "a": 3,
-     "hint": "Gravity pulls the bag downward with 40 N. Lifting means changing its motion upward.",
-     "steps": [
-      "Gravity pulls objects with mass toward Earth's center.",
-      "The bag is pulled downward with 40 N.",
-      "To lift it, the upward force must be greater than that downward pull.",
-      "The upward force must be greater than 40 N ✔"
-     ],
-     "explain": "Lifting requires a force greater than gravity's downward pull, so more than 40 N is needed."
-    },
-    {
-     "q": "On a force diagram, what does a longer arrow show, and in what unit is force measured?",
-     "choices": [
-      "A longer arrow means a greater force; force is measured in Newtons (N).",
-      "A longer arrow means a weaker force; force is measured in hours.",
-      "A longer arrow only shows color; force has no unit.",
-      "A longer arrow means more mass; force is measured in grams."
-     ],
-     "a": 0,
-     "hint": "Arrows in a force diagram have two jobs: direction and size.",
-     "steps": [
-      "The direction of the arrow shows which way the force pushes or pulls.",
-      "A larger, longer arrow stands for a greater force.",
-      "Forces are measured in Newtons, abbreviated N.",
-      "Longer arrow = greater force, measured in Newtons ✔"
-     ],
-     "explain": "Force-diagram arrows show direction and size, and force is measured in Newtons (N)."
-    },
-    {
-     "q": "When Aniston leans on a wall, the wall pushes back on her. This is the best example of which idea?",
-     "choices": [
-      "Forces act only in one direction",
-      "All forces act in pairs that are equal and opposite",
-      "Friction disappears if you lean hard enough",
-      "Gravity pulls the wall sideways"
-     ],
-     "a": 1,
-     "hint": "Think about the pair of pushes: Aniston on the wall, and the wall on Aniston.",
-     "steps": [
-      "Aniston pushes on the wall, and the wall pushes back on her.",
-      "Those two forces are a pair, equal in size and opposite in direction.",
-      "This matches the idea that all forces act in pairs.",
-      "Forces act in equal and opposite pairs ✔"
-     ],
-     "explain": "Forces act in pairs. Leaning on a wall is a pair of equal, opposite pushes."
-    },
-    {
-     "q": "Which of these is an experiment rather than only an investigation?",
-     "choices": [
-      "Watching several gymnasts and writing down what you notice",
-      "Asking a question about beam slips and listing ideas",
-      "Changing only the type of floor mat, keeping everything else the same, and using a comparison group to test grip",
-      "Reading a poster about friction"
+      "Elliptical",
+      "Irregular",
+      "Spiral, like a pinwheel",
+      "A perfect cube"
      ],
      "a": 2,
-     "hint": "An investigation gathers observations. An experiment uses variables and a control or comparison group.",
+     "hint": "Think of a pinwheel with arms that curve out from the middle.",
      "steps": [
-      "Watching, asking, and reading can all be part of an investigation.",
-      "An experiment tests a question by changing a variable and using a control or comparison group.",
-      "The mat test changes only one thing and compares groups, so it is an experiment.",
-      "The mat test is an experiment ✔"
+      "Galaxies come in three main shapes: spiral, elliptical, and irregular.",
+      "No galaxy is a perfect cube.",
+      "The Milky Way has a disk with curving arms of stars, gas, and dust.",
+      "The Milky Way is a spiral galaxy ✔"
      ],
-     "explain": "Experiments use variables and control or comparison groups. The mat test is an experiment; the others are investigations or background reading."
+     "explain": "The Milky Way is a spiral galaxy, with 200 to 400 billion stars, and Earth is on an outer arm."
     },
     {
-     "q": "The same sideways force is applied to a light foam cube and a heavy medicine ball. Which has the greater change in motion, and why?",
+     "q": "Which list goes from SMALLEST to LARGEST?",
      "choices": [
-      "The medicine ball, because heavier objects always move farther",
-      "The foam cube, because less mass means the same force changes its motion more",
-      "They change the same amount, because the force is the same",
-      "Neither changes, because force cannot move an object"
-     ],
-     "a": 1,
-     "hint": "More mass requires more force to change motion. Here the force is the same, but the masses are different.",
-     "steps": [
-      "Mass is the amount of material in an object.",
-      "A more massive object needs more force to speed up or slow down.",
-      "With the same force, the less massive foam cube has the greater change in motion.",
-      "The foam cube changes more ✔"
-     ],
-     "explain": "The same force changes a less massive object's motion more, so the foam cube is affected more than the medicine ball."
-    },
-    {
-     "q": "Friction is best described as —",
-     "choices": [
-      "a force that pulls objects toward Earth's center without touching them",
-      "the amount of material in an object",
-      "a force against motion between touching surfaces that can slow or stop movement",
-      "a push that can travel only through empty space"
+      "galaxy, solar system, universe",
+      "universe, galaxy, solar system",
+      "solar system, galaxy, universe",
+      "solar system, universe, galaxy"
      ],
      "a": 2,
-     "hint": "Friction needs surfaces that touch. Separate it from gravity and from mass.",
+     "hint": "Ask what is inside what. The biggest thing holds everything else.",
      "steps": [
-      "Gravity is the force that pulls objects toward Earth's center and can act without touching.",
-      "Mass is the amount of material in an object, not a force.",
-      "Friction acts between touching surfaces and works against motion, slowing or stopping it.",
-      "Friction is a force against motion between touching surfaces ✔"
+      "Our solar system (the Sun and its planets) is one small part of the Milky Way.",
+      "The Milky Way is one of billions of galaxies.",
+      "All the galaxies are in the universe.",
+      "solar system, galaxy, universe ✔"
      ],
-     "explain": "Friction is a force against motion between surfaces that touch, and it can slow or stop movement."
+     "explain": "The solar system is inside a galaxy, and galaxies are inside the universe."
+    },
+    {
+     "q": "A nebula is best described as —",
+     "choices": [
+      "a cloud of gas and dust where stars form",
+      "a planet with rings",
+      "a meteor that reaches the ground",
+      "the path of a moon around a planet"
+     ],
+     "a": 0,
+     "hint": "Think of the pink and purple clouds in space photos.",
+     "steps": [
+      "A planet with rings is still a planet.",
+      "The path one object follows around another is an orbit.",
+      "A nebula is a cloud of gas and dust.",
+      "New stars can form inside a nebula ✔"
+     ],
+     "explain": "A nebula is a cloud of gas and dust where stars form, or where dying stars leave their remains."
+    },
+    {
+     "q": "Which object is at the center of our solar system and makes its own light?",
+     "choices": [
+      "The Moon",
+      "Jupiter",
+      "The Sun",
+      "Earth"
+     ],
+     "a": 2,
+     "hint": "Only one of these is a star.",
+     "steps": [
+      "The Moon only reflects light; it orbits Earth.",
+      "Jupiter and Earth are planets that orbit the center.",
+      "The Sun is a star, a burning ball of gas, and the largest object in the solar system.",
+      "The Sun ✔"
+     ],
+     "explain": "The Sun is the star at the center of the solar system. It makes its own light, heat, and energy."
+    },
+    {
+     "q": "Use the mnemonic \"My Very Energetic Mother Just Served Us Nachos.\" Which planet is 4th from the Sun?",
+     "choices": [
+      "Earth",
+      "Mars",
+      "Jupiter",
+      "Venus"
+     ],
+     "a": 1,
+     "hint": "Each word's first letter stands for a planet. Count to the 4th word.",
+     "steps": [
+      "My = Mercury (1st), Very = Venus (2nd).",
+      "Energetic = Earth (3rd).",
+      "Mother = Mars (4th).",
+      "Mars is 4th ✔"
+     ],
+     "explain": "In order: Mercury, Venus, Earth, Mars, so Mars is 4th from the Sun."
+    },
+    {
+     "q": "What is one way to tell a planet from a moon?",
+     "choices": [
+      "A planet orbits the Sun, but a moon orbits a planet.",
+      "A moon is always bigger than a planet.",
+      "Planets make their own light, but moons never move.",
+      "A moon orbits the Sun, but a planet orbits a moon."
+     ],
+     "a": 0,
+     "hint": "Ask what each object travels around.",
+     "steps": [
+      "Planets travel in orbits around the Sun.",
+      "Moons travel in orbits around planets.",
+      "Planets don't make their own light, and moons do move.",
+      "Planets orbit the Sun; moons orbit planets ✔"
+     ],
+     "explain": "Planets orbit the Sun, and moons orbit planets. That is the key difference."
+    },
+    {
+     "q": "A comet is passing near the Sun. Which way does its tail point?",
+     "choices": [
+      "Toward the Sun",
+      "Away from the Sun",
+      "Toward Earth",
+      "Straight down"
+     ],
+     "a": 1,
+     "hint": "The lesson says the direction of a comet's tail depends on where the Sun is.",
+     "steps": [
+      "A comet is made of ice, gas, rock, and dust, and it orbits the Sun.",
+      "Its tail does not point toward Earth or 'down', because space has no up or down.",
+      "A comet's tail always points away from the Sun.",
+      "Away from the Sun ✔"
+     ],
+     "explain": "A comet's tail always points away from the Sun, wherever the comet is in its orbit."
     }
    ]
   },
@@ -731,9 +732,9 @@ window.WEEK = {
    "key": "floor",
    "name": "Floor Exercise",
    "subject": "Social Studies",
-   "topic": "The Declaration of Independence & major Revolutionary War battles",
+   "topic": "Review: the American Revolution, from taxes and protests to Yorktown (Module 04)",
    "icon": "assets/floor.webp",
-   "color": "#ff7a9c",
+   "color": "#ff7ad9",
    "skills": [
     "Opening Pose",
     "Round-off",
@@ -756,180 +757,174 @@ window.WEEK = {
    ],
    "notes": [
     {
-     "t": "The Declaration",
-     "b": "The Declaration of Independence was adopted on July 4, 1776. Thomas Jefferson was the main author on a five-person committee, and 56 signers represented the 13 colonies. Signing was dangerous: the signers risked being charged with treason."
+     "t": "Review week",
+     "b": "Module 04, the American Revolution, is finished, so this event is a spiral review of lessons 04.01 to 04.05. All questions are new practice."
     },
     {
-     "t": "Unalienable rights and three ideas",
-     "b": "Unalienable means a right cannot be taken away, denied, or transferred. The Declaration says all are created equal and have unalienable rights to life, liberty, and the pursuit of happiness. Its three basic ideas are: people are equal and have those rights; government's job is to protect the rights; and if a government withholds them, the people may revolt and form a new one. The document also lists 27 grievances, or objections, against the king."
+     "t": "Taxes and protest (04.01)",
+     "b": "The French and Indian War left Britain in debt, so Britain taxed the colonies. The Stamp Act (1765) taxed printed items, and the Townshend Acts (1767) taxed imports such as glass, paint, paper, and tea. Colonists protested taxation without representation. After the Boston Tea Party, the Coercive Acts (1774) closed Boston's harbor."
     },
     {
-     "t": "Ideas with a history",
-     "b": "Earlier documents helped shape these ideas, including the Magna Carta of 1215, in which King John agreed to a charter of rights that limited the monarchy, along with the Mayflower Compact, the ideas of John Locke, and the English Bill of Rights."
+     "t": "Choosing sides (04.02)",
+     "b": "Patriots wanted independence, Loyalists wanted to stay British, and Undecideds were unsure; the lesson says Undecideds were the largest group. Families could be split: William Franklin was a Loyalist, though his father, Benjamin Franklin, was a Patriot."
     },
     {
-     "t": "Washington and the news",
-     "b": "On July 4, 1776, George Washington was in New York City. He received a copy of the Declaration on July 9 and had it read to his troops. The war did not end that day; the Continental Army was still smaller and less well equipped than the British."
+     "t": "The war begins (04.03)",
+     "b": "A militia was made of citizen soldiers who used their own weapons to defend their community; minutemen were ready at a moment's notice. Fighting at Lexington and Concord in April 1775 began the war. Ralph Waldo Emerson's poem 'Concord Hymn' (1837) called it 'the shot heard round the world.' The Second Continental Congress made George Washington Commander in Chief because of his French and Indian War experience."
     },
     {
-     "t": "Trenton and Princeton",
-     "b": "After setbacks in New Jersey, Washington and about 2,400 troops recrossed the Delaware River on December 25 and captured more than 900 enemy soldiers at Trenton. In early January he slipped toward Princeton and forced three British regiments to retreat. These wins boosted the Patriot cause."
+     "t": "Independence (04.04)",
+     "b": "The Declaration of Independence was adopted July 4, 1776. It lists 27 grievances, or objections, against the king, such as taxes without consent and quartering troops."
     },
     {
-     "t": "Saratoga and Valley Forge",
-     "b": "Saratoga, in New York in the fall of 1777, was a turning point. Britain lost a large share of its troops in North America, and France recognized U.S. independence and became an ally with troops, supplies, and a navy. That winter at Valley Forge, Pennsylvania, about 11,000 troops arrived in December 1777 and stayed until June 1778. The winter brought cold and disease, but von Steuben's training and allied supplies helped produce a well-organized army."
-    },
-    {
-     "t": "Charleston and Yorktown",
-     "b": "When the British turned south, the Siege of Charleston, South Carolina, was the worst American loss of the war, though militias kept fighting. In 1781 Cornwallis moved troops to Yorktown, Virginia. Washington saw the mistake; the huge British loss there led to peace discussions."
+     "t": "Major battles (04.05)",
+     "b": "Trenton and Princeton boosted the Patriot cause, Saratoga (1777) was a turning point that brought France in as an ally, Valley Forge was a hard winter that ended with a better-trained army, the Siege of Charleston was the worst American loss, and the British loss at Yorktown (1781) led to peace talks."
     }
    ],
    "questions": [
     {
-     "q": "Who was the main author of the Declaration of Independence, and when was it adopted?",
+     "q": "Which list puts these events in the correct time order?",
      "choices": [
-      "George Washington, on July 9, 1776",
-      "Thomas Jefferson, on July 4, 1776",
-      "King John, in 1215",
-      "John Locke, in 1775"
+      "Stamp Act → Lexington and Concord → Declaration of Independence → Yorktown",
+      "Declaration of Independence → Stamp Act → Yorktown → Lexington and Concord",
+      "Lexington and Concord → Stamp Act → Yorktown → Declaration of Independence",
+      "Yorktown → Declaration of Independence → Lexington and Concord → Stamp Act"
      ],
-     "a": 1,
-     "hint": "Separate the main writer from the commander, and remember the famous adoption date.",
+     "a": 0,
+     "hint": "Attach a year to each event: 1765, 1775, 1776, 1781.",
      "steps": [
-      "A five-person committee worked on the Declaration, and Thomas Jefferson was the main author.",
-      "Fifty-six signers represented the 13 colonies.",
-      "The Declaration was adopted on July 4, 1776.",
-      "Jefferson was the main author, and it was adopted July 4, 1776 ✔"
+      "The Stamp Act was in 1765.",
+      "Lexington and Concord was in April 1775.",
+      "The Declaration was adopted July 4, 1776, and Yorktown was in 1781.",
+      "Stamp Act → Lexington and Concord → Declaration → Yorktown ✔"
      ],
-     "explain": "Thomas Jefferson was the main author, and the Declaration was adopted on July 4, 1776."
+     "explain": "1765 → 1775 → 1776 → 1781: Stamp Act, Lexington and Concord, the Declaration, then Yorktown."
     },
     {
-     "q": "In the Declaration, unalienable rights include life, liberty, and the pursuit of happiness. Unalienable means those rights —",
+     "q": "Which British law taxed imports such as glass, paint, paper, and tea?",
      "choices": [
-      "can be sold to another country",
-      "belong only to kings",
-      "cannot be taken away, denied, or transferred",
-      "last only during wartime"
+      "The Proclamation of 1763",
+      "The Stamp Act",
+      "The Townshend Acts",
+      "The Coercive Acts"
      ],
      "a": 2,
-     "hint": "Break the word into a meaning: unalienable rights stay with the person.",
+     "hint": "One of these taxed printed items, one stopped westward settlement, and one punished Boston.",
      "steps": [
-      "The Declaration says people have unalienable rights.",
-      "Unalienable means a right cannot be taken away, denied, or transferred.",
-      "Life, liberty, and the pursuit of happiness are the rights named in the famous line.",
-      "Unalienable = cannot be taken away, denied, or transferred ✔"
+      "The Proclamation of 1763 tried to stop settlement west of the Appalachians.",
+      "The Stamp Act taxed printed items, such as newspapers.",
+      "The Coercive Acts closed Boston's harbor.",
+      "The Townshend Acts taxed glass, paint, paper, and tea ✔"
      ],
-     "explain": "Unalienable rights cannot be taken away, denied, or transferred. The Declaration names life, liberty, and the pursuit of happiness."
+     "explain": "The Townshend Acts (1767) taxed imports including glass, paint, paper, and tea."
     },
     {
-     "q": "Which statement is one of the Declaration's three basic ideas?",
+     "q": "Benjamin Franklin was a Patriot. His son, William Franklin, chose to stay loyal to Britain. That made William a —",
      "choices": [
-      "The king's army may quarter troops whenever it wishes.",
-      "Government's job is to protect people's rights, and if it withholds them the people may revolt and form a new government.",
-      "Only people who own land have rights.",
-      "Colonies must never change a government, even if it is unfair."
+      "Patriot",
+      "Loyalist",
+      "minuteman",
+      "Son of Liberty"
      ],
      "a": 1,
-     "hint": "The three basic ideas are about equality and rights, the purpose of government, and what people may do if those rights are withheld.",
+     "hint": "Which group wanted to remain British subjects?",
      "steps": [
-      "One idea is that people are equal and have rights to life, liberty, and happiness.",
-      "A second idea is that government's job is to protect those rights.",
-      "A third idea is that if government withholds the rights, the people may revolt and form a new one.",
-      "Government must protect rights, or the people may form a new government ✔"
+      "Patriots wanted independence, and so did the Sons of Liberty.",
+      "Minutemen were militia ready to fight for the colonists.",
+      "Colonists who wanted to stay British were Loyalists.",
+      "William Franklin was a Loyalist ✔"
      ],
-     "explain": "The Declaration teaches that government exists to protect rights, and that people may revolt and form a new government if those rights are withheld."
+     "explain": "William Franklin was a Loyalist, which shows that the Revolution could divide families."
     },
     {
-     "q": "The Magna Carta of 1215 is important to this lesson because it —",
+     "q": "A colonial militia was —",
      "choices": [
-      "ended the Revolutionary War at Yorktown",
-      "was a charter of rights, agreed to by King John, that limited the monarchy",
-      "named Thomas Jefferson as president",
-      "created the Continental Army in New York City"
+      "a group of citizen soldiers who used their own weapons to defend their community",
+      "the British army sent from London",
+      "a tax on imported tea",
+      "a meeting of delegates in Philadelphia"
+     ],
+     "a": 0,
+     "hint": "Militias were made of ordinary colonists, not professional British soldiers.",
+     "steps": [
+      "British soldiers were called redcoats, not militia.",
+      "A tax and a meeting of delegates are not groups of soldiers.",
+      "A militia was made of citizen soldiers using their own weapons.",
+      "Citizen soldiers defending their community ✔"
+     ],
+     "explain": "A militia was a group of citizen soldiers. Minutemen were militia members ready to fight at a moment's notice."
+    },
+    {
+     "q": "Why did the Second Continental Congress choose George Washington as Commander in Chief of the Continental Army?",
+     "choices": [
+      "He had written the Declaration of Independence.",
+      "He had military experience from the French and Indian War.",
+      "He was the king's governor of Virginia.",
+      "He had won the Battle of Yorktown already."
      ],
      "a": 1,
-     "hint": "The Magna Carta is an earlier document, centuries before 1776, that limited a king's power.",
+     "hint": "Think about what experience a leader of an army would need.",
      "steps": [
-      "In 1215, King John agreed to the Magna Carta.",
-      "It was a charter of rights.",
-      "It limited the monarchy, an idea later writers and the Declaration built on.",
-      "The Magna Carta limited the monarchy ✔"
+      "Thomas Jefferson, not Washington, was the main author of the Declaration.",
+      "Washington was not a royal governor.",
+      "Yorktown came in 1781, years after he was chosen in 1775.",
+      "He had French and Indian War experience ✔"
      ],
-     "explain": "The Magna Carta (1215) was a charter of rights that limited the monarchy."
+     "explain": "Washington had military experience from the French and Indian War, so Congress chose him to lead the new army."
     },
     {
-     "q": "On December 25, Washington and about 2,400 troops recrossed the Delaware River and won at Trenton. Why did this matter?",
+     "q": "The Declaration of Independence lists 27 grievances. What are the grievances?",
      "choices": [
-      "It immediately ended the war and brought peace talks that week.",
-      "France joined the war that same night.",
-      "They captured more than 900 enemy soldiers, and the win boosted the Patriot cause.",
-      "It was the worst American loss of the war."
-     ],
-     "a": 2,
-     "hint": "Think about what the surprise crossing achieved and how people felt afterward, not about later battles.",
-     "steps": [
-      "Washington recrossed the Delaware on December 25 with about 2,400 troops.",
-      "The Americans captured more than 900 enemy soldiers at Trenton, in New Jersey.",
-      "Soon after, Washington also forced a retreat at Princeton.",
-      "These wins boosted the Patriot cause; they did not end the war yet.",
-      "Trenton boosted the Patriot cause ✔"
-     ],
-     "explain": "The crossing at Trenton captured more than 900 enemy soldiers and boosted the Patriot cause."
-    },
-    {
-     "q": "Why is the Battle of Saratoga, fought in New York in the fall of 1777, called a turning point?",
-     "choices": [
-      "The British captured Washington and ended the rebellion.",
-      "It was the first time the Delaware River froze solid.",
-      "Britain lost a large share of its troops in North America, and France recognized U.S. independence and became an ally.",
-      "It was only a training camp, not a battle."
-     ],
-     "a": 2,
-     "hint": "A turning point changes the direction of a war. Look at what other country decided to do after Saratoga.",
-     "steps": [
-      "Saratoga was a major American victory in the fall of 1777.",
-      "Britain lost a large share of its troops in North America.",
-      "Afterward, France recognized U.S. independence and became an ally, sending troops, supplies, and a navy.",
-      "That new alliance is why Saratoga is called a turning point ✔"
-     ],
-     "explain": "Saratoga was a turning point because Britain was weakened and France became an American ally."
-    },
-    {
-     "q": "What happened at Valley Forge, Pennsylvania, in the winter of 1777–78?",
-     "choices": [
-      "The army had an easy winter and did no training.",
-      "About 11,000 troops faced cold and disease, but von Steuben's training and allied supplies helped produce a well-organized army.",
-      "Cornwallis surrendered and the war ended there.",
-      "The Siege of Charleston was fought inside the camp."
+      "Thank-you notes to the king",
+      "Objections, or complaints, against the king",
+      "Names of the 56 signers",
+      "Rules for electing a president"
      ],
      "a": 1,
-     "hint": "Valley Forge was a winter camp, not the final battle. Look for hardship plus what improved.",
+     "hint": "The word grievance is related to grieve, which means to feel upset about something.",
      "steps": [
-      "About 11,000 troops arrived in December 1777 and stayed until June 1778.",
-      "They faced serious hardship, including cold and disease.",
-      "Von Steuben trained the soldiers, and allied supplies arrived.",
-      "The result was a more well-organized army.",
-      "Hardship plus training built a stronger army ✔"
+      "The Declaration was not thanking the king.",
+      "The signers' names are not the grievances.",
+      "The colonists listed wrongs the king had done, such as taxing them without consent and quartering troops.",
+      "Grievances are objections against the king ✔"
      ],
-     "explain": "Valley Forge was a hard winter, but training and allied supplies helped turn the Continental Army into a more organized force."
+     "explain": "Grievances are objections. The Declaration lists 27 of them to explain why the colonies were breaking away."
     },
     {
-     "q": "In 1781, Cornwallis moved British troops to Yorktown, Virginia. The huge British loss there —",
+     "q": "When the British turned south, the Siege of Charleston, South Carolina, became known as —",
      "choices": [
-      "had no effect on the war",
-      "led to peace discussions",
-      "gave Britain control of every southern port",
-      "forced Washington to resign"
+      "the worst American loss of the war",
+      "the battle that ended the war",
+      "the first battle of the war",
+      "a battle with no soldiers"
+     ],
+     "a": 0,
+     "hint": "This was a hard moment for the Patriots, but militias kept fighting.",
+     "steps": [
+      "The war began at Lexington and Concord, not Charleston.",
+      "The British loss at Yorktown led to peace talks, not Charleston.",
+      "At Charleston, the Americans suffered a huge defeat.",
+      "The worst American loss of the war ✔"
+     ],
+     "explain": "The Siege of Charleston was the worst American loss of the war, but militias kept fighting in the South."
+    },
+    {
+     "q": "Ralph Waldo Emerson's poem \"Concord Hymn\" calls the first shot at Concord \"the shot heard round the world.\" What does that phrase suggest?",
+     "choices": [
+      "The gun was extremely loud.",
+      "The fighting that began there mattered far beyond one small town.",
+      "Everyone in the world fired a shot that day.",
+      "The battle took place in another country."
      ],
      "a": 1,
-     "hint": "Yorktown comes late in the war. Think about what a huge British loss would push both sides to do next.",
+     "hint": "This is figurative language. The poet does not mean people far away actually heard a noise.",
      "steps": [
-      "Cornwallis moved troops to Yorktown, and Washington saw the mistake.",
-      "The Americans and their allies won a huge victory there in 1781.",
-      "That loss pushed the sides toward peace discussions.",
-      "The huge British loss led to peace discussions ✔"
+      "No gunshot is literally loud enough to hear around the world.",
+      "Lexington and Concord, in April 1775, began the war.",
+      "That war led to a new nation, which mattered to people everywhere.",
+      "The fighting mattered far beyond one town ✔"
      ],
-     "explain": "The British loss at Yorktown in 1781 led to peace discussions."
+     "explain": "The phrase means the fight at Concord started something with world-changing effects."
     }
    ]
   }
